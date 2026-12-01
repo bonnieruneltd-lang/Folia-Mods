@@ -1,0 +1,168 @@
+{
+  "Anti Cords Leaker": {
+    "slug": "anti-cords-leaker",
+    "version": null
+  },
+  "BSL Shaders": {
+    "slug": "bsl-shaders",
+    "version": null
+  },
+  "Complementary Reimagined": {
+    "slug": "complementary-reimagined",
+    "version": null
+  },
+  "Sildur's Vibrant Shaders": {
+    "slug": "sildurs-vibrant-shaders",
+    "version": null
+  },
+  "Cull Leaves": {
+    "slug": "cull-leaves",
+    "version": "4.1.1+1.20.1-fabric",
+    "date": "2025-12-12",
+    "url": "https://modrinth.com/mod/cull-leaves"
+  },
+  "Dynamic FPS": {
+    "slug": "dynamic-fps",
+    "version": "3.11.4",
+    "date": "2026-01-29",
+    "url": "https://modrinth.com/mod/dynamic-fps"
+  },
+  "Embeddium": {
+    "slug": "sodium",
+    "version": "mc1.20.1-0.5.13-fabric",
+    "date": "2025-03-03",
+    "url": "https://modrinth.com/mod/sodium"
+  },
+  "Entity Culling": {
+    "slug": "entityculling",
+    "version": "1.12.2",
+    "date": "2026-11-22",
+    "url": "https://modrinth.com/mod/entityculling"
+  },
+  "ImmediatelyFast": {
+    "slug": "immediatelyfast",
+    "version": "1.5.5+1.20.4-fabric",
+    "date": "2026-06-30",
+    "url": "https://modrinth.com/mod/immediatelyfast"
+  },
+  "Kerria": {
+    "slug": "kerria-opt",
+    "version": "1.4.0+1.20.1-fabric",
+    "date": "2026-11-16",
+    "url": "https://modrinth.com/mod/kerria-opt"
+  },
+  "Optimized Block Entities": {
+    "slug": "obe",
+    "version": "1.2.16",
+    "date": "2026-11-28",
+    "url": "https://modrinth.com/mod/obe"
+  },
+  "Oculus": {
+    "slug": "iris",
+    "version": "1.7.6+1.20.1",
+    "date": "2025-03-03",
+    "url": "https://modrinth.com/mod/iris"
+  },
+  "Remove Reloading Screen": {
+    "slug": "rrls",
+    "version": "4.0.6.1+mc1.20.1-fabric",
+    "date": "2024-06-13",
+    "url": "https://modrinth.com/mod/rrls"
+  },
+  "Embeddium Extra": {
+    "slug": "sodium-extra",
+    "version": "mc1.20.1-0.5.9",
+    "date": "2025-03-13",
+    "url": "https://modrinth.com/mod/sodium-extra"
+  },
+  "BadOptimizations": {
+    "slug": "badoptimizations",
+    "version": "3.0.1",
+    "date": "2026-11-28",
+    "url": "https://modrinth.com/mod/badoptimizations"
+  },
+  "AppleSkin": {
+    "slug": "appleskin",
+    "version": "2.5.2+mc1.20.1",
+    "date": "2026-01-24",
+    "url": "https://modrinth.com/mod/appleskin"
+  },
+  "Jade": {
+    "slug": "jade",
+    "version": "11.13.3+fabric",
+    "date": "2026-07-21",
+    "url": "https://modrinth.com/mod/jade"
+  },
+  "Just Enough Items": {
+    "slug": "jei",
+    "version": "15.75.0.244",
+    "date": "2026-11-29",
+    "url": "https://modrinth.com/mod/jei"
+  },
+  "Cloth Config": {
+    "slug": "cloth-config",
+    "version": "11.1.136+fabric",
+    "date": "2024-09-16",
+    "url": "https://modrinth.com/mod/cloth-config"
+  },
+  "Architectury": {
+    "slug": "architectury-api",
+    "version": "9.2.14+fabric",
+    "date": "2024-02-26",
+    "url": "https://modrinth.com/mod/architectury-api"
+  },
+  "Balm": {
+    "slug": "balm",
+    "version": "7.3.44+fabric-1.20.1",
+    "date": "2026-09-25",
+    "url": "https://modrinth.com/mod/balm"
+  },
+  "MidnightLib": {
+    "slug": "midnightlib",
+    "version": "1.9.3+1.20.1-fabric",
+    "date": "2026-05-02",
+    "url": "https://modrinth.com/mod/midnightlib"
+  },
+  "MezzConfig": {
+    "slug": "mezzconfig",
+    "version": "0.7.1",
+    "date": "2026-11-09",
+    "url": "https://modrinth.com/mod/mezzconfig"
+  },
+  "Resourceful Config": {
+    "slug": "resourceful-config",
+    "version": "2.1.3",
+    "date": "2025-02-23",
+    "url": "https://modrinth.com/mod/resourceful-config"
+  },
+  "Packet Fixer": {
+    "slug": "packet-fixer",
+    "version": "3.3.2",
+    "date": "2026-04-04",
+    "url": "https://modrinth.com/mod/packet-fixer"
+  },
+  "ModernFix": {
+    "slug": "modernfix",
+    "version": "5.25.2+mc1.20.1",
+    "date": "2025-12-08",
+    "url": "https://modrinth.com/mod/modernfix"
+  },
+  "FerriteCore": {
+    "slug": "ferrite-core",
+    "version": "6.0.1",
+    "date": "2023-10-22",
+    "url": "https://modrinth.com/mod/ferrite-core"
+  },
+  "Memory Leak Fix": {
+    "slug": "memoryleakfix",
+    "version": "v1.1.5",
+    "date": "2024-01-06",
+    "url": "https://modrinth.com/mod/memoryleakfix"
+  },
+  "Starlight": {
+    "slug": "starlight",
+    "version": "1.1.2+1.20",
+    "date": "2023-06-07",
+    "url": "https://modrinth.com/mod/starlight"
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "ChainVein": {
+    "slug": "veinminer",
+    "title": "VeinMiner",
+    "type": "mod",
+    "dl": 109471692,
+    "desc": "Mine the whole vein on mining a single ore/block. Make the tedious mining experience to something satisfying and fun! FTB Ultimine alternative",
+    "url": "https://modrinth.com/mod/veinminer",
+    "version": "2.4.2",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur"
+    ],
+    "date": "2025-04-06",
+    "file": "veinminer-paper-2.4.2.jar",
+    "file_url": "https://cdn.modrinth.com/data/OhduvhIc/versions/1GsfXkQh/veinminer-paper-2.4.2.jar"
+  },
+  "Waystones": {
+    "slug": "huskhomes",
+    "title": "HuskHomes",
+    "type": "mod",
+    "dl": 246125,
+    "desc": "The powerful & intuitive set homes, warps, and teleports plugin/mod",
+    "url": "https://modrinth.com/mod/huskhomes",
+    "version": "4.11.1",
+    "loaders": [
+      "folia",
+      "paper",
+      "spigot"
+    ],
+    "date": "2026-10-29",
+    "file": "HuskHomes-Paper-4.11.1.jar",
+    "file_url": "https://cdn.modrinth.com/data/J6U9o3JG/versions/kY52YCNm/HuskHomes-Paper-4.11.1.jar"
+  },
+  "TPA Teleport": {
+    "slug": "huskhomes",
+    "title": "HuskHomes",
+    "type": "mod",
+    "dl": 246125,
+    "desc": "The powerful & intuitive set homes, warps, and teleports plugin/mod",
+    "url": "https://modrinth.com/mod/huskhomes",
+    "version": "4.11.1",
+    "loaders": [
+      "folia",
+      "paper",
+      "spigot"
+    ],
+    "date": "2026-10-29",
+    "file": "HuskHomes-Paper-4.11.1.jar",
+    "file_url": "https://cdn.modrinth.com/data/J6U9o3JG/versions/kY52YCNm/HuskHomes-Paper-4.11.1.jar"
+  },
+  "TPA Teleport (alt)": {
+    "slug": "tpa.66666",
+    "title": "TPA",
+    "type": "mod",
+    "dl": 157818,
+    "desc": "A simple teleportation plugin that supports Folia, compatible with Bukkit/Spigot/Paper/Folia.",
+    "url": "https://modrinth.com/mod/tpa.66666",
+    "version": "4.0.2",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-11-01",
+    "file": "TPA-4.0.2.jar",
+    "file_url": "https://cdn.modrinth.com/data/t0Xh802L/versions/OMqtECRn/TPA-4.0.2.jar"
+  },
+  "Just Player Heads": {
+    "slug": "simple-player-heads",
+    "title": "Simple Player Heads",
+    "type": "mod",
+    "dl": 1975,
+    "desc": "Customizable mod for dropping players' heads",
+    "url": "https://modrinth.com/mod/simple-player-heads",
+    "version": "1.2.1+plugin",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-07-27",
+    "file": "simple-player-heads-plugin-1.2.1.jar",
+    "file_url": "https://cdn.modrinth.com/data/n24AL2Sz/versions/gdeU9nF7/simple-player-heads-plugin-1.2.1.jar"
+  },
+  "Timber Strike (plugin)": {
+    "slug": "treechopperultra",
+    "title": "TreeChopperUltra",
+    "type": "mod",
+    "dl": 2662,
+    "desc": "TreeChopperUltra is a modern Minecraft tree felling plugin for Paper, Spigot and Folia servers. Break one log with an axe and the whole tree falls with animatio",
+    "url": "https://modrinth.com/mod/treechopperultra",
+    "version": "1.7.0",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "spigot"
+    ],
+    "date": "2026-06-23",
+    "file": "TreeChopper-1.7.0.jar",
+    "file_url": "https://cdn.modrinth.com/data/iMNl8Px9/versions/9hlVdtG5/TreeChopper-1.7.0.jar"
+  },
+  "AntiXray": {
+    "slug": "orebfuscator",
+    "title": "Orebfuscator",
+    "type": "mod",
+    "dl": 229087,
+    "desc": "High-Performance Anti X-Ray plugin",
+    "url": "https://modrinth.com/mod/orebfuscator",
+    "version": "5.6.2",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-09-19",
+    "file": "orebfuscator-bukkit-5.6.2.jar",
+    "file_url": "https://cdn.modrinth.com/data/XY7PHeei/versions/ACrIxTN8/orebfuscator-bukkit-5.6.2.jar"
+  },
+  "AntiXray (alt)": {
+    "slug": "antyxray",
+    "title": "Antixray",
+    "type": "mod",
+    "dl": 85402,
+    "desc": "\ud83d\udd12 Stop X-ray mods, texture packs and cheat clients. Hides ores, chests and spawners at packet level, optional fake ores, in-game GUI and live monitor. Zero depe",
+    "url": "https://modrinth.com/mod/antyxray",
+    "version": "4.3.0",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-11-29",
+    "file": "AntiXray-4.3.0.jar",
+    "file_url": "https://cdn.modrinth.com/data/7TbtGLSU/versions/OB0ILwlc/AntiXray-4.3.0.jar"
+  },
+  "Combatlog": {
+    "slug": "eternalcombat",
+    "title": "EternalCombat",
+    "type": "mod",
+    "dl": 29649,
+    "desc": "\u2694 Something more than just combat logging for Minecraft!",
+    "url": "https://modrinth.com/mod/eternalcombat",
+    "version": "2.6.0-SNAPSHOT+3",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur"
+    ],
+    "date": "2026-10-21",
+    "file": "EternalCombat v2.6.0-SNAPSHOT+3.jar",
+    "file_url": "https://cdn.modrinth.com/data/L6sT3a3b/versions/UtR5vptU/EternalCombat%20v2.6.0-SNAPSHOT%2B3.jar"
+  },
+  "Combatlog (alt)": {
+    "slug": "thesimplecombatlog",
+    "title": "The Simple Combat Log",
+    "type": "mod",
+    "dl": 4511,
+    "desc": "The lightweight, no-nonsense solution to stop combat loggers.",
+    "url": "https://modrinth.com/mod/thesimplecombatlog",
+    "version": "2.6.1",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "spigot"
+    ],
+    "date": "2026-03-28",
+    "file": "SimpleCombatLog-2.6.1.jar",
+    "file_url": "https://cdn.modrinth.com/data/79ZvL4gp/versions/hYsKckp0/SimpleCombatLog-2.6.1.jar"
+  },
+  "Shinoyuki-BetterAutoSave": {
+    "slug": "autosaveall",
+    "title": "AutoSaveAll",
+    "type": "mod",
+    "dl": 840,
+    "desc": "AutoSaveAll is a lightweight Paper/Spigot plugin that automatically runs the save-all command at configurable intervals to prevent data loss. It supports Minecr",
+    "url": "https://modrinth.com/mod/autosaveall",
+    "version": "2.0.86",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-09-20",
+    "file": "AutoSaveAll-2.0.86-ALPHA.jar",
+    "file_url": "https://cdn.modrinth.com/data/j8o6grOV/versions/luG3kKLo/AutoSaveAll-2.0.86-ALPHA.jar"
+  },
+  "Beautified Chat [Server]": {
+    "slug": "lpc-chat",
+    "title": "LPC Minimessage - Chat Formatter",
+    "type": "mod",
+    "dl": 94006,
+    "desc": "A chat formatting with Minimessage Support plugin for LuckPerms.",
+    "url": "https://modrinth.com/mod/lpc-chat",
+    "version": "4.4.0",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-07-05",
+    "file": "LPC-4.4.0.jar",
+    "file_url": "https://cdn.modrinth.com/data/LOlAU5yB/versions/ujzZ1xJ4/LPC-4.4.0.jar"
+  },
+  "Beautified Chat (alt)": {
+    "slug": "carbon",
+    "title": "Carbon Chat",
+    "type": "mod",
+    "dl": 35444,
+    "desc": "Carbon is a modern chat plugin built on channels, with just about every single setting and format configurable.",
+    "url": "https://modrinth.com/mod/carbon",
+    "version": "3.0.0-beta.26",
+    "loaders": [
+      "folia",
+      "paper"
+    ],
+    "date": "2024-01-15",
+    "file": "carbonchat-paper-3.0.0-beta.26.jar",
+    "file_url": "https://cdn.modrinth.com/data/QzooIsZI/versions/6dmNHzy8/carbonchat-paper-3.0.0-beta.26.jar"
+  },
+  "Clumps": {
+    "slug": "zitemstacker",
+    "title": "zItemStacker",
+    "type": "mod",
+    "dl": 3257,
+    "desc": "Allows you to stack your items to reduce the number of items on the floor",
+    "url": "https://modrinth.com/mod/zitemstacker",
+    "version": "2.1.0",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-09-14",
+    "file": "zItemStacker-2.1.0.jar",
+    "file_url": "https://cdn.modrinth.com/data/fIxhH5IG/versions/uIa900ox/zItemStacker-2.1.0.jar"
+  },
+  "Walking Horses": {
+    "slug": "roadspeedmounts",
+    "title": "RoadSpeedMounts",
+    "type": "mod",
+    "dl": 374,
+    "desc": "Make horses, camels, etc faster on roads.",
+    "url": "https://modrinth.com/mod/roadspeedmounts",
+    "version": "1.4.3",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-10-28",
+    "file": "RoadSpeedMounts-1.4.3.jar",
+    "file_url": "https://cdn.modrinth.com/data/gQinHSXN/versions/i3BMmKPl/RoadSpeedMounts-1.4.3.jar"
+  },
+  "Memory Leak Fix": {
+    "slug": "memory-leak",
+    "title": "Memory Leak",
+    "type": "mod",
+    "dl": 59991,
+    "desc": "A server side administrator and developer tool to intentionally cause controlled memory leaks. Perfect for stress testing servers, testing memory monitoring too",
+    "url": "https://modrinth.com/mod/memory-leak",
+    "version": "2.1.0+bukkit",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-11-23",
+    "file": "memory-leak-bukkit-2.1.0.jar",
+    "file_url": "https://cdn.modrinth.com/data/Aqk3l0pH/versions/fnXL2hk9/memory-leak-bukkit-2.1.0.jar"
+  },
+  "AI Improvements": {
+    "slug": "smart-optimizer",
+    "title": "Smart Optimizer",
+    "type": "mod",
+    "dl": 5078,
+    "desc": "An optimizer that watches your server's RAM and TPS and lowers view distance, simulation distance and mob AI when things start getting heavy",
+    "url": "https://modrinth.com/mod/smart-optimizer",
+    "version": "5.0",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-09-09",
+    "file": "SmartOptimizer.jar",
+    "file_url": "https://cdn.modrinth.com/data/lEJHtKfF/versions/3leTKmWL/SmartOptimizer.jar"
+  },
+  "Starlight (Forge)": {
+    "slug": "starlight-plugin",
+    "title": "Starlight-Plugin",
+    "type": "mod",
+    "dl": 1561,
+    "desc": "A plugin containing everything you need :D",
+    "url": "https://modrinth.com/mod/starlight-plugin",
+    "version": "26.6.5",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-11-21",
+    "file": "starlight-bukkit-bundler.jar",
+    "file_url": "https://cdn.modrinth.com/data/lqGAjgaL/versions/LC6RhNZu/starlight-bukkit-bundler.jar"
+  },
+  "Epic Knights (engine)": {
+    "slug": "craftengine",
+    "title": "CraftEngine",
+    "type": "mod",
+    "dl": 30096,
+    "desc": "serverside mod framework for custom items, blocks, recipes and more",
+    "url": "https://modrinth.com/mod/craftengine",
+    "version": "26.11",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur"
+    ],
+    "date": "2026-11-27",
+    "file": "craft-engine-paper-plugin-26.11.jar",
+    "file_url": "https://cdn.modrinth.com/data/tRX6FMfQ/versions/L1AtPEWP/craft-engine-paper-plugin-26.11.jar"
+  },
+  "Packet Fixer (lib)": {
+    "slug": "packetevents",
+    "title": "PacketEvents",
+    "type": "mod",
+    "dl": 965852,
+    "desc": "PacketEvents is a protocol library tailored to Minecraft Java Edition, designed to facilitate the processing and transmission of packets.",
+    "url": "https://modrinth.com/mod/packetevents",
+    "version": "2.14.0+spigot",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-09-23",
+    "file": "packetevents-spigot-2.14.0.jar",
+    "file_url": "https://cdn.modrinth.com/data/HYKaKraK/versions/m78nFxYg/packetevents-spigot-2.14.0.jar"
+  },
+  "Simple Voice Chat": {
+    "slug": "simple-voice-chat",
+    "title": "Simple Voice Chat",
+    "type": "mod",
+    "dl": 78730577,
+    "desc": "A working voice chat in Minecraft!",
+    "url": "https://modrinth.com/mod/simple-voice-chat",
+    "version": "bukkit-2.6.27",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-10-28",
+    "file": "voicechat-bukkit-2.6.27.jar",
+    "file_url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/3Br8wxJY/voicechat-bukkit-2.6.27.jar"
+  },
+  "Fast Leaf Decay": {
+    "slug": "fast-leaf-decay",
+    "title": "Fast Leaf Decay",
+    "type": "mod",
+    "dl": 57831,
+    "desc": "Spigot plugin (supports foilia) and fabric mod that makes leaves decay instantly.  That's that.",
+    "url": "https://modrinth.com/mod/fast-leaf-decay",
+    "version": "2.0.1",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "spigot"
+    ],
+    "date": "2026-03-03",
+    "file": "fast-leaf-decay-2.0.1.jar",
+    "file_url": "https://cdn.modrinth.com/data/PcKMtamx/versions/5mcgUsCb/fast-leaf-decay-2.0.1.jar"
+  },
+  "Chunky": {
+    "slug": "chunky",
+    "title": "Chunky",
+    "type": "mod",
+    "dl": 20896298,
+    "desc": "Pre-generates chunks, quickly and efficiently",
+    "url": "https://modrinth.com/mod/chunky",
+    "version": "1.3.146",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "spigot"
+    ],
+    "date": "2024-05-06",
+    "file": "Chunky-1.3.146.jar",
+    "file_url": "https://cdn.modrinth.com/data/fALzjamp/versions/y4mBluVX/Chunky-1.3.146.jar"
+  }
+}

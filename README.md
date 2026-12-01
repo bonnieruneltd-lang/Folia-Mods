@@ -6,6 +6,8 @@ So the question for every one of the 72 entries is not "is there a newer jar?" b
 "does this project publish a `folia` build (or a datapack) for 1.20.1 on Modrinth?".
 
 Full per-entry answer: **[FOLIA-VERSIONS.md](FOLIA-VERSIONS.md)** — all 72 rows, every pack flag.
+Replacement plan: **[ALTERNATIVES.md](ALTERNATIVES.md)** — one Folia build per entry. Mod metadata
+(slugs, project IDs, licences, loaders): **[MODS-META.md](MODS-META.md)**.
 
 ## Headline
 
@@ -91,13 +93,23 @@ treated as "author declares Folia support". No jar was executed.
 
 | Path | Contents |
 |------|----------|
-| `FOLIA-VERSIONS.md` | full 72-row answer, grouped by category |
+| `ALTERNATIVES.md` | Folia replacement for every entry + the ready-to-install plugin stack |
+| `MODS-META.md` | metadata list: slug, project ID, type, loaders, side support, downloads, licence |
+| `FOLIA-VERSIONS.md` | full 72-row verdict table, grouped by category |
 | `data/folia_versions.json` | per-entry evidence: every 1.20.1 build, loaders, dates, verdict |
 | `data/folia_versions.csv` | flat table for spreadsheets |
 | `data/entries.tsv` | input list used for the audit |
+| `data/alt_map.tsv` | curated alternative per entry (input of ALTERNATIVES.md) |
+| `data/mods_meta.json` / `.csv` | merged metadata + verdict + alternative per entry |
+| `data/projects_meta.json` | raw Modrinth project metadata cache |
 | `tools/audit.py` | builds the JSON/CSV from the Modrinth API |
 | `tools/render_report.py` | renders this README and FOLIA-VERSIONS.md |
 | `tools/search_projects.py` | slug discovery (kept for re-audits) |
+| `tools/find_alternatives.py` | Folia-faceted search for alternatives |
+| `tools/verify_alts.py` | verifies each alternative's 1.20.1 `folia` build |
+| `tools/fetch_meta.py` | pulls Modrinth project metadata |
+| `tools/render_alternatives.py` | renders ALTERNATIVES.md |
+| `tools/render_meta.py` | renders MODS-META.md + data/mods_meta.* |
 
 ## Reproduce
 

@@ -1,0 +1,2897 @@
+{
+  "talhanations-banners": {
+    "id": "jp6Yu6Es",
+    "slug": "talhanations-banners",
+    "title": "Banners",
+    "description": "This mod adds 54 new banner patterns inspired by real historical civilizations, religious symbols, and cultural heritage from around the world",
+    "project_type": "mod",
+    "loaders": [
+      "forge"
+    ],
+    "client_side": "required",
+    "server_side": "required",
+    "downloads": 2191,
+    "followers": 2,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": null,
+    "wiki_url": "https://github.com/talhanation/wiki/wiki/Banners",
+    "issues_url": null,
+    "game_versions": [
+      "1.20.1"
+    ],
+    "categories": [
+      "decoration"
+    ],
+    "published": "2026-03-26T15:16:16.684185Z",
+    "updated": "2026-07-18T08:02:49.226832Z",
+    "game_versions_count": 1
+  },
+  "chainvein": {
+    "id": "QAajHeqM",
+    "slug": "chainvein",
+    "title": "ChainVein",
+    "description": "\"ChainVein\" enhances mining efficiency in Minecraft by enabling vein mining. Mine connected blocks and ores and wood in a chain with a single keypress for a faster and more streamlined experience.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "quilt"
+    ],
+    "client_side": "required",
+    "server_side": "required",
+    "downloads": 74036,
+    "followers": 34,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": null,
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.12.2",
+      "1.16.5",
+      "1.18.2",
+      "1.19.2",
+      "1.20.1",
+      "1.20.2"
+    ],
+    "categories": [
+      "utility"
+    ],
+    "published": "2025-01-18T18:04:25.094073Z",
+    "updated": "2026-08-16T08:48:28.368916Z",
+    "game_versions_count": 22
+  },
+  "epic-knights-shields-armor-and-weapons": {
+    "id": "L6jvzao4",
+    "slug": "epic-knights-shields-armor-and-weapons",
+    "title": "Epic Knights: Shields Armor and Weapons",
+    "description": "Adds medieval armor and weapons",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "required",
+    "server_side": "required",
+    "downloads": 1762111,
+    "followers": 788,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": "https://github.com/Magistu/Epic-Knights",
+    "wiki_url": "https://docs.google.com/document/d/19cIxLeXQ2r_9zxP6q33WA7i4oFTGHVjnV5MTSIWXrKQ/edit?usp=sharing",
+    "issues_url": "https://github.com/Magistu/Epic-Knights/issues",
+    "game_versions": [
+      "1.12.2",
+      "1.16.5",
+      "1.17",
+      "1.17.1",
+      "1.18",
+      "1.18.1"
+    ],
+    "categories": [
+      "equipment"
+    ],
+    "published": "2022-11-26T07:28:04.495832Z",
+    "updated": "2026-11-05T19:42:04.077822Z",
+    "game_versions_count": 19
+  },
+  "siegeweapons": {
+    "id": "d4elsJgD",
+    "slug": "siegeweapons",
+    "title": "Siege Weapons",
+    "description": "This Mod adds medieval siege weaopons into Minecraft.",
+    "project_type": "mod",
+    "loaders": [
+      "forge"
+    ],
+    "client_side": "required",
+    "server_side": "required",
+    "downloads": 48618,
+    "followers": 102,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": null,
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.20.1"
+    ],
+    "categories": [
+      "equipment",
+      "storage",
+      "transportation"
+    ],
+    "published": "2025-05-05T13:02:16.152248Z",
+    "updated": "2026-04-10T08:38:59.717613Z",
+    "game_versions_count": 1
+  },
+  "simple-voice-chat": {
+    "id": "9eGKb6K1",
+    "slug": "simple-voice-chat",
+    "title": "Simple Voice Chat",
+    "description": "A working voice chat in Minecraft!",
+    "project_type": "mod",
+    "loaders": [
+      "bukkit",
+      "bungeecord",
+      "fabric",
+      "folia",
+      "forge",
+      "neoforge",
+      "paper",
+      "purpur",
+      "quilt",
+      "spigot",
+      "velocity",
+      "waterfall"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 78730577,
+    "followers": 15061,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": "https://github.com/henkelmax/simple-voice-chat",
+    "wiki_url": "https://modrepo.de/minecraft/voicechat/wiki",
+    "issues_url": "https://github.com/henkelmax/simple-voice-chat/issues",
+    "game_versions": [
+      "1.12",
+      "1.12.1",
+      "1.12.2",
+      "1.16",
+      "1.16.1",
+      "1.16.2"
+    ],
+    "categories": [
+      "adventure",
+      "social",
+      "utility"
+    ],
+    "published": "2021-11-15T12:29:48.239701Z",
+    "updated": "2026-12-01T16:22:15.879826Z",
+    "game_versions_count": 279
+  },
+  "walking-horses": {
+    "id": "yUENhALc",
+    "slug": "walking-horses",
+    "title": "Walking Horses",
+    "description": "Horses can now walk and sprint",
+    "project_type": "mod",
+    "loaders": [
+      "forge"
+    ],
+    "client_side": "required",
+    "server_side": "required",
+    "downloads": 2043,
+    "followers": 9,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": null,
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.20.1"
+    ],
+    "categories": [
+      "game-mechanics",
+      "mobs",
+      "transportation"
+    ],
+    "published": "2025-10-11T02:52:59.576461Z",
+    "updated": "2025-10-11T05:23:55.697362Z",
+    "game_versions_count": 1
+  },
+  "waystones": {
+    "id": "LOpKHB2A",
+    "slug": "waystones",
+    "title": "Waystones",
+    "description": "Teleport from waystone to waystone or craft magical scrolls to warp.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "required",
+    "server_side": "required",
+    "downloads": 28650120,
+    "followers": 6064,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": "https://github.com/TwelveIterations/Waystones",
+    "wiki_url": "https://mods.twelveiterations.com/minecraft/waystones",
+    "issues_url": "https://github.com/TwelveIterations/Waystones/issues",
+    "game_versions": [
+      "1.16.5",
+      "1.18",
+      "1.18.1",
+      "1.18.2",
+      "1.19",
+      "1.19.1"
+    ],
+    "categories": [
+      "adventure",
+      "magic",
+      "transportation"
+    ],
+    "published": "2022-06-15T19:00:57.637340Z",
+    "updated": "2026-11-15T09:00:27.717097Z",
+    "game_versions_count": 29
+  },
+  "darcenos-minecarts": {
+    "id": "RZw0JtqY",
+    "slug": "darcenos-minecarts",
+    "title": "Darceno's Minecarts",
+    "description": "Improves minecarts for transportation, making them faster and able to load chunks.",
+    "project_type": "mod",
+    "loaders": [
+      "datapack",
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "optional",
+    "server_side": "required",
+    "downloads": 230888,
+    "followers": 192,
+    "license": "MIT",
+    "source_url": "https://github.com/darceno/darcenosminecarts",
+    "wiki_url": null,
+    "issues_url": "https://github.com/darceno/darcenosminecarts/issues",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.21"
+    ],
+    "categories": [
+      "game-mechanics",
+      "transportation",
+      "utility"
+    ],
+    "published": "2023-07-14T03:23:40.969884Z",
+    "updated": "2025-05-08T02:47:49.222102Z",
+    "game_versions_count": 7
+  },
+  "just-player-heads": {
+    "id": "YdVBZMNR",
+    "slug": "just-player-heads",
+    "title": "Just Player Heads",
+    "description": "\ud83d\uddff Allows the collection of player heads via command or death event.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 1392837,
+    "followers": 336,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": "https://github.com/Serilum/Just-Player-Heads",
+    "wiki_url": null,
+    "issues_url": "https://github.com/Serilum/.issue-tracker/issues?q=state:open+label:\"Mod:+Just+Player+Heads\"",
+    "game_versions": [
+      "1.16.5",
+      "1.18.2",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4",
+      "1.20"
+    ],
+    "categories": [
+      "adventure",
+      "decoration",
+      "game-mechanics"
+    ],
+    "published": "2022-09-01T10:48:52.454591Z",
+    "updated": "2026-10-28T18:16:18.477983Z",
+    "game_versions_count": 29
+  },
+  "timber-strike": {
+    "id": "dLucfkDg",
+    "slug": "timber-strike",
+    "title": "Timber",
+    "description": "Automatically break the whole tree by breaking one log and disable it at will by shifting!",
+    "project_type": "mod",
+    "loaders": [
+      "datapack",
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "optional",
+    "server_side": "required",
+    "downloads": 472786,
+    "followers": 398,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": null,
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.17",
+      "1.17.1",
+      "1.18",
+      "1.18.1",
+      "1.18.2",
+      "1.19"
+    ],
+    "categories": [
+      "adventure",
+      "game-mechanics",
+      "utility"
+    ],
+    "published": "2024-09-18T16:39:43.643049Z",
+    "updated": "2026-11-21T16:52:32.876697Z",
+    "game_versions_count": 58
+  },
+  "lithostitched": {
+    "id": "XaDC71GB",
+    "slug": "lithostitched",
+    "title": "Lithostitched",
+    "description": "Library mod with new configurability and compatibility enhancements for worldgen",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 26495522,
+    "followers": 1687,
+    "license": "MIT",
+    "source_url": "https://github.com/Apollounknowndev/lithostitched/",
+    "wiki_url": "https://github.com/Apollounknowndev/lithostitched/wiki",
+    "issues_url": "https://github.com/Apollounknowndev/lithostitched/issues",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5"
+    ],
+    "categories": [
+      "library",
+      "utility",
+      "worldgen"
+    ],
+    "published": "2023-08-03T19:55:34.133706Z",
+    "updated": "2026-11-07T04:25:06.965118Z",
+    "game_versions_count": 31
+  },
+  "tectonic": {
+    "id": "lWDHr9jE",
+    "slug": "tectonic",
+    "title": "Tectonic",
+    "description": "Terrain shaping brought to new heights, grander and more varied than ever before!",
+    "project_type": "mod",
+    "loaders": [
+      "datapack",
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "optional",
+    "server_side": "required",
+    "downloads": 18100456,
+    "followers": 7670,
+    "license": "MIT",
+    "source_url": "https://github.com/Apollounknowndev/tectonic",
+    "wiki_url": "https://github.com/Apollounknowndev/tectonic/wiki/Config",
+    "issues_url": "https://github.com/Apollounknowndev/tectonic/issues",
+    "game_versions": [
+      "1.18.2",
+      "1.19",
+      "1.19.1",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4"
+    ],
+    "categories": [
+      "adventure",
+      "worldgen"
+    ],
+    "published": "2022-10-06T04:20:33.396078Z",
+    "updated": "2026-11-07T01:44:16.590847Z",
+    "game_versions_count": 34
+  },
+  "appleskin": {
+    "id": "EsAfCjCV",
+    "slug": "appleskin",
+    "title": "AppleSkin",
+    "description": "Food/hunger-related HUD improvements",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 101497612,
+    "followers": 18992,
+    "license": "Unlicense",
+    "source_url": "https://github.com/squeek502/AppleSkin",
+    "wiki_url": null,
+    "issues_url": "https://github.com/squeek502/AppleSkin/issues",
+    "game_versions": [
+      "1.10.2",
+      "1.11.2",
+      "1.12.2",
+      "1.13.2",
+      "1.14.4",
+      "1.15.2"
+    ],
+    "categories": [
+      "food",
+      "utility"
+    ],
+    "published": "2021-11-20T23:37:39.568172Z",
+    "updated": "2026-09-17T23:59:34.368560Z",
+    "game_versions_count": 42
+  },
+  "architectury-api": {
+    "id": "lhGA9TYQ",
+    "slug": "architectury-api",
+    "title": "Architectury API",
+    "description": "An intermediary api aimed to ease developing multiplatform mods.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "required",
+    "server_side": "required",
+    "downloads": 111179763,
+    "followers": 7856,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/architectury/architectury",
+    "wiki_url": null,
+    "issues_url": "https://github.com/architectury/architectury/issues",
+    "game_versions": [
+      "1.16.5",
+      "1.17.1",
+      "1.18",
+      "1.18.1",
+      "1.18.2",
+      "1.19"
+    ],
+    "categories": [
+      "library"
+    ],
+    "published": "2020-11-16T10:40:17.116288Z",
+    "updated": "2026-11-24T21:55:36.610503Z",
+    "game_versions_count": 63
+  },
+  "balm": {
+    "id": "MBAkmtvl",
+    "slug": "balm",
+    "title": "Balm",
+    "description": "Abstraction Layer for Multi-Loader Mods",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 65952041,
+    "followers": 3270,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": "https://github.com/TwelveIterations/Balm",
+    "wiki_url": "https://balm.twelveiterations.com/",
+    "issues_url": "https://github.com/TwelveIterations/Balm/issues",
+    "game_versions": [
+      "1.18",
+      "1.18.1",
+      "1.18.2",
+      "1.19",
+      "1.19.1",
+      "1.19.2"
+    ],
+    "categories": [
+      "library"
+    ],
+    "published": "2022-06-14T18:11:16.556742Z",
+    "updated": "2026-11-02T12:16:22.811323Z",
+    "game_versions_count": 30
+  },
+  "cloth-config": {
+    "id": "9s6osm5g",
+    "slug": "cloth-config",
+    "title": "Cloth Config API",
+    "description": "Configuration Library for Minecraft Mods",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 190737049,
+    "followers": 17274,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/shedaniel/ClothConfig/",
+    "wiki_url": "https://shedaniel.gitbook.io/cloth-config/",
+    "issues_url": "https://github.com/shedaniel/ClothConfig/issues",
+    "game_versions": [
+      "1.14",
+      "1.14.1",
+      "1.14.2",
+      "1.14.3",
+      "1.14.4",
+      "1.15"
+    ],
+    "categories": [
+      "library"
+    ],
+    "published": "2022-04-21T10:29:41.555173Z",
+    "updated": "2026-11-25T09:37:31.864411Z",
+    "game_versions_count": 58
+  },
+  "collective": {
+    "id": "e0M1UDsY",
+    "slug": "collective",
+    "title": "Collective",
+    "description": "\ud83c\udf93 Collective is a shared library with common code for all of Serilum's mods.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 72710860,
+    "followers": 5312,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": "https://github.com/Serilum/Collective",
+    "wiki_url": null,
+    "issues_url": "https://github.com/Serilum/.issue-tracker/issues?q=state:open+label:\"Library:+Collective\"",
+    "game_versions": [
+      "1.16.5",
+      "1.18.2",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4",
+      "1.20"
+    ],
+    "categories": [
+      "library"
+    ],
+    "published": "2022-08-30T10:44:01.264939Z",
+    "updated": "2026-11-22T16:48:35.425691Z",
+    "game_versions_count": 29
+  },
+  "jade": {
+    "id": "nvQzSEkH",
+    "slug": "jade",
+    "title": "Jade \ud83d\udd0d",
+    "description": "Shows information about what you are looking at. (Hwyla/Waila fork for Minecraft 1.16+)",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 75696123,
+    "followers": 9583,
+    "license": "CC-BY-NC-SA-4.0",
+    "source_url": "https://github.com/Snownee/Jade",
+    "wiki_url": null,
+    "issues_url": "https://github.com/Snownee/Jade/issues?q=is%3Aissue",
+    "game_versions": [
+      "1.16.4",
+      "1.16.5",
+      "1.17.1",
+      "1.18",
+      "1.18.1",
+      "1.18.2"
+    ],
+    "categories": [
+      "utility"
+    ],
+    "published": "2021-09-18T08:14:16.544897Z",
+    "updated": "2026-10-13T12:29:42.519766Z",
+    "game_versions_count": 76
+  },
+  "jei": {
+    "id": "u6dRKJwZ",
+    "slug": "jei",
+    "title": "Just Enough Items (JEI)",
+    "description": "View Items and Recipes",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 87747737,
+    "followers": 12017,
+    "license": "MIT",
+    "source_url": "https://github.com/mezz/JustEnoughItems",
+    "wiki_url": "https://github.com/mezz/JustEnoughItems/wiki",
+    "issues_url": "https://github.com/mezz/JustEnoughItems/issues?q=is%3Aissue",
+    "game_versions": [
+      "1.10",
+      "1.10.2",
+      "1.11",
+      "1.11.2",
+      "1.12",
+      "1.12.1"
+    ],
+    "categories": [
+      "library",
+      "utility"
+    ],
+    "published": "2023-01-27T05:19:03.821699Z",
+    "updated": "2026-11-29T08:24:14.329714Z",
+    "game_versions_count": 51
+  },
+  "mezzconfig": {
+    "id": "7tEfOcA7",
+    "slug": "mezzconfig",
+    "title": "MezzConfig",
+    "description": "Simple configuration library for Minecraft Mods",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 4063354,
+    "followers": 98,
+    "license": "MIT",
+    "source_url": "https://github.com/mezz/MezzConfig",
+    "wiki_url": null,
+    "issues_url": "https://github.com/mezz/MezzConfig/issues?q=sort%3Aupdated-desc%20is%3Aissue",
+    "game_versions": [
+      "1.19.2",
+      "1.20.1",
+      "1.21.1",
+      "1.21.11",
+      "26.1.2",
+      "26.2"
+    ],
+    "categories": [
+      "library"
+    ],
+    "published": "2026-09-10T13:27:19.502243Z",
+    "updated": "2026-11-09T15:28:38.719839Z",
+    "game_versions_count": 7
+  },
+  "platform": {
+    "id": "i6fiqm5y",
+    "slug": "platform",
+    "title": "Platform",
+    "description": "Cross-platform library mod based on Architectury to access both Forge and Fabric APIs",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 10460980,
+    "followers": 179,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/ItsBlackGear/Platform",
+    "wiki_url": null,
+    "issues_url": "https://github.com/ItsBlackGear/Platform/issues",
+    "game_versions": [
+      "1.16.5",
+      "1.19.2",
+      "1.20.1",
+      "1.21.1"
+    ],
+    "categories": [
+      "library",
+      "utility"
+    ],
+    "published": "2024-09-01T20:10:31.191814Z",
+    "updated": "2026-10-25T07:30:27.091149Z",
+    "game_versions_count": 4
+  },
+  "fast-leaf-decay": {
+    "id": "PcKMtamx",
+    "slug": "fast-leaf-decay",
+    "title": "Fast Leaf Decay",
+    "description": "Spigot plugin (supports foilia) and fabric mod that makes leaves decay instantly. \nThat's that.",
+    "project_type": "mod",
+    "loaders": [
+      "bukkit",
+      "fabric",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "client_side": "unknown",
+    "server_side": "unknown",
+    "downloads": 57831,
+    "followers": 117,
+    "license": "MIT",
+    "source_url": "https://github.com/LukeOnuke/fast-leaf-decay",
+    "wiki_url": null,
+    "issues_url": "https://github.com/LukeOnuke/fast-leaf-decay/issues",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5"
+    ],
+    "categories": [
+      "decoration",
+      "optimization",
+      "utility"
+    ],
+    "published": "2023-09-24T21:06:50.382709Z",
+    "updated": "2026-05-21T20:43:15.979119Z",
+    "game_versions_count": 20
+  },
+  "canary": {
+    "id": "qa2H4BS9",
+    "slug": "canary",
+    "title": "Canary",
+    "description": "A performance mod designed to optimize Minecraft's general performance and unofficial fork of Lithium mod for Minecraft Forge.",
+    "project_type": "mod",
+    "loaders": [
+      "forge"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 4941767,
+    "followers": 467,
+    "license": "LGPL-3.0-only",
+    "source_url": null,
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.18.2",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4",
+      "1.20",
+      "1.20.1"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2022-11-02T05:14:22.028344Z",
+    "updated": "2024-02-08T15:54:06.401604Z",
+    "game_versions_count": 7
+  },
+  "clumps": {
+    "id": "Wnxd13zP",
+    "slug": "clumps",
+    "title": "Clumps",
+    "description": "Clumps XP orbs together to reduce lag",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 44121006,
+    "followers": 5876,
+    "license": "MIT",
+    "source_url": "https://github.com/jaredlll08/Clumps",
+    "wiki_url": null,
+    "issues_url": "https://github.com/jaredlll08/Clumps/issues",
+    "game_versions": [
+      "1.10.2",
+      "1.11.2",
+      "1.12",
+      "1.12.1",
+      "1.12.2",
+      "1.14.3"
+    ],
+    "categories": [
+      "storage",
+      "utility"
+    ],
+    "published": "2023-06-04T08:54:48.176874Z",
+    "updated": "2026-09-16T17:03:25.035105Z",
+    "game_versions_count": 50
+  },
+  "ferrite-core": {
+    "id": "uXXizFIs",
+    "slug": "ferrite-core",
+    "title": "FerriteCore",
+    "description": "Memory usage optimizations",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 171937325,
+    "followers": 17157,
+    "license": "MIT",
+    "source_url": "https://github.com/malte0811/FerriteCore",
+    "wiki_url": null,
+    "issues_url": "https://github.com/malte0811/FerriteCore/issues",
+    "game_versions": [
+      "1.16.5",
+      "1.17",
+      "1.17.1",
+      "1.18",
+      "1.18.1",
+      "1.18.2"
+    ],
+    "categories": [
+      "optimization",
+      "utility"
+    ],
+    "published": "2021-04-03T07:04:43.971189Z",
+    "updated": "2026-03-24T18:31:50.491773Z",
+    "game_versions_count": 33
+  },
+  "krypton-fnp": {
+    "id": "JkxWVYwU",
+    "slug": "krypton-fnp",
+    "title": "Krypton Reno",
+    "description": "Provides powerful network optimization capabilities for all mainstream systems.",
+    "project_type": "mod",
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 6438924,
+    "followers": 133,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/404Setup/KryptonReno",
+    "wiki_url": null,
+    "issues_url": "https://github.com/404Setup/KryptonReno/issues",
+    "game_versions": [
+      "1.18.2",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4",
+      "1.20.1",
+      "1.20.2"
+    ],
+    "categories": [
+      "optimization",
+      "utility"
+    ],
+    "published": "2025-05-19T14:39:04.585940Z",
+    "updated": "2026-07-09T05:27:20.330835Z",
+    "game_versions_count": 24
+  },
+  "memoryleakfix": {
+    "id": "NRjRiSSD",
+    "slug": "memoryleakfix",
+    "title": "Memory Leak Fix",
+    "description": "A mod that fixes random memory leaks for both the client and server",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "quilt"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 39332319,
+    "followers": 5797,
+    "license": "LGPL-2.1-only",
+    "source_url": "https://github.com/fxmorin/memoryLeakFix",
+    "wiki_url": null,
+    "issues_url": "https://github.com/fxmorin/memoryLeakFix/issues",
+    "game_versions": [
+      "1.14.4",
+      "1.15",
+      "1.15.1",
+      "1.15.2",
+      "1.16",
+      "1.16.1"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2022-05-25T14:57:06.172838Z",
+    "updated": "2024-01-06T15:23:23.935326Z",
+    "game_versions_count": 57
+  },
+  "midnightlib": {
+    "id": "codAaoxh",
+    "slug": "midnightlib",
+    "title": "MidnightLib",
+    "description": "Common library providing a lightweight configuration system",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 31916079,
+    "followers": 1667,
+    "license": "MIT",
+    "source_url": "https://github.com/TeamMidnightDust/MidnightLib",
+    "wiki_url": "https://midnightdust.eu/wiki/midnightlib/",
+    "issues_url": "https://github.com/TeamMidnightDust/MidnightLib/issues/",
+    "game_versions": [
+      "1.17",
+      "1.17-pre1",
+      "1.17-pre2",
+      "1.17-pre3",
+      "1.17-pre4",
+      "1.17-pre5"
+    ],
+    "categories": [
+      "library",
+      "utility"
+    ],
+    "published": "2021-06-01T14:51:21.610099Z",
+    "updated": "2026-10-14T22:49:55.744688Z",
+    "game_versions_count": 60
+  },
+  "mobtimizations": {
+    "id": "Kbz7UydC",
+    "slug": "mobtimizations",
+    "title": "Mobtimizations - Entity Performance Fixes",
+    "description": "Optimizes a lot of tasks that Entity AI wastefully performs, minimal effect on gameplay.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "required",
+    "server_side": "required",
+    "downloads": 1981243,
+    "followers": 187,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": "https://github.com/Corosauce/mobtimizations/",
+    "wiki_url": null,
+    "issues_url": "https://github.com/Corosauce/mobtimizations/issues",
+    "game_versions": [
+      "1.18.2",
+      "1.19.2",
+      "1.20.1"
+    ],
+    "categories": [
+      "mobs",
+      "optimization",
+      "utility"
+    ],
+    "published": "2024-02-25T17:55:06.286919Z",
+    "updated": "2024-02-25T18:02:23.420363Z",
+    "game_versions_count": 3
+  },
+  "modernfix": {
+    "id": "nmDcB62a",
+    "slug": "modernfix",
+    "title": "ModernFix",
+    "description": "All-in-one mod that improves performance, reduces memory usage, and fixes many bugs. Compatible with all your favorite performance mods!",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 86042309,
+    "followers": 7351,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/embeddedt/ModernFix",
+    "wiki_url": "https://github.com/embeddedt/ModernFix/wiki",
+    "issues_url": "https://github.com/embeddedt/ModernFix/issues",
+    "game_versions": [
+      "1.16.4",
+      "1.16.5",
+      "1.18.2",
+      "1.19.2",
+      "1.19.4",
+      "1.20"
+    ],
+    "categories": [
+      "optimization",
+      "utility"
+    ],
+    "published": "2023-04-16T20:56:18.092938Z",
+    "updated": "2026-11-28T02:21:22.524510Z",
+    "game_versions_count": 30
+  },
+  "notenoughrecipebook": {
+    "id": "bQh7xzFq",
+    "slug": "notenoughrecipebook",
+    "title": "Not Enough Recipe Book [NERB]",
+    "description": "Completely removes recipe book from the game, optimizing player data.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "required",
+    "server_side": "required",
+    "downloads": 8930489,
+    "followers": 599,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": "https://github.com/SSKirillSS/nerb",
+    "wiki_url": null,
+    "issues_url": "https://github.com/SSKirillSS/nerb/issues",
+    "game_versions": [
+      "1.18.2",
+      "1.19.2",
+      "1.19.4",
+      "1.20",
+      "1.20.1",
+      "1.20.2"
+    ],
+    "categories": [
+      "optimization",
+      "utility"
+    ],
+    "published": "2023-09-07T10:32:20.545713Z",
+    "updated": "2026-11-12T11:50:29.988566Z",
+    "game_versions_count": 17
+  },
+  "packet-fixer": {
+    "id": "c7m1mi73",
+    "slug": "packet-fixer",
+    "title": "Packet Fixer",
+    "description": "A simple mod to fix various problems with packets, nbt and timeouts.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 32188586,
+    "followers": 1291,
+    "license": "MIT",
+    "source_url": "https://github.com/TonimatasDEV/PacketFixer",
+    "wiki_url": null,
+    "issues_url": "https://github.com/TonimatasDEV/PacketFixer/issues",
+    "game_versions": [
+      "1.12.2",
+      "1.15",
+      "1.15.1",
+      "1.15.2",
+      "1.16.5",
+      "1.17.1"
+    ],
+    "categories": [
+      "optimization",
+      "utility"
+    ],
+    "published": "2022-11-02T15:48:56.445113Z",
+    "updated": "2026-09-20T13:44:58.949135Z",
+    "game_versions_count": 38
+  },
+  "resourceful-config": {
+    "id": "M1953qlQ",
+    "slug": "resourceful-config",
+    "title": "Resourceful Config",
+    "description": "Resourceful Config is a mod that allows for developers to make cross-platform configs",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 27671749,
+    "followers": 778,
+    "license": "MIT",
+    "source_url": "https://github.com/Team-Resourceful/Resourceful-Config",
+    "wiki_url": "https://config.wiki.teamresourceful.com/",
+    "issues_url": "https://github.com/Team-Resourceful/Resourceful-Config/issues",
+    "game_versions": [
+      "1.19.2",
+      "1.19.3",
+      "1.19.4",
+      "1.20",
+      "1.20.1",
+      "1.20.2"
+    ],
+    "categories": [
+      "library"
+    ],
+    "published": "2022-11-28T01:11:50.632330Z",
+    "updated": "2026-10-08T03:11:16.870800Z",
+    "game_versions_count": 25
+  },
+  "saturn": {
+    "id": "2eT495vq",
+    "slug": "saturn",
+    "title": "Saturn",
+    "description": "A performance mod designed to optimize Minecraft's memory usage.",
+    "project_type": "mod",
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 5879925,
+    "followers": 413,
+    "license": "LGPL-3.0-only",
+    "source_url": null,
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.16.5",
+      "1.18.2",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4",
+      "1.20.1"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2022-11-02T05:46:48.474943Z",
+    "updated": "2025-01-30T17:18:06.747923Z",
+    "game_versions_count": 10
+  },
+  "shatterbyte-lib": {
+    "id": "RH2KUdKJ",
+    "slug": "shatterbyte-lib",
+    "title": "ShatterLib | OctoLib",
+    "description": "Collection of shared code for OctoStudios' mods",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "required",
+    "server_side": "required",
+    "downloads": 18001980,
+    "followers": 534,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": "https://github.com/Octo-Studios/octo-lib",
+    "wiki_url": null,
+    "issues_url": "https://github.com/Octo-Studios/octo-lib/issues",
+    "game_versions": [
+      "1.18.2",
+      "1.19.2",
+      "1.20.1",
+      "1.20.2",
+      "1.21",
+      "1.21.1"
+    ],
+    "categories": [
+      "library"
+    ],
+    "published": "2023-11-27T10:53:12.598219Z",
+    "updated": "2026-11-25T13:09:29.055723Z",
+    "game_versions_count": 16
+  },
+  "spark": {
+    "id": "l6YH9Als",
+    "slug": "spark",
+    "title": "spark",
+    "description": "spark is a performance profiler for Minecraft clients, servers and proxies.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 24914233,
+    "followers": 2240,
+    "license": "GPL-3.0-only",
+    "source_url": "https://github.com/lucko/spark",
+    "wiki_url": "https://spark.lucko.me/docs",
+    "issues_url": "https://github.com/lucko/spark/issues",
+    "game_versions": [
+      "1.16.5",
+      "1.17.1",
+      "1.18",
+      "1.18.1",
+      "1.18.2",
+      "1.19"
+    ],
+    "categories": [
+      "utility"
+    ],
+    "published": "2021-06-04T13:36:54.735179Z",
+    "updated": "2026-09-19T07:44:39.577210Z",
+    "game_versions_count": 34
+  },
+  "starlight-forge": {
+    "id": "iRfIGC1s",
+    "slug": "starlight-forge",
+    "title": "Starlight (Forge)",
+    "description": "Rewrites the light engine to fix lighting performance and lighting errors",
+    "project_type": "mod",
+    "loaders": [
+      "forge"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 16160712,
+    "followers": 416,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/PaperMC/Starlight",
+    "wiki_url": null,
+    "issues_url": "https://github.com/PaperMC/Starlight/issues",
+    "game_versions": [
+      "1.17.1",
+      "1.18.1",
+      "1.18.2",
+      "1.19",
+      "1.19.1",
+      "1.19.2"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2021-09-12T18:30:52.613317Z",
+    "updated": "2023-10-27T08:19:50.680742Z",
+    "game_versions_count": 10
+  },
+  "ai-improvements": {
+    "id": "DSVgwcji",
+    "slug": "ai-improvements",
+    "title": "AI Improvements: Performance Tuning",
+    "description": "Performance improvements for vanilla AI, with  the ability to turn off certain AI behaviors",
+    "project_type": "mod",
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 14852673,
+    "followers": 558,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": "https://github.com/BuiltBrokenModding/AI-Improvements",
+    "wiki_url": null,
+    "issues_url": "https://github.com/BuiltBrokenModding/AI-Improvements/issues",
+    "game_versions": [
+      "1.10.2",
+      "1.12.2",
+      "1.14.4",
+      "1.15.2",
+      "1.16.5",
+      "1.17.1"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2023-04-16T18:51:48.421272Z",
+    "updated": "2026-10-03T09:08:48.203865Z",
+    "game_versions_count": 35
+  },
+  "async-locator": {
+    "id": "rkN8aqci",
+    "slug": "async-locator",
+    "title": "Async Locator",
+    "description": "Changes the searching of features to be asynchronous to mitigate associated lag",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 6917554,
+    "followers": 146,
+    "license": "MIT",
+    "source_url": "https://github.com/thebrightspark/AsyncLocator",
+    "wiki_url": null,
+    "issues_url": "https://github.com/thebrightspark/AsyncLocator/issues",
+    "game_versions": [
+      "1.18.2",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4",
+      "1.20",
+      "1.20.1"
+    ],
+    "categories": [
+      "library",
+      "optimization",
+      "utility"
+    ],
+    "published": "2022-12-23T21:26:01.858552Z",
+    "updated": "2023-06-24T17:36:56.518033Z",
+    "game_versions_count": 7
+  },
+  "get-it-together-drops": {
+    "id": "T0OUgf8P",
+    "slug": "get-it-together-drops",
+    "title": "Get It Together, Drops!",
+    "description": "Adds tags and configuration options for defining how dropped items should combine.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 2020474,
+    "followers": 333,
+    "license": "MIT",
+    "source_url": "https://github.com/bl4ckscor3/GetItTogetherDrops",
+    "wiki_url": null,
+    "issues_url": "https://github.com/bl4ckscor3/GetItTogetherDrops/issues",
+    "game_versions": [
+      "1.12.2",
+      "1.15.2",
+      "1.16.5",
+      "1.17.1",
+      "1.18.2",
+      "1.19.2"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2022-11-17T13:37:00.113479Z",
+    "updated": "2026-10-03T09:26:01.671220Z",
+    "game_versions_count": 31
+  },
+  "ksyxis": {
+    "id": "2ecVyZ49",
+    "slug": "ksyxis",
+    "title": "Ksyxis",
+    "description": "Speed up your world loading by removing unneeded chunks.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "legacy-fabric",
+      "neoforge",
+      "ornithe",
+      "quilt"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 9500454,
+    "followers": 1258,
+    "license": "MIT",
+    "source_url": "https://github.com/VidTu/Ksyxis",
+    "wiki_url": "https://github.com/VidTu/Ksyxis/blob/main/docs/README.md",
+    "issues_url": "https://github.com/VidTu/Ksyxis/issues",
+    "game_versions": [
+      "1.10",
+      "1.10.1",
+      "1.10.2",
+      "1.11",
+      "1.11.1",
+      "1.11.2"
+    ],
+    "categories": [
+      "optimization",
+      "utility",
+      "worldgen"
+    ],
+    "published": "2021-10-16T22:17:54.245733Z",
+    "updated": "2026-10-08T21:00:44.344597Z",
+    "game_versions_count": 87
+  },
+  "noisium": {
+    "id": "KuNKN7d2",
+    "slug": "noisium",
+    "title": "Noisium",
+    "description": "Optimises worldgen performance for a better gameplay experience.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 25414668,
+    "followers": 3288,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/Steveplays28/noisium",
+    "wiki_url": null,
+    "issues_url": "https://github.com/Steveplays28/noisium/issues",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5"
+    ],
+    "categories": [
+      "optimization",
+      "worldgen"
+    ],
+    "published": "2023-10-30T16:01:00.818699Z",
+    "updated": "2025-06-24T21:01:43.862583Z",
+    "game_versions_count": 14
+  },
+  "radium": {
+    "id": "2gvRmQXx",
+    "slug": "radium",
+    "title": "Radium",
+    "description": "Radium is an Unofficial Fork of CaffeineMC's \"Lithium\", made to work with Forge Mod Loader.",
+    "project_type": "mod",
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 7103209,
+    "followers": 319,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/Reforged-Hub/radium-upstream",
+    "wiki_url": null,
+    "issues_url": "https://github.com/Reforged-Hub/radium-upstream/issues",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.5",
+      "1.20.6",
+      "1.21.1"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2023-06-12T15:15:08.390370Z",
+    "updated": "2024-09-20T17:02:43.529309Z",
+    "game_versions_count": 5
+  },
+  "servercore": {
+    "id": "4WWQxlQP",
+    "slug": "servercore",
+    "title": "ServerCore",
+    "description": "A mod that aims to optimize the minecraft server.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 19713835,
+    "followers": 1531,
+    "license": "MIT",
+    "source_url": "https://github.com/Wesley1808/ServerCore",
+    "wiki_url": null,
+    "issues_url": "https://github.com/Wesley1808/ServerCore/issues",
+    "game_versions": [
+      "1.17.1",
+      "1.18",
+      "1.18-pre3",
+      "1.18-pre4",
+      "1.18-pre5",
+      "1.18-pre6"
+    ],
+    "categories": [
+      "optimization",
+      "utility"
+    ],
+    "published": "2021-09-26T09:44:54.800265Z",
+    "updated": "2026-11-19T16:38:42.612031Z",
+    "game_versions_count": 38
+  },
+  "shinoyuki-betterautosave": {
+    "id": "WAXR3mM5",
+    "slug": "shinoyuki-betterautosave",
+    "title": "Shinoyuki-BetterAutoSave",
+    "description": "Async world saving for Forge 1.20.1 servers \u2014 chunk, entity and saved-data serialization moved off the main thread. Kills autosave lag spikes.",
+    "project_type": "mod",
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 34816,
+    "followers": 6,
+    "license": "AGPL-3.0-or-later",
+    "source_url": "https://github.com/xiaoxiao-cvs/Shinoyuki-BetterAutoSave",
+    "wiki_url": null,
+    "issues_url": "https://github.com/xiaoxiao-cvs/Shinoyuki-BetterAutoSave/issues",
+    "game_versions": [
+      "1.20.1",
+      "1.21.1"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2026-06-11T10:51:16.537651Z",
+    "updated": "2026-09-21T21:37:32.151744Z",
+    "game_versions_count": 2
+  },
+  "structure-layout-optimizer": {
+    "id": "ayPU0OHc",
+    "slug": "structure-layout-optimizer",
+    "title": "Structure Layout Optimizer",
+    "description": "Attempts to optimize the generation of Jigsaw Structures and NBT pieces",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 8998231,
+    "followers": 427,
+    "license": "MIT",
+    "source_url": "https://github.com/TelepathicGrunt/StructureLayoutOptimizer",
+    "wiki_url": null,
+    "issues_url": "https://github.com/TelepathicGrunt/StructureLayoutOptimizer/issues",
+    "game_versions": [
+      "1.16.1",
+      "1.16.5",
+      "1.18.2",
+      "1.19.2",
+      "1.20.1",
+      "1.21"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2024-08-20T23:48:19.343189Z",
+    "updated": "2026-11-14T22:23:16.740215Z",
+    "game_versions_count": 20
+  },
+  "anti-cords-leaker": {
+    "id": "EqJJebCO",
+    "slug": "anti-cords-leaker",
+    "title": "Anti Cords Leaker",
+    "description": "This texture packs replaces blocks that generate underground like ores and bedrock with stone and deepslate so ppl cant find youre cords with calculating where this ore/bedrock pattern is",
+    "project_type": "resourcepack",
+    "loaders": [
+      "minecraft"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 7940,
+    "followers": 0,
+    "license": "CC-BY-4.0",
+    "source_url": null,
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.14.4",
+      "1.15",
+      "1.15.1",
+      "1.15.2",
+      "1.16",
+      "1.16.1"
+    ],
+    "categories": [
+      "blocks",
+      "tweaks",
+      "utility"
+    ],
+    "published": "2026-03-30T18:37:05.038723Z",
+    "updated": "2026-10-28T22:40:34.052777Z",
+    "game_versions_count": 44
+  },
+  "badoptimizations": {
+    "id": "g96Z4WVZ",
+    "slug": "badoptimizations",
+    "title": "BadOptimizations",
+    "description": "Optimization mod that focuses on things other than rendering",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 49628361,
+    "followers": 3604,
+    "license": "ISC",
+    "source_url": "https://github.com/imthosea/BadOptimizations/",
+    "wiki_url": "https://github.com/imthosea/BadOptimizations/wiki",
+    "issues_url": "https://github.com/imthosea/BadOptimizations/issues",
+    "game_versions": [
+      "1.19.1",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4",
+      "1.20.1",
+      "1.20.2"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2023-12-03T23:38:30.615171Z",
+    "updated": "2026-11-28T00:22:55.519199Z",
+    "game_versions_count": 28
+  },
+  "bsl-shaders": {
+    "id": "Q1vvjJYV",
+    "slug": "bsl-shaders",
+    "title": "BSL Shaders",
+    "description": "Shaderpack for Minecraft: Java Edition. It's bright, colorful, and distinct.",
+    "project_type": "shader",
+    "loaders": [
+      "iris",
+      "optifine"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 32619466,
+    "followers": 6443,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": null,
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.10",
+      "1.10.1",
+      "1.10.2",
+      "1.11",
+      "1.11.1",
+      "1.11.2"
+    ],
+    "categories": [
+      "bloom",
+      "cartoon",
+      "low"
+    ],
+    "published": "2022-12-22T17:52:05.679903Z",
+    "updated": "2026-09-21T12:25:21.321877Z",
+    "game_versions_count": 76
+  },
+  "complementary-reimagined": {
+    "id": "HVnmMxH1",
+    "slug": "complementary-reimagined",
+    "title": "Complementary Shaders - Reimagined",
+    "description": "Preserving the elements of Minecraft with exceptional quality, detail, and performance.",
+    "project_type": "shader",
+    "loaders": [
+      "iris",
+      "optifine"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 74631067,
+    "followers": 11778,
+    "license": "LicenseRef-Custom",
+    "source_url": "https://github.com/ComplementaryDevelopment/ComplementaryReimagined",
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.10",
+      "1.10.1",
+      "1.10.2",
+      "1.11",
+      "1.11.1",
+      "1.11.2"
+    ],
+    "categories": [
+      "colored-lighting",
+      "vanilla-like"
+    ],
+    "published": "2022-12-22T17:51:34.452046Z",
+    "updated": "2026-11-18T17:18:09.316616Z",
+    "game_versions_count": 76
+  },
+  "cull-leaves": {
+    "id": "GNxdLCoP",
+    "slug": "cull-leaves",
+    "title": "Cull Leaves",
+    "description": "Adds culling to leaf blocks, providing a huge performance boost over vanilla.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 11241749,
+    "followers": 2328,
+    "license": "MIT",
+    "source_url": "https://github.com/TeamMidnightDust/CullLeaves",
+    "wiki_url": null,
+    "issues_url": "https://github.com/TeamMidnightDust/CullLeaves/issues",
+    "game_versions": [
+      "1.16",
+      "1.16.1",
+      "1.16.2",
+      "1.16.3",
+      "1.16.4",
+      "1.16.5"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2021-01-01T13:46:00.961732Z",
+    "updated": "2026-10-10T18:18:40.098555Z",
+    "game_versions_count": 54
+  },
+  "dynamic-fps": {
+    "id": "LQ3K71Q1",
+    "slug": "dynamic-fps",
+    "title": "Dynamic FPS",
+    "description": "Reduce resource usage while Minecraft is in the background, idle, or on battery.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 73973922,
+    "followers": 9238,
+    "license": "MIT",
+    "source_url": "https://go.lostluma.net/dynamic-fps-source",
+    "wiki_url": null,
+    "issues_url": "https://go.lostluma.net/dynamic-fps-issues",
+    "game_versions": [
+      "1.14.3",
+      "1.14.4",
+      "1.15",
+      "1.15.1",
+      "1.15.2",
+      "1.16.2"
+    ],
+    "categories": [
+      "management",
+      "optimization",
+      "utility"
+    ],
+    "published": "2020-12-01T15:57:46.862046Z",
+    "updated": "2026-09-16T18:53:21.466715Z",
+    "game_versions_count": 190
+  },
+  "embeddium": {
+    "id": "sk9rgfiA",
+    "slug": "embeddium",
+    "title": "Embeddium",
+    "description": "A powerful, mod-friendly, FOSS client performance mod for NeoForge",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 38645931,
+    "followers": 2071,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/FiniteReality/embeddium",
+    "wiki_url": null,
+    "issues_url": "https://github.com/FiniteReality/embeddium/issues",
+    "game_versions": [
+      "1.16.5",
+      "1.18.2",
+      "1.19.2",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2023-09-01T13:13:55.152605Z",
+    "updated": "2025-01-24T01:04:56.784783Z",
+    "game_versions_count": 23
+  },
+  "entityculling": {
+    "id": "NNAgCjsB",
+    "slug": "entityculling",
+    "title": "Entity Culling",
+    "description": "Using async path-tracing to hide Block-/Entities that are not visible",
+    "project_type": "mod",
+    "loaders": [
+      "babric",
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 194887623,
+    "followers": 18473,
+    "license": "LicenseRef-tr7zw-Protective-License",
+    "source_url": "https://github.com/tr7zw/EntityCulling",
+    "wiki_url": null,
+    "issues_url": "https://github.com/tr7zw/EntityCulling/issues",
+    "game_versions": [
+      "1.12.2",
+      "1.16",
+      "1.16.1",
+      "1.16.2",
+      "1.16.3",
+      "1.16.4"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2022-05-25T10:09:09.784330Z",
+    "updated": "2026-11-22T14:40:15.315447Z",
+    "game_versions_count": 45
+  },
+  "immediatelyfast": {
+    "id": "5ZwdcRci",
+    "slug": "immediatelyfast",
+    "title": "ImmediatelyFast",
+    "description": "Speed up immediate mode rendering in Minecraft",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 141644165,
+    "followers": 12122,
+    "license": "LGPL-3.0-or-later",
+    "source_url": "https://github.com/RaphiMC/ImmediatelyFast",
+    "wiki_url": null,
+    "issues_url": "https://github.com/RaphiMC/ImmediatelyFast/issues",
+    "game_versions": [
+      "1.18.2",
+      "1.19",
+      "1.19.1",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2022-10-01T16:19:12.500476Z",
+    "updated": "2026-10-13T19:56:39.171283Z",
+    "game_versions_count": 30
+  },
+  "kerria-opt": {
+    "id": "f0ruQTF7",
+    "slug": "kerria-opt",
+    "title": "Kerria",
+    "description": "Faster texture animation",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 1167929,
+    "followers": 72,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/decce6/Kerria",
+    "wiki_url": null,
+    "issues_url": "https://github.com/decce6/Kerria/issues",
+    "game_versions": [
+      "1.16.5",
+      "1.18.2",
+      "1.19",
+      "1.19.1",
+      "1.19.2",
+      "1.19.3"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2026-04-03T21:11:44.551320Z",
+    "updated": "2026-11-16T06:08:24.752849Z",
+    "game_versions_count": 15
+  },
+  "obe": {
+    "id": "AtOSAunf",
+    "slug": "obe",
+    "title": "Optimized Block Entities [OBE]",
+    "description": "A client-side optimization mod to make block entities render faster",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 2631377,
+    "followers": 248,
+    "license": "LGPL-3.0-or-later",
+    "source_url": "https://github.com/maDU59/OptimisedBlockEntities",
+    "wiki_url": null,
+    "issues_url": "https://github.com/maDU59/OptimisedBlockEntities/issues",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.21",
+      "1.21.1",
+      "1.21.10",
+      "1.21.11"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2026-06-10T15:18:29.406611Z",
+    "updated": "2026-12-01T13:07:54.228940Z",
+    "game_versions_count": 23
+  },
+  "oculus": {
+    "id": "GchcoXML",
+    "slug": "oculus",
+    "title": "Oculus",
+    "description": "Unofficial Fork of \"Iris\", made to work with FML",
+    "project_type": "mod",
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 39244589,
+    "followers": 1407,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/Asek3/Oculus",
+    "wiki_url": null,
+    "issues_url": "https://github.com/Asek3/Oculus/issues",
+    "game_versions": [
+      "1.16.5",
+      "1.18.2",
+      "1.19",
+      "1.19.1",
+      "1.19.2",
+      "1.19.4"
+    ],
+    "categories": [
+      "decoration",
+      "optimization"
+    ],
+    "published": "2022-07-02T10:02:12.932789Z",
+    "updated": "2024-12-24T23:47:00.856809Z",
+    "game_versions_count": 8
+  },
+  "rrls": {
+    "id": "ZP7xHXtw",
+    "slug": "rrls",
+    "title": "Remove Reloading Screen",
+    "description": "Makes resource packs load in the background, allowing you to do other things while waiting!",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 29330281,
+    "followers": 2551,
+    "license": "OSL-3.0",
+    "source_url": "https://github.com/dima-dencep/rrls",
+    "wiki_url": null,
+    "issues_url": "https://github.com/dima-dencep/rrls/issues",
+    "game_versions": [
+      "1.16.5",
+      "1.18.2",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4",
+      "1.20"
+    ],
+    "categories": [
+      "optimization",
+      "utility"
+    ],
+    "published": "2023-03-02T18:52:55.113689Z",
+    "updated": "2026-11-22T20:24:15.366707Z",
+    "game_versions_count": 35
+  },
+  "rubidium-extra": {
+    "id": "oY2B1pjg",
+    "slug": "rubidium-extra",
+    "title": "Embeddium (Rubidium) Extra",
+    "description": "Port of Sodium Extra to work with Embeddium/Rubidium on (Neo)Forge",
+    "project_type": "mod",
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 8967115,
+    "followers": 476,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/dima-dencep/rubidium-extra",
+    "wiki_url": "https://github.com/FlashyReese/sodium-extra-fabric/wiki",
+    "issues_url": "https://github.com/dima-dencep/rubidium-extra/issues",
+    "game_versions": [
+      "1.16",
+      "1.16.1",
+      "1.16.2",
+      "1.16.3",
+      "1.16.4",
+      "1.16.5"
+    ],
+    "categories": [
+      "cursed",
+      "utility"
+    ],
+    "published": "2022-08-03T10:46:44.710306Z",
+    "updated": "2025-08-07T18:15:17.291420Z",
+    "game_versions_count": 19
+  },
+  "sildurs-vibrant-shaders": {
+    "id": "z8EjLYqN",
+    "slug": "sildurs-vibrant-shaders",
+    "title": "Sildur's Vibrant Shaders",
+    "description": "Very optimized shaderpack for MC: Java edition, around since 2012!\nRuns on any hardware and supports every MC version since 1.7.10.",
+    "project_type": "shader",
+    "loaders": [
+      "iris",
+      "optifine"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 818517,
+    "followers": 255,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": null,
+    "wiki_url": null,
+    "issues_url": "https://github.com/Sildurs-shaders/sildurs-shaders.github.io/issues",
+    "game_versions": [
+      "1.10",
+      "1.10.1",
+      "1.10.2",
+      "1.11",
+      "1.11.1",
+      "1.11.2"
+    ],
+    "categories": [
+      "atmosphere",
+      "fantasy",
+      "semi-realistic"
+    ],
+    "published": "2026-05-23T00:57:08.591298Z",
+    "updated": "2026-09-15T19:20:12.136825Z",
+    "game_versions_count": 76
+  },
+  "chunky": {
+    "id": "fALzjamp",
+    "slug": "chunky",
+    "title": "Chunky",
+    "description": "Pre-generates chunks, quickly and efficiently",
+    "project_type": "mod",
+    "loaders": [
+      "bukkit",
+      "fabric",
+      "folia",
+      "forge",
+      "neoforge",
+      "paper",
+      "spigot",
+      "sponge"
+    ],
+    "client_side": "optional",
+    "server_side": "optional",
+    "downloads": 20896298,
+    "followers": 6709,
+    "license": "GPL-3.0-only",
+    "source_url": "https://github.com/pop4959/Chunky",
+    "wiki_url": "https://github.com/pop4959/Chunky/wiki",
+    "issues_url": "https://github.com/pop4959/Chunky/issues",
+    "game_versions": [
+      "1.13.2",
+      "1.14",
+      "1.14.1",
+      "1.14.2",
+      "1.14.3",
+      "1.14.4"
+    ],
+    "categories": [
+      "optimization",
+      "utility",
+      "worldgen"
+    ],
+    "published": "2021-04-04T21:18:30.574917Z",
+    "updated": "2026-11-04T03:02:04.095140Z",
+    "game_versions_count": 49
+  },
+  "anti-xray": {
+    "id": "sml2FMaA",
+    "slug": "anti-xray",
+    "title": "AntiXray",
+    "description": "A lightweight mod that allows server owners to combat xrayers.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 640003,
+    "followers": 695,
+    "license": "MIT",
+    "source_url": "https://github.com/DrexHD/FabricAntiXray",
+    "wiki_url": null,
+    "issues_url": "https://github.com/DrexHD/FabricAntiXray/issues",
+    "game_versions": [
+      "1.16.5",
+      "1.17",
+      "1.17.1",
+      "1.18",
+      "1.18.1",
+      "1.18.2"
+    ],
+    "categories": [
+      "management",
+      "technology",
+      "utility"
+    ],
+    "published": "2021-08-10T16:37:08.593052Z",
+    "updated": "2026-10-16T14:55:36.553724Z",
+    "game_versions_count": 57
+  },
+  "beautified-chat-server": {
+    "id": "C00Y5Ci9",
+    "slug": "beautified-chat-server",
+    "title": "Beautified Chat [Server]",
+    "description": "\ud83d\udcac A highly configurable mod to change the style and colour of chat messages with optional ranks server-wide.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 63921,
+    "followers": 136,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": "https://github.com/Serilum/Beautified-Chat-Server",
+    "wiki_url": null,
+    "issues_url": "https://github.com/Serilum/.issue-tracker/issues?q=state:open+label:\"Mod:+Beautified+Chat+Server\"",
+    "game_versions": [
+      "1.16.5",
+      "1.18.2",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4",
+      "1.20"
+    ],
+    "categories": [
+      "social"
+    ],
+    "published": "2022-09-01T15:36:39.210113Z",
+    "updated": "2026-11-30T14:49:27.571163Z",
+    "game_versions_count": 29
+  },
+  "combatlog": {
+    "id": "nNnLt4Jb",
+    "slug": "combatlog",
+    "title": "Combatlog",
+    "description": "Tags players in combat after PvP damage and kills anyone who logs out mid-fight. Server-side, configurable, with a command alternative and escape blocking.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 61902,
+    "followers": 44,
+    "license": "MIT",
+    "source_url": "https://github.com/WildToastyMop/CombatLog",
+    "wiki_url": null,
+    "issues_url": "https://github.com/WildToastyMop/CombatLog/issues",
+    "game_versions": [
+      "1.16.5",
+      "1.18.2",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4",
+      "1.20"
+    ],
+    "categories": [
+      "utility"
+    ],
+    "published": "2022-09-01T15:14:30.312431Z",
+    "updated": "2026-11-26T21:42:39.960954Z",
+    "game_versions_count": 26
+  },
+  "tpa-teleport": {
+    "id": "D6SzkjIt",
+    "slug": "tpa-teleport",
+    "title": "/Tpa Teleport",
+    "description": "Allows you to /tpa request other players, /tpa here other players, accept and deny requests.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 30708,
+    "followers": 5,
+    "license": "MIT",
+    "source_url": null,
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.12",
+      "1.12.1",
+      "1.12.2",
+      "1.16.5",
+      "1.17.1",
+      "1.18"
+    ],
+    "categories": [
+      "social",
+      "utility"
+    ],
+    "published": "2026-02-22T06:07:10.818581Z",
+    "updated": "2026-04-28T13:04:30.110266Z",
+    "game_versions_count": 33
+  },
+  "ultimateantiseedcracker": {
+    "id": "4PxXKlFu",
+    "slug": "ultimateantiseedcracker",
+    "title": "UltimateAntiSeedCracker",
+    "description": "Datapack to protect seed from any hacking",
+    "project_type": "mod",
+    "loaders": [
+      "datapack"
+    ],
+    "client_side": "optional",
+    "server_side": "required",
+    "downloads": 987,
+    "followers": 8,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": null,
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4"
+    ],
+    "categories": [
+      "worldgen"
+    ],
+    "published": "2024-03-10T08:13:53.575979Z",
+    "updated": "2024-03-10T08:16:59.291130Z",
+    "game_versions_count": 4
+  },
+  "veinminer": {
+    "id": "OhduvhIc",
+    "slug": "veinminer",
+    "title": "VeinMiner",
+    "description": "Mine the whole vein on mining a single ore/block. Make the tedious mining experience to something satisfying and fun! FTB Ultimine alternative",
+    "project_type": "mod",
+    "loaders": [
+      "bukkit",
+      "datapack",
+      "fabric",
+      "folia",
+      "forge",
+      "neoforge",
+      "paper",
+      "purpur",
+      "quilt",
+      "spigot"
+    ],
+    "client_side": "optional",
+    "server_side": "required",
+    "downloads": 109471692,
+    "followers": 7218,
+    "license": "AGPL-3.0-only",
+    "source_url": "https://github.com/MiraculixxT/Veinminer",
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.17",
+      "1.17.1",
+      "1.18",
+      "1.18.1",
+      "1.18.2",
+      "1.19"
+    ],
+    "categories": [
+      "equipment",
+      "game-mechanics",
+      "utility"
+    ],
+    "published": "2023-05-24T19:31:57.085345Z",
+    "updated": "2026-12-01T13:39:59.833961Z",
+    "game_versions_count": 34
+  },
+  "craftengine": {
+    "id": "tRX6FMfQ",
+    "slug": "craftengine",
+    "title": "CraftEngine",
+    "description": "serverside mod framework for custom items, blocks, recipes and more",
+    "project_type": "mod",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 30096,
+    "followers": 228,
+    "license": "GPL-3.0-only",
+    "source_url": "https://github.com/Xiao-MoMi/craft-engine",
+    "wiki_url": "https://xiao-momi.github.io/craft-engine-wiki/",
+    "issues_url": "https://github.com/Xiao-MoMi/craft-engine/issues",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5"
+    ],
+    "categories": [
+      "game-mechanics",
+      "management",
+      "utility"
+    ],
+    "published": "2025-04-12T18:46:03.170263Z",
+    "updated": "2026-11-27T18:17:08.362298Z",
+    "game_versions_count": 24
+  },
+  "huskhomes": {
+    "id": "J6U9o3JG",
+    "slug": "huskhomes",
+    "title": "HuskHomes",
+    "description": "The powerful & intuitive set homes, warps, and teleports plugin/mod",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot",
+      "sponge"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 246125,
+    "followers": 414,
+    "license": "Apache-2.0",
+    "source_url": "https://github.com/WiIIiam278/HuskHomes/",
+    "wiki_url": "https://william278.net/docs/huskhomes",
+    "issues_url": "https://github.com/WiIIiam278/HuskHomes/issues",
+    "game_versions": [
+      "1.16.5",
+      "1.17",
+      "1.17.1",
+      "1.18",
+      "1.18.1",
+      "1.18.2"
+    ],
+    "categories": [
+      "management",
+      "transportation",
+      "utility"
+    ],
+    "published": "2022-08-14T20:07:33.488660Z",
+    "updated": "2026-10-29T17:24:34.481856Z",
+    "game_versions_count": 33
+  },
+  "simple-player-heads": {
+    "id": "n24AL2Sz",
+    "slug": "simple-player-heads",
+    "title": "Simple Player Heads",
+    "description": "Customizable mod for dropping players' heads",
+    "project_type": "mod",
+    "loaders": [
+      "bukkit",
+      "fabric",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 1975,
+    "followers": 5,
+    "license": "MIT",
+    "source_url": "https://github.com/iSlavok/Simple-Player-Heads",
+    "wiki_url": null,
+    "issues_url": "https://github.com/iSlavok/Simple-Player-Heads/issues",
+    "game_versions": [
+      "1.18",
+      "1.18.1",
+      "1.18.2",
+      "1.19",
+      "1.19.1",
+      "1.19.2"
+    ],
+    "categories": [
+      "decoration",
+      "game-mechanics",
+      "utility"
+    ],
+    "published": "2024-07-16T10:19:01.777962Z",
+    "updated": "2026-07-27T06:16:24.957363Z",
+    "game_versions_count": 31
+  },
+  "treechopperultra": {
+    "id": "iMNl8Px9",
+    "slug": "treechopperultra",
+    "title": "TreeChopperUltra",
+    "description": "TreeChopperUltra is a modern Minecraft tree felling plugin for Paper, Spigot and Folia servers. Break one log with an axe and the whole tree falls with animation, auto-replant, leaf decay and player-placed log protection.",
+    "project_type": "mod",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 2662,
+    "followers": 5,
+    "license": "MIT",
+    "source_url": "https://github.com/Etoryx/TreeChopper",
+    "wiki_url": null,
+    "issues_url": "https://github.com/Etoryx/TreeChopper/issues",
+    "game_versions": [
+      "1.16",
+      "1.16.1",
+      "1.16.2",
+      "1.16.3",
+      "1.16.4",
+      "1.16.5"
+    ],
+    "categories": [
+      "game-mechanics",
+      "utility"
+    ],
+    "published": "2026-03-08T22:03:07.445992Z",
+    "updated": "2026-11-27T02:42:53.408898Z",
+    "game_versions_count": 40
+  },
+  "zitemstacker": {
+    "id": "fIxhH5IG",
+    "slug": "zitemstacker",
+    "title": "zItemStacker",
+    "description": "Allows you to stack your items to reduce the number of items on the floor",
+    "project_type": "mod",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 3257,
+    "followers": 5,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/Maxlego08/zItemStacker",
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.10",
+      "1.10.1",
+      "1.10.2",
+      "1.11",
+      "1.11.1",
+      "1.11.2"
+    ],
+    "categories": [
+      "adventure",
+      "game-mechanics",
+      "optimization"
+    ],
+    "published": "2025-06-25T10:46:20.161051Z",
+    "updated": "2026-09-14T22:12:02.189126Z",
+    "game_versions_count": 79
+  },
+  "smart-optimizer": {
+    "id": "lEJHtKfF",
+    "slug": "smart-optimizer",
+    "title": "Smart Optimizer",
+    "description": "An optimizer that watches your server's RAM and TPS and lowers view distance, simulation distance and mob AI when things start getting heavy",
+    "project_type": "mod",
+    "loaders": [
+      "bukkit",
+      "fabric",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "client_side": "unknown",
+    "server_side": "unknown",
+    "downloads": 5078,
+    "followers": 8,
+    "license": "LicenseRef-All-Rights-Reserved",
+    "source_url": null,
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5"
+    ],
+    "categories": [
+      "management",
+      "optimization",
+      "technology"
+    ],
+    "published": "2026-03-13T02:49:00.983871Z",
+    "updated": "2026-09-10T00:16:21.132310Z",
+    "game_versions_count": 23
+  },
+  "autosaveall": {
+    "id": "j8o6grOV",
+    "slug": "autosaveall",
+    "title": "AutoSaveAll",
+    "description": "AutoSaveAll is a lightweight Paper/Spigot plugin that automatically runs the save-all command at configurable intervals to prevent data loss. It supports Minecraft versions 1.13 through 1.21 and includes features like chat broadcasts, random",
+    "project_type": "mod",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 840,
+    "followers": 1,
+    "license": "MIT",
+    "source_url": null,
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.13",
+      "1.13.1",
+      "1.13.2",
+      "1.14",
+      "1.14.1",
+      "1.14.2"
+    ],
+    "categories": [
+      "game-mechanics",
+      "optimization",
+      "storage"
+    ],
+    "published": "2026-04-12T03:27:08.801636Z",
+    "updated": "2026-09-20T13:54:39.468323Z",
+    "game_versions_count": 51
+  },
+  "iris": {
+    "id": "YL57xq9U",
+    "slug": "iris",
+    "title": "Iris Shaders",
+    "description": "A modern shader pack loader for Minecraft intended to be compatible with existing OptiFine shader packs",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 199161495,
+    "followers": 31069,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/IrisShaders/Iris",
+    "wiki_url": null,
+    "issues_url": "https://github.com/IrisShaders/Iris/issues",
+    "game_versions": [
+      "1.16.5",
+      "1.17",
+      "1.17.1",
+      "1.18",
+      "1.18.1",
+      "1.18.2"
+    ],
+    "categories": [
+      "decoration",
+      "optimization"
+    ],
+    "published": "2021-05-27T05:11:15.690120Z",
+    "updated": "2026-09-30T02:58:24.095409Z",
+    "game_versions_count": 35
+  },
+  "sodium": {
+    "id": "AANobbMI",
+    "slug": "sodium",
+    "title": "Sodium",
+    "description": "A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 259127660,
+    "followers": 43256,
+    "license": "LicenseRef-Polyform-Shield-1.0.0",
+    "source_url": "https://github.com/CaffeineMC/sodium",
+    "wiki_url": "https://github.com/CaffeineMC/sodium/wiki",
+    "issues_url": "https://github.com/CaffeineMC/sodium/issues",
+    "game_versions": [
+      "1.16.3",
+      "1.16.4",
+      "1.16.5",
+      "1.17",
+      "1.17.1",
+      "1.18"
+    ],
+    "categories": [
+      "optimization"
+    ],
+    "published": "2021-01-03T00:53:34.185936Z",
+    "updated": "2026-11-28T21:19:38.555140Z",
+    "game_versions_count": 41
+  },
+  "sodium-extra": {
+    "id": "PtjYWJkn",
+    "slug": "sodium-extra",
+    "title": "Sodium Extra",
+    "description": "A Sodium addon that adds features that shouldn't be in Sodium.",
+    "project_type": "mod",
+    "loaders": [
+      "fabric",
+      "neoforge",
+      "quilt"
+    ],
+    "client_side": "required",
+    "server_side": "unsupported",
+    "downloads": 109953449,
+    "followers": 14029,
+    "license": "LGPL-3.0-only",
+    "source_url": "https://github.com/FlashyReese/sodium-extra-fabric",
+    "wiki_url": "https://github.com/FlashyReese/sodium-extra-fabric/wiki",
+    "issues_url": "https://github.com/FlashyReese/sodium-extra-fabric/issues",
+    "game_versions": [
+      "1.16.2",
+      "1.16.3",
+      "1.16.4",
+      "1.16.5",
+      "1.17",
+      "1.17.1"
+    ],
+    "categories": [
+      "cursed",
+      "optimization",
+      "utility"
+    ],
+    "published": "2021-02-17T04:37:04.928784Z",
+    "updated": "2026-11-29T10:06:32.695156Z",
+    "game_versions_count": 38
+  },
+  "orebfuscator": {
+    "id": "XY7PHeei",
+    "slug": "orebfuscator",
+    "title": "Orebfuscator",
+    "description": "High-Performance Anti X-Ray plugin",
+    "project_type": "mod",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 229090,
+    "followers": 254,
+    "license": "GPL-3.0-only",
+    "source_url": "https://github.com/Imprex-Development/orebfuscator",
+    "wiki_url": "https://github.com/Imprex-Development/orebfuscator/wiki",
+    "issues_url": "https://github.com/Imprex-Development/orebfuscator/issues",
+    "game_versions": [
+      "1.10",
+      "1.10.1",
+      "1.10.2",
+      "1.11",
+      "1.11.1",
+      "1.11.2"
+    ],
+    "categories": [
+      "management",
+      "utility"
+    ],
+    "published": "2023-06-12T14:39:35.704302Z",
+    "updated": "2026-09-19T17:48:24.115397Z",
+    "game_versions_count": 61
+  },
+  "lpc-chat": {
+    "id": "LOlAU5yB",
+    "slug": "lpc-chat",
+    "title": "LPC Minimessage - Chat Formatter",
+    "description": "A chat formatting with Minimessage Support plugin for LuckPerms.",
+    "project_type": "mod",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 94006,
+    "followers": 84,
+    "license": "MIT",
+    "source_url": "https://github.com/Ayont/LPC-with-minimessage",
+    "wiki_url": null,
+    "issues_url": "https://github.com/Ayont/LPC-with-minimessage/issues",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5"
+    ],
+    "categories": [
+      "decoration",
+      "social"
+    ],
+    "published": "2024-05-15T17:51:32.629514Z",
+    "updated": "2026-07-05T15:25:41.924762Z",
+    "game_versions_count": 23
+  },
+  "thesimplecombatlog": {
+    "id": "79ZvL4gp",
+    "slug": "thesimplecombatlog",
+    "title": "The Simple Combat Log",
+    "description": "The lightweight, no-nonsense solution to stop combat loggers.",
+    "project_type": "mod",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 4511,
+    "followers": 3,
+    "license": "MIT",
+    "source_url": null,
+    "wiki_url": null,
+    "issues_url": null,
+    "game_versions": [
+      "1.12.2",
+      "1.13",
+      "1.13.1",
+      "1.13.2",
+      "1.14",
+      "1.14.1"
+    ],
+    "categories": [
+      "game-mechanics",
+      "management",
+      "utility"
+    ],
+    "published": "2026-01-25T14:34:56.627614Z",
+    "updated": "2026-03-28T20:46:55.905188Z",
+    "game_versions_count": 49
+  },
+  "tpa.66666": {
+    "id": "t0Xh802L",
+    "slug": "tpa.66666",
+    "title": "TPA",
+    "description": "A simple teleportation plugin that supports Folia, compatible with Bukkit/Spigot/Paper/Folia.",
+    "project_type": "mod",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "client_side": "unsupported",
+    "server_side": "required",
+    "downloads": 157818,
+    "followers": 83,
+    "license": "GPL-3.0-only",
+    "source_url": "https://github.com/WarSkyGod/TPA",
+    "wiki_url": null,
+    "issues_url": "https://github.com/WarSkyGod/TPA/issues",
+    "game_versions": [
+      "1.10",
+      "1.10.1",
+      "1.10.2",
+      "1.11",
+      "1.11.1",
+      "1.11.2"
+    ],
+    "categories": [
+      "game-mechanics",
+      "management",
+      "utility"
+    ],
+    "published": "2024-02-15T17:39:47.384379Z",
+    "updated": "2026-11-01T07:33:32.125851Z",
+    "game_versions_count": 76
+  }
+}

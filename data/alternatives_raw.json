@@ -1,0 +1,816 @@
+{
+  "Banners (Talhanations)": [
+    {
+      "slug": "flagsh",
+      "title": "FlagsH",
+      "downloads": 1083,
+      "type": "mod",
+      "folia_version": "4.5.5",
+      "date": "2026-10-28",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/flagsh"
+    }
+  ],
+  "ChainVein": [
+    {
+      "slug": "veinminer",
+      "title": "VeinMiner",
+      "downloads": 109387762,
+      "type": "mod",
+      "folia_version": "2.4.2",
+      "date": "2025-04-06",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur"
+      ],
+      "url": "https://modrinth.com/mod/veinminer"
+    },
+    {
+      "slug": "universal-vein-miner",
+      "title": "Universal Vein Miner",
+      "downloads": 42698,
+      "type": "mod",
+      "folia_version": "2.4.0-Bukkit_Folia",
+      "date": "2026-06-24",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/universal-vein-miner"
+    },
+    {
+      "slug": "steadfast-rechargeable-tools",
+      "title": "Steadfast Rechargeable Tools",
+      "downloads": 153,
+      "type": "mod",
+      "folia_version": "1.3.0",
+      "date": "2026-07-14",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/steadfast-rechargeable-tools"
+    },
+    {
+      "slug": "veinminersmp-by-perusi",
+      "title": "VeinMiner SMP",
+      "downloads": 45,
+      "type": "mod",
+      "folia_version": "2.0.0",
+      "date": "2026-07-15",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/veinminersmp-by-perusi"
+    }
+  ],
+  "Epic Knights: Armor and Weapons": [],
+  "Siege Weapons": [],
+  "Walking Horses": [],
+  "Waystones": [],
+  "Darceno's Minecarts": [
+    {
+      "slug": "improvement-minecarts",
+      "title": "Improvement Minecarts!",
+      "downloads": 2652,
+      "type": "mod",
+      "folia_version": "1.3.0",
+      "date": "2026-10-08",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/improvement-minecarts"
+    },
+    {
+      "slug": "blockexplosionpvp",
+      "title": "Block Explosion PVP",
+      "downloads": 737,
+      "type": "mod",
+      "folia_version": "1.1",
+      "date": "2025-07-30",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/blockexplosionpvp"
+    },
+    {
+      "slug": "superexpress",
+      "title": "SuperExpress",
+      "downloads": 471,
+      "type": "mod",
+      "folia_version": "1.0",
+      "date": "2024-06-08",
+      "loaders": [
+        "folia"
+      ],
+      "url": "https://modrinth.com/mod/superexpress"
+    },
+    {
+      "slug": "gandytntkarts",
+      "title": "GaNDyTNTkarts",
+      "downloads": 81,
+      "type": "mod",
+      "folia_version": "1.0.1",
+      "date": "2026-05-06",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/gandytntkarts"
+    }
+  ],
+  "Lithostitched": [],
+  "Tectonic": [],
+  "AppleSkin": [],
+  "Jade": [],
+  "Just Enough Items (JEI)": [],
+  "Canary": [],
+  "Clumps": [
+    {
+      "slug": "starstacker",
+      "title": "StarStacker",
+      "downloads": 84,
+      "type": "mod",
+      "folia_version": "1.0",
+      "date": "2025-11-25",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/starstacker"
+    }
+  ],
+  "FerriteCore": [],
+  "Krypton Reno": [],
+  "Memory Leak Fix": [
+    {
+      "slug": "memory-leak",
+      "title": "Memory Leak",
+      "downloads": 59725,
+      "type": "mod",
+      "folia_version": "2.1.0+bukkit",
+      "date": "2026-11-23",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/memory-leak"
+    }
+  ],
+  "Mobtimizations": [
+    {
+      "slug": "optimizationforlb",
+      "title": "OptimizationForLB",
+      "downloads": 239,
+      "type": "mod",
+      "folia_version": "3.0.2",
+      "date": "2026-10-25",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/optimizationforlb"
+    }
+  ],
+  "ModernFix": [],
+  "Not Enough Recipe Book [NERB]": [],
+  "Packet Fixer": [
+    {
+      "slug": "packetevents",
+      "title": "PacketEvents",
+      "downloads": 964362,
+      "type": "mod",
+      "folia_version": "2.14.0+spigot",
+      "date": "2026-09-23",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/packetevents"
+    },
+    {
+      "slug": "packetauth",
+      "title": "Packet Auth",
+      "downloads": 9952,
+      "type": "mod",
+      "folia_version": "1.6.4",
+      "date": "2024-04-15",
+      "loaders": [
+        "bukkit",
+        "bungeecord",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot",
+        "velocity",
+        "waterfall"
+      ],
+      "url": "https://modrinth.com/mod/packetauth"
+    },
+    {
+      "slug": "interactivechat-packetevents",
+      "title": "InteractiveChat PacketEvents",
+      "downloads": 4270,
+      "type": "mod",
+      "folia_version": "1.3.2",
+      "date": "2026-10-22",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/interactivechat-packetevents"
+    },
+    {
+      "slug": "holomobhealth-packetevents",
+      "title": "HoloMobHealth PacketEvents",
+      "downloads": 1114,
+      "type": "mod",
+      "folia_version": "1.1.2",
+      "date": "2026-10-22",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/holomobhealth-packetevents"
+    },
+    {
+      "slug": "packetblocks",
+      "title": "PacketBlocks",
+      "downloads": 514,
+      "type": "mod",
+      "folia_version": "1.2.6",
+      "date": "2026-08-12",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/packetblocks"
+    },
+    {
+      "slug": "packettrigger",
+      "title": "PacketTrigger",
+      "downloads": 90,
+      "type": "mod",
+      "folia_version": "2.0.0",
+      "date": "2026-04-12",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/packettrigger"
+    }
+  ],
+  "Saturn": [],
+  "Spark": [],
+  "Starlight (Forge)": [
+    {
+      "slug": "starlight-plugin",
+      "title": "Starlight-Plugin",
+      "downloads": 1561,
+      "type": "mod",
+      "folia_version": "26.6.5",
+      "date": "2026-11-21",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/starlight-plugin"
+    }
+  ],
+  "AI Improvements": [
+    {
+      "slug": "smart-optimizer",
+      "title": "Smart Optimizer",
+      "downloads": 5067,
+      "type": "mod",
+      "folia_version": "5.0",
+      "date": "2026-09-09",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/smart-optimizer"
+    }
+  ],
+  "Async Locator": [],
+  "Get It Together, Drops!": [],
+  "Ksyxis": [],
+  "Noisium": [],
+  "Radium": [],
+  "ServerCore": [],
+  "Shinoyuki-BetterAutoSave": [
+    {
+      "slug": "autosaveall",
+      "title": "AutoSaveAll",
+      "downloads": 840,
+      "type": "mod",
+      "folia_version": "2.0.86",
+      "date": "2026-09-20",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/autosaveall"
+    }
+  ],
+  "Structure Layout Optimizer": [],
+  "Beautified Chat [Server]": [
+    {
+      "slug": "interactivechat",
+      "title": "InteractiveChat",
+      "downloads": 104074,
+      "type": "mod",
+      "folia_version": "2026.1.3",
+      "date": "2026-11-01",
+      "loaders": [
+        "bungeecord",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot",
+        "velocity",
+        "waterfall"
+      ],
+      "url": "https://modrinth.com/mod/interactivechat"
+    },
+    {
+      "slug": "lpc-chat",
+      "title": "LPC Minimessage - Chat Formatter",
+      "downloads": 93916,
+      "type": "mod",
+      "folia_version": "4.4.0",
+      "date": "2026-07-05",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/lpc-chat"
+    },
+    {
+      "slug": "carbon",
+      "title": "Carbon Chat",
+      "downloads": 35394,
+      "type": "mod",
+      "folia_version": "3.0.0-beta.26",
+      "date": "2024-01-15",
+      "loaders": [
+        "folia",
+        "paper"
+      ],
+      "url": "https://modrinth.com/mod/carbon"
+    },
+    {
+      "slug": "fairychat",
+      "title": "FairyChat",
+      "downloads": 6317,
+      "type": "mod",
+      "folia_version": "0.7.7",
+      "date": "2026-05-07",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur"
+      ],
+      "url": "https://modrinth.com/mod/fairychat"
+    },
+    {
+      "slug": "lockiprefixes",
+      "title": "LuckPermsPrefixes",
+      "downloads": 4699,
+      "type": "mod",
+      "folia_version": "1.0.0",
+      "date": "2026-01-21",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur"
+      ],
+      "url": "https://modrinth.com/mod/lockiprefixes"
+    },
+    {
+      "slug": "missing_colors",
+      "title": "Missing_Colors",
+      "downloads": 2725,
+      "type": "mod",
+      "folia_version": "3.1.1",
+      "date": "2026-11-09",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/missing_colors"
+    }
+  ],
+  "Combatlog": [
+    {
+      "slug": "eternalcombat",
+      "title": "EternalCombat",
+      "downloads": 29626,
+      "type": "mod",
+      "folia_version": "2.6.0-SNAPSHOT+3",
+      "date": "2026-10-21",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur"
+      ],
+      "url": "https://modrinth.com/mod/eternalcombat"
+    },
+    {
+      "slug": "thesimplecombatlog",
+      "title": "The Simple Combat Log",
+      "downloads": 4504,
+      "type": "mod",
+      "folia_version": "2.6.1",
+      "date": "2026-03-28",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/thesimplecombatlog"
+    },
+    {
+      "slug": "quizy-combat-log",
+      "title": "Quizy Combat Log",
+      "downloads": 4229,
+      "type": "mod",
+      "folia_version": "2.0",
+      "date": "2026-04-25",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/quizy-combat-log"
+    },
+    {
+      "slug": "combat-plugin",
+      "title": "Flaxa Combat \u2013 Advanced PvP System with Combat Tag",
+      "downloads": 2202,
+      "type": "mod",
+      "folia_version": "1.0.2",
+      "date": "2026-05-13",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/combat-plugin"
+    },
+    {
+      "slug": "outcombatlog",
+      "title": "OutCombatLog",
+      "downloads": 742,
+      "type": "mod",
+      "folia_version": "2.8",
+      "date": "2026-04-01",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/outcombatlog"
+    },
+    {
+      "slug": "combatlogsmp-by-perusi",
+      "title": "CombatLog SMP",
+      "downloads": 42,
+      "type": "mod",
+      "folia_version": "2.0.0",
+      "date": "2026-07-15",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/combatlogsmp-by-perusi"
+    }
+  ],
+  "TPA Teleport": [
+    {
+      "slug": "tpa.66666",
+      "title": "TPA",
+      "downloads": 157665,
+      "type": "mod",
+      "folia_version": "4.0.2",
+      "date": "2026-11-01",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/tpa.66666"
+    },
+    {
+      "slug": "simple-tpa-vexo",
+      "title": "Simple tpa",
+      "downloads": 36276,
+      "type": "mod",
+      "folia_version": "1.7.1",
+      "date": "2026-08-14",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/simple-tpa-vexo"
+    },
+    {
+      "slug": "tpaa",
+      "title": "Tpa",
+      "downloads": 35052,
+      "type": "mod",
+      "folia_version": "3.1",
+      "date": "2026-10-30",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/tpaa"
+    },
+    {
+      "slug": "yeths-tpa",
+      "title": "Yeth's TPA",
+      "downloads": 7682,
+      "type": "mod",
+      "folia_version": "1.2.0+bukkit",
+      "date": "2026-11-22",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/yeths-tpa"
+    },
+    {
+      "slug": "tpapluse-plus",
+      "title": "TPA+",
+      "downloads": 5157,
+      "type": "mod",
+      "folia_version": "4.0.1",
+      "date": "2026-05-04",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/tpapluse-plus"
+    },
+    {
+      "slug": "tpagui",
+      "title": "tpagui",
+      "downloads": 2491,
+      "type": "mod",
+      "folia_version": "1.3.0",
+      "date": "2026-11-01",
+      "loaders": [
+        "folia",
+        "paper",
+        "velocity"
+      ],
+      "url": "https://modrinth.com/mod/tpagui"
+    }
+  ],
+  "AntiXray": [
+    {
+      "slug": "minertrack",
+      "title": "MinerTrack Anti XRay",
+      "downloads": 155497,
+      "type": "mod",
+      "folia_version": "2.1.2.0",
+      "date": "2026-10-04",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur"
+      ],
+      "url": "https://modrinth.com/mod/minertrack"
+    },
+    {
+      "slug": "esu",
+      "title": "ESU",
+      "downloads": 18478,
+      "type": "mod",
+      "folia_version": "1.1.1-dev-74",
+      "date": "2026-11-22",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/esu"
+    },
+    {
+      "slug": "antixrayop",
+      "title": "AntiXrayOP",
+      "downloads": 8133,
+      "type": "mod",
+      "folia_version": "2.0.0",
+      "date": "2026-07-15",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/antixrayop"
+    },
+    {
+      "slug": "veilminex",
+      "title": "VeilMineX",
+      "downloads": 496,
+      "type": "mod",
+      "folia_version": "RELEASE-2.0.0",
+      "date": "2026-05-28",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/veilminex"
+    }
+  ],
+  "UltimateAntiSeedCracker": [
+    {
+      "slug": "x-ray-fix",
+      "title": "X-ray Fix",
+      "downloads": 1171,
+      "type": "mod",
+      "folia_version": "0.1.0+mc1.20.1",
+      "date": "2026-04-08",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/x-ray-fix"
+    },
+    {
+      "slug": "seedshield",
+      "title": "SeedShield",
+      "downloads": 919,
+      "type": "mod",
+      "folia_version": "1.0.1",
+      "date": "2026-03-17",
+      "loaders": [
+        "bukkit",
+        "bungeecord",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/seedshield"
+    },
+    {
+      "slug": "antiseedmine",
+      "title": "AntiSeedMine",
+      "downloads": 514,
+      "type": "mod",
+      "folia_version": "1.0.0",
+      "date": "2026-01-26",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/antiseedmine"
+    },
+    {
+      "slug": "seed-protector",
+      "title": "Seed protector (cracker stopper)",
+      "downloads": 408,
+      "type": "mod",
+      "folia_version": "1",
+      "date": "2026-05-23",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur"
+      ],
+      "url": "https://modrinth.com/mod/seed-protector"
+    },
+    {
+      "slug": "extreme-randomisor",
+      "title": "Extreme Randomisor",
+      "downloads": 402,
+      "type": "mod",
+      "folia_version": "2.2.0-RELEASE+plugin",
+      "date": "2026-11-15",
+      "loaders": [
+        "bukkit",
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/extreme-randomisor"
+    },
+    {
+      "slug": "buildmc-seedguard",
+      "title": "BuildMC-SeedGuard",
+      "downloads": 266,
+      "type": "mod",
+      "folia_version": "0.1.3",
+      "date": "2026-10-19",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "url": "https://modrinth.com/mod/buildmc-seedguard"
+    }
+  ],
+  "BadOptimizations": []
+}
