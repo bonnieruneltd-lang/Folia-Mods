@@ -1,0 +1,617 @@
+[
+  {
+    "slug": "veinminer",
+    "title": "VeinMiner",
+    "type": "mod",
+    "downloads": 109387762,
+    "desc": "Mine the whole vein on mining a single ore/block. Make the tedious mining experience to something satisfying and fun! FTB Ultimine alternative",
+    "version": "2.4.2",
+    "date": "2025-04-06",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur"
+    ],
+    "file": "veinminer-paper-2.4.2.jar",
+    "categories": [
+      "equipment",
+      "game-mechanics",
+      "utility"
+    ],
+    "queries": [
+      "vein miner"
+    ],
+    "url": "https://modrinth.com/mod/veinminer"
+  },
+  {
+    "slug": "universal-vein-miner",
+    "title": "Universal Vein Miner",
+    "type": "mod",
+    "downloads": 42698,
+    "desc": "A faster way to mine ores, logs",
+    "version": "2.4.0-Bukkit_Folia",
+    "date": "2026-06-24",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "VeinMiner-Bukkit-2.4.0.jar",
+    "categories": [
+      "equipment",
+      "game-mechanics",
+      "technology"
+    ],
+    "queries": [
+      "vein miner"
+    ],
+    "url": "https://modrinth.com/mod/universal-vein-miner"
+  },
+  {
+    "slug": "harvestmaster",
+    "title": "HarvestMaster",
+    "type": "mod",
+    "downloads": 9343,
+    "desc": "Bringing back the joy of effortless farming! Right click to harvest.",
+    "version": "1.0.7",
+    "date": "2026-06-29",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "harvestmaster-1.0.7.jar",
+    "categories": [
+      "food"
+    ],
+    "queries": [
+      "right click harvest"
+    ],
+    "url": "https://modrinth.com/mod/harvestmaster"
+  },
+  {
+    "slug": "onehittreechopper",
+    "title": "OneHitTreeChopper",
+    "type": "mod",
+    "downloads": 8135,
+    "desc": "OneHitTreeChopper Mod 1.20+ By NonKungCh",
+    "version": "1.1.0",
+    "date": "2026-09-29",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "OneHitTreeChopper-1.1.0.jar",
+    "categories": [
+      "optimization"
+    ],
+    "queries": [
+      "tree chopper"
+    ],
+    "url": "https://modrinth.com/mod/onehittreechopper"
+  },
+  {
+    "slug": "mcmmoview",
+    "title": "McMmoView",
+    "type": "mod",
+    "downloads": 4181,
+    "desc": "View your skill information via GUI, making it more convenient for your players!",
+    "version": "2.0.5",
+    "date": "2026-09-13",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "McMmoView-2.0.5.jar",
+    "categories": [
+      "management"
+    ],
+    "queries": [
+      "mcmmo"
+    ],
+    "url": "https://modrinth.com/mod/mcmmoview"
+  },
+  {
+    "slug": "jobsystem-vrx",
+    "title": "JobSystem",
+    "type": "mod",
+    "downloads": 3687,
+    "desc": "\ud83c\udf1f Advanced job system featuring custom levels and rewards to enhance player engagement and provide dynamic career paths on your Minecraft server. \ud83c\udf1f",
+    "version": "1.1.5",
+    "date": "2026-11-04",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "vrx-jobsystem-1.1.5.jar",
+    "categories": [
+      "adventure",
+      "economy",
+      "social"
+    ],
+    "queries": [
+      "jobs"
+    ],
+    "url": "https://modrinth.com/mod/jobsystem-vrx"
+  },
+  {
+    "slug": "treechopperultra",
+    "title": "TreeChopperUltra",
+    "type": "mod",
+    "downloads": 2649,
+    "desc": "TreeChopperUltra is a modern Minecraft tree felling plugin for Paper, Spigot and Folia servers. Break one log with an axe and the whole tree falls with animation, auto-replant, leaf decay and player-placed log protection.",
+    "version": "1.7.0",
+    "date": "2026-06-23",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "spigot"
+    ],
+    "file": "TreeChopper-1.7.0.jar",
+    "categories": [
+      "game-mechanics",
+      "utility"
+    ],
+    "queries": [
+      "tree chopper"
+    ],
+    "url": "https://modrinth.com/mod/treechopperultra"
+  },
+  {
+    "slug": "custom_enchants",
+    "title": "Custom Enchants",
+    "type": "mod",
+    "downloads": 1617,
+    "desc": "Adds 9 custom enchantments to Paper & Spigot servers (1.16.5+ up to the latest), fully integrated with vanilla mechanics.",
+    "version": "2.2.0",
+    "date": "2026-11-29",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "CustomEnchants-2.2.0.jar",
+    "categories": [
+      "game-mechanics",
+      "magic"
+    ],
+    "queries": [
+      "custom enchant"
+    ],
+    "url": "https://modrinth.com/mod/custom_enchants"
+  },
+  {
+    "slug": "antiautofishing",
+    "title": "AntiAutoFishing (1.7-26.3)",
+    "type": "mod",
+    "downloads": 978,
+    "desc": "Prevent players from using an auto fishing mod.",
+    "version": "3.2.2",
+    "date": "2026-09-22",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "antiautofishing-3.2.2.jar",
+    "categories": [
+      "management"
+    ],
+    "queries": [
+      "fishing auto"
+    ],
+    "url": "https://modrinth.com/mod/antiautofishing"
+  },
+  {
+    "slug": "right-click-harvester",
+    "title": "Right click harvester",
+    "type": "mod",
+    "downloads": 844,
+    "desc": "Basic foila/paper plugin to allow right click harvesting, with some configuration.",
+    "version": "1.0",
+    "date": "2026-05-18",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur"
+    ],
+    "file": "harvester-1.0.0-SNAPSHOT.jar",
+    "categories": [
+      "equipment",
+      "game-mechanics",
+      "utility"
+    ],
+    "queries": [
+      "right click harvest"
+    ],
+    "url": "https://modrinth.com/mod/right-click-harvester"
+  },
+  {
+    "slug": "superenchants-perusi",
+    "title": "SuperEnchants",
+    "type": "mod",
+    "downloads": 733,
+    "desc": "Premium custom enchant progression with 50+ enchants, rerollable books, combine/upgrades, GUI shop, and high-impact combat & mining effects.",
+    "version": "1.1.0",
+    "date": "2026-04-26",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "SuperEnchants-1.1.0.jar",
+    "categories": [
+      "adventure",
+      "game-mechanics",
+      "utility"
+    ],
+    "queries": [
+      "custom enchant"
+    ],
+    "url": "https://modrinth.com/mod/superenchants-perusi"
+  },
+  {
+    "slug": "mcmmorewards",
+    "title": "MCMMORewards",
+    "type": "mod",
+    "downloads": 732,
+    "desc": "A lightweight plugin that allows server administrators to configure rewards (console commands) that are executed when a player reaches a specific level in an mcMMO skill.",
+    "version": "1.0",
+    "date": "2025-11-23",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur"
+    ],
+    "file": "mcmmorewards-1.0.jar",
+    "categories": [
+      "adventure",
+      "economy",
+      "utility"
+    ],
+    "queries": [
+      "mcmmo"
+    ],
+    "url": "https://modrinth.com/mod/mcmmorewards"
+  },
+  {
+    "slug": "jobs-plus",
+    "title": "JobsPlus",
+    "type": "mod",
+    "downloads": 697,
+    "desc": "Earn XP and money as you play, level up and prestige.",
+    "version": "1.0.3",
+    "date": "2026-09-06",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "spigot"
+    ],
+    "file": "JobsPlus.jar",
+    "categories": [
+      "economy",
+      "social"
+    ],
+    "queries": [
+      "jobs"
+    ],
+    "url": "https://modrinth.com/mod/jobs-plus"
+  },
+  {
+    "slug": "drillenchant",
+    "title": "Drill Enchant",
+    "type": "mod",
+    "downloads": 384,
+    "desc": "A lightweight plugin that adds a customizable 3x3 Drill for fast and efficient mining. Dig tunnels, clear caves, and farm resources in seconds without lag.",
+    "version": "1.3.0",
+    "date": "2026-09-06",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "DrillEnchant-1.3.0.jar",
+    "categories": [
+      "game-mechanics",
+      "technology"
+    ],
+    "queries": [
+      "mining drill"
+    ],
+    "url": "https://modrinth.com/mod/drillenchant"
+  },
+  {
+    "slug": "xjobs",
+    "title": "xJobs",
+    "type": "mod",
+    "downloads": 358,
+    "desc": "The best plugin for working on your server",
+    "version": "1.0.2",
+    "date": "2026-05-26",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "xJobs-v1.0.2.jar",
+    "categories": [
+      "economy",
+      "game-mechanics",
+      "minigame"
+    ],
+    "queries": [
+      "jobs"
+    ],
+    "url": "https://modrinth.com/mod/xjobs"
+  },
+  {
+    "slug": "harvest-exp",
+    "title": "HarvestXP",
+    "type": "mod",
+    "downloads": 335,
+    "desc": "A lightweight farming plugin for Paper 26.1+ that adds XP rewards for harvesting crops with right-click support, auto-replanting, and fully configurable crop rewards.",
+    "version": "1.0",
+    "date": "2026-06-21",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "harvestxp-1.0.jar",
+    "categories": [
+      "adventure",
+      "game-mechanics",
+      "utility"
+    ],
+    "queries": [
+      "right click harvest"
+    ],
+    "url": "https://modrinth.com/mod/harvest-exp"
+  },
+  {
+    "slug": "antiautofishings",
+    "title": "AntiAutoFishing",
+    "type": "mod",
+    "downloads": 206,
+    "desc": "AntiAutoFish is a comprehensive anti-autofish plugin for Paper/Spigot servers. Unlike other plugins that use simple detection methods, it offers an intelligent CAPTCHA system with rewards, a FishBan system for temporarily banning suspicious players, and a",
+    "version": "v1.5",
+    "date": "2026-07-17",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "AntiAutoFishing.jar",
+    "categories": [
+      "decoration",
+      "game-mechanics",
+      "management"
+    ],
+    "queries": [
+      "fishing auto"
+    ],
+    "url": "https://modrinth.com/mod/antiautofishings"
+  },
+  {
+    "slug": "g-enchantbooks",
+    "title": "G-EnchantBooks",
+    "type": "mod",
+    "downloads": 156,
+    "desc": "A lightweight plugin that adds a selection of custom enchantments, easy to configure.",
+    "version": "1.0.0",
+    "date": "2026-01-29",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "g-enchantbooks-1.0.0.jar",
+    "categories": [],
+    "queries": [
+      "custom enchant"
+    ],
+    "url": "https://modrinth.com/mod/g-enchantbooks"
+  },
+  {
+    "slug": "steadfast-rechargeable-tools",
+    "title": "Steadfast Rechargeable Tools",
+    "type": "mod",
+    "downloads": 153,
+    "desc": "Vein Miner, Timber, 3x3 Mining, Tree Felling, Excavator, Auto Harvest - All in one lightweight plugin with a unique charge-based economy system.",
+    "version": "1.3.0",
+    "date": "2026-07-14",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "RechargeableTools-1.3.0-mc1.21.jar",
+    "categories": [
+      "economy",
+      "equipment",
+      "game-mechanics"
+    ],
+    "queries": [
+      "vein miner"
+    ],
+    "url": "https://modrinth.com/mod/steadfast-rechargeable-tools"
+  },
+  {
+    "slug": "miningspread",
+    "title": "Mining Spread",
+    "type": "mod",
+    "downloads": 117,
+    "desc": "A lightweight plugin adding a custom \"Mining Spread\" enchantment to break connected blocks! Fully customizable with MiniMessage support.",
+    "version": "1.0",
+    "date": "2025-12-27",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur"
+    ],
+    "file": "MiningSpread-1.0.jar",
+    "categories": [
+      "game-mechanics",
+      "optimization",
+      "utility"
+    ],
+    "queries": [
+      "custom enchant"
+    ],
+    "url": "https://modrinth.com/mod/miningspread"
+  },
+  {
+    "slug": "reap-invv",
+    "title": "Reap",
+    "type": "mod",
+    "downloads": 64,
+    "desc": "\ud83c\udf3e Right-click to harvest and auto-replant. Hoes reap a whole area in a wave, Fortune works, farmland never gets trampled. Bukkit, Spigot, Paper, Purpur & Folia 1.20\u201326.x.",
+    "version": "1.0.0",
+    "date": "2026-11-04",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "Reap-1.0.0.jar",
+    "categories": [
+      "equipment",
+      "food",
+      "game-mechanics"
+    ],
+    "queries": [
+      "right click harvest"
+    ],
+    "url": "https://modrinth.com/mod/reap-invv"
+  },
+  {
+    "slug": "zautopickup",
+    "title": "zAutoPickup",
+    "type": "mod",
+    "downloads": 50,
+    "desc": "Smart Auto-Pickup with Filters, Auto-Smelt & Vacuum",
+    "version": "1.5.0",
+    "date": "2026-05-30",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "zAutoPickup-1.5.0.jar",
+    "categories": [
+      "management",
+      "utility"
+    ],
+    "queries": [
+      "auto smelt"
+    ],
+    "url": "https://modrinth.com/mod/zautopickup"
+  },
+  {
+    "slug": "veinminersmp-by-perusi",
+    "title": "VeinMiner SMP",
+    "type": "mod",
+    "downloads": 45,
+    "desc": "The ultimate viral vein mining plugin.",
+    "version": "2.0.0",
+    "date": "2026-07-15",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "veinminersmp-2.0.0.jar",
+    "categories": [
+      "game-mechanics",
+      "utility"
+    ],
+    "queries": [
+      "vein miner"
+    ],
+    "url": "https://modrinth.com/mod/veinminersmp-by-perusi"
+  },
+  {
+    "slug": "slatecore",
+    "title": "SlateCore",
+    "type": "mod",
+    "downloads": 21,
+    "desc": "Adds a Deepslate generator to Minecraft like the Cobblestone generator.",
+    "version": "1.0.0",
+    "date": "2026-09-28",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "SlateCore-1.0.0.jar",
+    "categories": [],
+    "queries": [
+      "cobblestone generator"
+    ],
+    "url": "https://modrinth.com/mod/slatecore"
+  },
+  {
+    "slug": "ocean-minecubes",
+    "title": "Minecubes",
+    "type": "mod",
+    "downloads": 15,
+    "desc": "Feature-packed 3D Cube Generators with GUI editor, AutoMine, Auto Smelt, and virtual storage for Paper & Folia.",
+    "version": "2.1.0",
+    "date": "2026-11-05",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "file": "MineCubes-2.1.0.jar",
+    "categories": [
+      "game-mechanics",
+      "storage",
+      "utility"
+    ],
+    "queries": [
+      "auto smelt"
+    ],
+    "url": "https://modrinth.com/mod/ocean-minecubes"
+  }
+]

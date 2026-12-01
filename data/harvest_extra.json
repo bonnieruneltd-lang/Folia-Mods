@@ -1,0 +1,373 @@
+[
+  [
+    109387762,
+    "veinminer",
+    "VeinMiner",
+    "2.4.2",
+    "Mine the whole vein on mining a single ore/block. Make the tedious mining experience to something sa"
+  ],
+  [
+    237978,
+    "smartspawner",
+    "SmartSpawner",
+    "1.4.1",
+    "Add custom GUI spawners that generate items and XP instead of spawning mobs."
+  ],
+  [
+    228977,
+    "orebfuscator",
+    "Orebfuscator",
+    "5.6.2",
+    "High-Performance Anti X-Ray plugin"
+  ],
+  [
+    147723,
+    "maintenance",
+    "Maintenance",
+    "5.1.1",
+    "The most customizable free maintenance plugin for your Minecraft server you can find. It runs on Pap"
+  ],
+  [
+    135668,
+    "eunomia",
+    "Eunomia",
+    "ppr-0.3.17",
+    "A library mod that handles networking (including packages, serialization and comms) as well as provi"
+  ],
+  [
+    61018,
+    "magnetic",
+    "magnetic",
+    "paper-2.3.2-1.20.1",
+    "Auto-pickup for Minecraft: block drops, mob loot, and XP go straight into your inventory"
+  ],
+  [
+    39189,
+    "evenmorefish",
+    "EvenMoreFish",
+    "2.4.7",
+    "A fishing extension bringing an exciting new experience to fishing."
+  ],
+  [
+    28025,
+    "vebastickers",
+    "VebaStickers - Chat Stickers",
+    "1.9.2",
+    "Universal HD Chat Sticker & Emoji Framework for Minecraft (Java 1.12.x\u201326.x+ & Bedrock). Zero client"
+  ],
+  [
+    22269,
+    "farmprotect",
+    "Farm Protect",
+    "1.1",
+    "Protect your farmland from being trampled."
+  ],
+  [
+    12103,
+    "playerheads",
+    "PlayerHeads",
+    "0.1.2",
+    "Players heads drop after death"
+  ],
+  [
+    12058,
+    "farmcontrol",
+    "FarmControl",
+    "1.3.0",
+    "A farm limiter and governor."
+  ],
+  [
+    11194,
+    "farmassistreboot",
+    "FarmAssistReboot",
+    "1.5.2",
+    "Automatically replant your crops"
+  ],
+  [
+    9343,
+    "harvestmaster",
+    "HarvestMaster",
+    "1.0.7",
+    "Bringing back the joy of effortless farming! Right click to harvest."
+  ],
+  [
+    4982,
+    "dead-chest",
+    "DeadChest",
+    "4.31.1",
+    "A polished death chest plugin with timed loot phases, rich customization, and in-game admin controls"
+  ],
+  [
+    4914,
+    "pickup-spawners",
+    "Pickup Spawners",
+    "0.3.1",
+    "Simple replacement for plugins that let you pick up spawners for 1.20.6 servers. (Works on 26.3)"
+  ],
+  [
+    3854,
+    "mythicdungeons",
+    "MythicDungeons",
+    "2.0.0",
+    "Procedural party dungeons with queue visibility, run previews, persistent player profiles, bosses, l"
+  ],
+  [
+    3650,
+    "spawnersystem",
+    "SpawnerSystem",
+    "2.0.1",
+    "An advanced, multi-mod spawning and placement system for Minecraft servers. It comes with detailed l"
+  ],
+  [
+    3151,
+    "realisticseasons",
+    "RealisticSeasons",
+    "2.0.0",
+    "Premium multi-world seasons plugin with biome-aware weather, persistent temperature preferences, cro"
+  ],
+  [
+    2758,
+    "antitrample",
+    "AntiTrample",
+    "1.1.1",
+    "Prevent players and mobs from trampling on your crops."
+  ],
+  [
+    2181,
+    "farmland-protection",
+    "Farmland Protection",
+    "1.0",
+    "Prevents farmland from being trampled when players jump on it"
+  ],
+  [
+    2112,
+    "holidayhunt",
+    "HolidayHunt",
+    "2.6.3",
+    "Extremely simple holiday hunt plugin! Made for Easter, Halloween and Christmas! Custom skulls and so"
+  ],
+  [
+    2049,
+    "chainmining",
+    "ChainMining",
+    "1.0.8",
+    "A highly customizable vein mining/gathering plugin."
+  ],
+  [
+    1953,
+    "banhamer",
+    "BanHammer",
+    "1.2.2-alpha.1+1.20.1.folia",
+    "Survival Ban & Pardon hammers, staff moderation, custom crafts and optional weapon effects. Configur"
+  ],
+  [
+    1840,
+    "chest-spawn",
+    "Chest Spawn",
+    "4.4.1",
+    "ChestSpawnPlugin is a flexible and fully customizable plugin for Paper Spigot Bukkit Purpur servers "
+  ],
+  [
+    1594,
+    "dontkillfriends",
+    "Don't Kill Friends!",
+    "1.3",
+    "Protect your tamed animals from damage, even when you're offline! Lightweight plugin with HEX color "
+  ],
+  [
+    1492,
+    "playerbucket",
+    "PlayerBucket [MOD & PLUGIN]",
+    "2.0-SNAPSHOT",
+    "This is a lightweight plugin/mod that lets you kidnap you're friends in buckets! Supports versions -"
+  ],
+  [
+    1268,
+    "onehittree",
+    "OneHitTree",
+    "1.1",
+    "OneHitTree instantly breaks entire trees with one block hit. This lightweight plugin works across Mi"
+  ],
+  [
+    1138,
+    "farmprotection",
+    "Farm Protection",
+    "1.0.0",
+    "Prevent players and mobs from destroying farms / farmland!"
+  ],
+  [
+    1119,
+    "infinitebuckets",
+    "InfiniteBuckets",
+    "26.11.0",
+    "An infinite water and lava bucket plugin for Minecraft Paper, Spigot, and Folia servers. It adds buc"
+  ],
+  [
+    1109,
+    "animal-hunger",
+    "Animal Hunger",
+    "2.5.1",
+    "Welcome to AnimalHunger! Bring your Minecraft farming to life with AnimalHunger, a lightweight and i"
+  ],
+  [
+    1069,
+    "kkfish",
+    "kkfish",
+    "1.8.4",
+    "The new generation fish plugin,like Stardew Valley Fishing"
+  ],
+  [
+    978,
+    "antiautofishing",
+    "AntiAutoFishing (1.7-26.3)",
+    "3.2.2",
+    "Prevent players from using an auto fishing mod."
+  ],
+  [
+    887,
+    "harvestexp",
+    "HarvestEXP",
+    "2026.10",
+    "Gain experience when harvesting crops!"
+  ],
+  [
+    870,
+    "simpleprefix",
+    "SimplePrefix",
+    "1.0.2",
+    "SimplePrefix is a well-structured and optimized Prefix Plugin"
+  ],
+  [
+    861,
+    "xpickaxes",
+    "xPickaxes",
+    "1.0.1",
+    "Create 3x3, 5x5, and more peaks"
+  ],
+  [
+    844,
+    "right-click-harvester",
+    "Right click harvester",
+    "1.0",
+    "Basic foila/paper plugin to allow right click harvesting, with some configuration."
+  ],
+  [
+    813,
+    "vtl",
+    "Villager Trade Lock",
+    "1.1",
+    "Tired of those players creating a monopoly or heavily crashing the prices of villager obtainable ite"
+  ],
+  [
+    677,
+    "bbeechecker",
+    "BBeeChecker",
+    "1.10.2",
+    "A lightweight server side way to tell how many bees are in a hive."
+  ],
+  [
+    402,
+    "extreme-randomisor",
+    "Extreme Randomisor",
+    "2.2.0-RELEASE+plugin",
+    "Randomises block drops, mob drops, chest loot, fishing, crafting and smelting. Seed rolls itself, se"
+  ],
+  [
+    384,
+    "drillenchant",
+    "Drill Enchant",
+    "1.3.0",
+    "A lightweight plugin that adds a customizable 3x3 Drill for fast and efficient mining. Dig tunnels, "
+  ],
+  [
+    335,
+    "harvest-exp",
+    "HarvestXP",
+    "1.0",
+    "A lightweight farming plugin for Paper 26.1+ that adds XP rewards for harvesting crops with right-cl"
+  ],
+  [
+    278,
+    "onehitore",
+    "OneHitOre",
+    "1.0",
+    "OneHitOre is a Minecraft plugin that creates chain reactions when mining - break one ore and connect"
+  ],
+  [
+    206,
+    "antiautofishings",
+    "AntiAutoFishing",
+    "v1.5",
+    "AntiAutoFish is a comprehensive anti-autofish plugin for Paper/Spigot servers. Unlike other plugins "
+  ],
+  [
+    204,
+    "harvestflow",
+    "HarvestFlow",
+    "1.0.4",
+    "Smart auto-replant farming with custom crop mappings and drop-safe logic."
+  ],
+  [
+    196,
+    "oreveil",
+    "Oreveil",
+    "0.1.3",
+    "A server-side ore obfuscation plugin that prevents x-ray and seed-based exploits"
+  ],
+  [
+    194,
+    "offlineworldcontinues",
+    "OfflineWorldContinues",
+    "1.0.4",
+    "\u2728 Real-time offline world progression on login: furnaces, crops, and animals, with zero background t"
+  ],
+  [
+    153,
+    "steadfast-rechargeable-tools",
+    "Steadfast Rechargeable Tools",
+    "1.3.0",
+    "Vein Miner, Timber, 3x3 Mining, Tree Felling, Excavator, Auto Harvest - All in one lightweight plugi"
+  ],
+  [
+    126,
+    "lootglow",
+    "LootGlow",
+    "1.5.7",
+    "Added glows to items on the ground"
+  ],
+  [
+    61,
+    "rpf-spawners",
+    "RPF spawners",
+    "1.0.0",
+    "Add collectible spawners as decorative blocks using Silk Touch, without mob spawning functionality."
+  ],
+  [
+    50,
+    "zautopickup",
+    "zAutoPickup",
+    "1.5.0",
+    "Smart Auto-Pickup with Filters, Auto-Smelt & Vacuum"
+  ],
+  [
+    33,
+    "spawnersilk-by-perusi",
+    "SpawnerSilk",
+    "2.0.0",
+    "Mine monster spawners safely with Silk Touch! Extremely lightweight and highly customizable."
+  ],
+  [
+    21,
+    "slatecore",
+    "SlateCore",
+    "1.0.0",
+    "Adds a Deepslate generator to Minecraft like the Cobblestone generator."
+  ],
+  [
+    15,
+    "ocean-minecubes",
+    "Minecubes",
+    "2.1.0",
+    "Feature-packed 3D Cube Generators with GUI editor, AutoMine, Auto Smelt, and virtual storage for Pap"
+  ]
+]
