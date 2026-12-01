@@ -1,0 +1,3568 @@
+{
+  "Talhanations Banners": [
+    {
+      "slug": "talhanations-banners",
+      "title": "Banners",
+      "type": "mod",
+      "downloads": 2188,
+      "loaders": [
+        "decoration",
+        "forge",
+        "game-mechanics",
+        "worldgen"
+      ]
+    }
+  ],
+  "ChainVein": [
+    {
+      "slug": "chainvein",
+      "title": "ChainVein",
+      "type": "mod",
+      "downloads": 73995,
+      "loaders": [
+        "equipment",
+        "fabric",
+        "forge",
+        "game-mechanics",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "chainveinfabric",
+      "title": "ChainVeinFabric",
+      "type": "mod",
+      "downloads": 14418,
+      "loaders": [
+        "equipment",
+        "fabric",
+        "game-mechanics",
+        "magic",
+        "utility"
+      ]
+    },
+    {
+      "slug": "litematica-printer-4th",
+      "title": "Litematica Printer 4th",
+      "type": "mod",
+      "downloads": 6599,
+      "loaders": [
+        "fabric",
+        "game-mechanics",
+        "management",
+        "technology",
+        "utility"
+      ]
+    }
+  ],
+  "Epic Knights: Armor and Weapons": [
+    {
+      "slug": "epic-knights-shields-armor-and-weapons",
+      "title": "Epic Knights: Shields Armor and Weapons",
+      "type": "mod",
+      "downloads": 1760860,
+      "loaders": [
+        "adventure",
+        "equipment",
+        "fabric",
+        "forge",
+        "neoforge"
+      ]
+    },
+    {
+      "slug": "knights-of-terrafirma",
+      "title": "Epic Knights of TerraFirma",
+      "type": "mod",
+      "downloads": 10290,
+      "loaders": [
+        "adventure",
+        "decoration",
+        "equipment",
+        "forge"
+      ]
+    }
+  ],
+  "Siege Weapons": [
+    {
+      "slug": "siegeweapons",
+      "title": "Siege Weapons",
+      "type": "mod",
+      "downloads": 48565,
+      "loaders": [
+        "equipment",
+        "forge",
+        "game-mechanics",
+        "management",
+        "storage",
+        "transportation"
+      ]
+    },
+    {
+      "slug": "illager-siege-weapons",
+      "title": "Illager Siege Weapons",
+      "type": "mod",
+      "downloads": 8180,
+      "loaders": [
+        "adventure",
+        "fabric",
+        "forge",
+        "neoforge",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "mine-6-siege",
+      "title": "Mine Six Siege",
+      "type": "mod",
+      "downloads": 6687,
+      "loaders": [
+        "equipment",
+        "fabric"
+      ]
+    }
+  ],
+  "Simple Voice Chat": [
+    {
+      "slug": "simple-voice-chat",
+      "title": "Simple Voice Chat",
+      "type": "mod",
+      "downloads": 78716151,
+      "loaders": [
+        "adventure",
+        "bukkit",
+        "bungeecord",
+        "fabric",
+        "folia",
+        "forge",
+        "neoforge",
+        "paper",
+        "purpur",
+        "quilt",
+        "social",
+        "spigot",
+        "utility",
+        "velocity",
+        "waterfall"
+      ]
+    },
+    {
+      "slug": "enhanced-groups",
+      "title": "Simple Voice Chat Enhanced Groups",
+      "type": "mod",
+      "downloads": 655611,
+      "loaders": [
+        "fabric",
+        "management",
+        "quilt",
+        "social",
+        "utility"
+      ]
+    },
+    {
+      "slug": "cpmsvcc",
+      "title": " Customizable Player Models Simple Voice Chat compat",
+      "type": "mod",
+      "downloads": 373961,
+      "loaders": [
+        "decoration",
+        "fabric",
+        "forge",
+        "library",
+        "neoforge",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "simple-voice-chat-discord-bridge",
+      "title": "Simple Voice Chat Discord Bridge",
+      "type": "mod",
+      "downloads": 342050,
+      "loaders": [
+        "adventure",
+        "bukkit",
+        "fabric",
+        "folia",
+        "neoforge",
+        "paper",
+        "purpur",
+        "social",
+        "spigot",
+        "utility"
+      ]
+    },
+    {
+      "slug": "asvcc",
+      "title": "All Simple Voice Chat Connections!",
+      "type": "modpack",
+      "downloads": 190624,
+      "loaders": [
+        "fabric",
+        "multiplayer",
+        "technology"
+      ]
+    },
+    {
+      "slug": "voicechat-names",
+      "title": "Simple Voice Chat Group Player Names",
+      "type": "mod",
+      "downloads": 184254,
+      "loaders": [
+        "fabric",
+        "management",
+        "neoforge",
+        "social",
+        "utility"
+      ]
+    }
+  ],
+  "Walking Horses": [
+    {
+      "slug": "walking-horses",
+      "title": "Walking Horses",
+      "type": "mod",
+      "downloads": 2041,
+      "loaders": [
+        "adventure",
+        "forge",
+        "game-mechanics",
+        "mobs",
+        "transportation",
+        "utility"
+      ]
+    },
+    {
+      "slug": "doped-horses",
+      "title": "Doped Horses - Faster, Enchantable & Configurable horses",
+      "type": "mod",
+      "downloads": 17760,
+      "loaders": [
+        "adventure",
+        "equipment",
+        "fabric",
+        "game-mechanics",
+        "neoforge",
+        "transportation",
+        "utility"
+      ]
+    }
+  ],
+  "Waystones": [
+    {
+      "slug": "waystones",
+      "title": "Waystones",
+      "type": "mod",
+      "downloads": 28622569,
+      "loaders": [
+        "adventure",
+        "fabric",
+        "forge",
+        "magic",
+        "neoforge",
+        "social",
+        "transportation",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "waystonesplugins",
+      "title": "Waystones",
+      "type": "mod",
+      "downloads": 2101,
+      "loaders": [
+        "game-mechanics",
+        "management",
+        "paper",
+        "purpur",
+        "spigot",
+        "transportation",
+        "utility"
+      ]
+    },
+    {
+      "slug": "waystones-ninjamcr",
+      "title": "Waystones",
+      "type": "mod",
+      "downloads": 634,
+      "loaders": [
+        "adventure",
+        "equipment",
+        "game-mechanics",
+        "management",
+        "paper",
+        "purpur",
+        "spigot",
+        "technology",
+        "transportation",
+        "utility"
+      ]
+    },
+    {
+      "slug": "fwaystones",
+      "title": "Wraith Waystones",
+      "type": "mod",
+      "downloads": 5576797,
+      "loaders": [
+        "adventure",
+        "fabric",
+        "magic",
+        "transportation",
+        "utility",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "fresh-waystones-texture",
+      "title": "Fresh Waystones Texture",
+      "type": "resourcepack",
+      "downloads": 4202677,
+      "loaders": [
+        "16x",
+        "blocks",
+        "items",
+        "minecraft",
+        "modded",
+        "models",
+        "vanilla-like"
+      ]
+    },
+    {
+      "slug": "xaeros-minimap-world-map-waystones-compatibility-forge",
+      "title": "Xaero's Minimap & World Map - Waystones Compatibility",
+      "type": "mod",
+      "downloads": 1434864,
+      "loaders": [
+        "forge",
+        "game-mechanics",
+        "neoforge",
+        "transportation",
+        "utility"
+      ]
+    }
+  ],
+  "Darceno's Minecarts": [
+    {
+      "slug": "darcenos-minecarts",
+      "title": "Darceno's Minecarts",
+      "type": "mod",
+      "downloads": 230842,
+      "loaders": [
+        "datapack",
+        "fabric",
+        "forge",
+        "game-mechanics",
+        "neoforge",
+        "quilt",
+        "transportation",
+        "utility"
+      ]
+    },
+    {
+      "slug": "dmdm",
+      "title": "ddd's modified Darceno's Minecarts",
+      "type": "mod",
+      "downloads": 103,
+      "loaders": [
+        "datapack",
+        "game-mechanics",
+        "utility"
+      ]
+    }
+  ],
+  "Just Player Heads": [
+    {
+      "slug": "just-player-heads",
+      "title": "Just Player Heads",
+      "type": "mod",
+      "downloads": 1392249,
+      "loaders": [
+        "adventure",
+        "decoration",
+        "fabric",
+        "forge",
+        "game-mechanics",
+        "neoforge",
+        "quilt",
+        "social"
+      ]
+    },
+    {
+      "slug": "nousernames",
+      "title": "noUsernames",
+      "type": "mod",
+      "downloads": 79,
+      "loaders": [
+        "paper",
+        "spigot"
+      ]
+    }
+  ],
+  "Timber Strike": [
+    {
+      "slug": "timber-strike",
+      "title": "Timber",
+      "type": "mod",
+      "downloads": 472462,
+      "loaders": [
+        "adventure",
+        "datapack",
+        "equipment",
+        "fabric",
+        "forge",
+        "game-mechanics",
+        "neoforge",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "timber-strike-enchantment",
+      "title": "Timber: Enchantment addon",
+      "type": "mod",
+      "downloads": 40260,
+      "loaders": [
+        "adventure",
+        "datapack",
+        "equipment",
+        "fabric",
+        "forge",
+        "game-mechanics",
+        "magic",
+        "management",
+        "neoforge",
+        "quilt",
+        "utility"
+      ]
+    }
+  ],
+  "Lithostitched": [
+    {
+      "slug": "lithostitched",
+      "title": "Lithostitched",
+      "type": "mod",
+      "downloads": 26469001,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "neoforge",
+        "utility",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "no-void-structures",
+      "title": "No Void Structures",
+      "type": "mod",
+      "downloads": 120323,
+      "loaders": [
+        "datapack",
+        "fabric",
+        "forge",
+        "utility",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "downhill-rivers",
+      "title": "Downhill Rivers",
+      "type": "mod",
+      "downloads": 1795,
+      "loaders": [
+        "decoration",
+        "neoforge",
+        "worldgen"
+      ]
+    }
+  ],
+  "Tectonic": [
+    {
+      "slug": "tectonic",
+      "title": "Tectonic",
+      "type": "mod",
+      "downloads": 18086173,
+      "loaders": [
+        "adventure",
+        "datapack",
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "tekton",
+      "title": "Tectonic",
+      "type": "resourcepack",
+      "downloads": 5560,
+      "loaders": [
+        "16x",
+        "blocks",
+        "environment",
+        "equipment",
+        "gui",
+        "items",
+        "minecraft",
+        "simplistic",
+        "themed"
+      ]
+    },
+    {
+      "slug": "compatibility-blooming-biosphere-tectonic",
+      "title": "[Compatibility] Blooming Biosphere & Tectonic",
+      "type": "mod",
+      "downloads": 36883,
+      "loaders": [
+        "datapack",
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "tectonic-mountains-add-on",
+      "title": "Tectonic Mountains Add-On",
+      "type": "mod",
+      "downloads": 7976,
+      "loaders": [
+        "decoration",
+        "fabric",
+        "forge",
+        "neoforge",
+        "utility",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "clifftree-tectonic",
+      "title": "CliffTree x Tectonic Compatibility",
+      "type": "mod",
+      "downloads": 7133,
+      "loaders": [
+        "datapack",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "tectonic-layers",
+      "title": "Tectonic Layers",
+      "type": "mod",
+      "downloads": 2569,
+      "loaders": [
+        "adventure",
+        "game-mechanics",
+        "neoforge",
+        "worldgen"
+      ]
+    }
+  ],
+  "AppleSkin": [
+    {
+      "slug": "appleskin",
+      "title": "AppleSkin",
+      "type": "mod",
+      "downloads": 101412434,
+      "loaders": [
+        "fabric",
+        "food",
+        "forge",
+        "neoforge",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "faithful-32x-appleskin-addon",
+      "title": "Faithful 32x AppleSkin Addon",
+      "type": "resourcepack",
+      "downloads": 100474,
+      "loaders": [
+        "32x",
+        "gui",
+        "minecraft",
+        "modded"
+      ]
+    },
+    {
+      "slug": "ashen-appleskin-support",
+      "title": "Ashen + Appleskin Support",
+      "type": "resourcepack",
+      "downloads": 68179,
+      "loaders": [
+        "16x",
+        "gui",
+        "minecraft",
+        "modded",
+        "themed"
+      ]
+    },
+    {
+      "slug": "appleskin-vanilla-food-information",
+      "title": "AppleSkin Vanilla!     (Food Information)",
+      "type": "resourcepack",
+      "downloads": 30298,
+      "loaders": [
+        "16x",
+        "fonts",
+        "gui",
+        "items",
+        "minecraft",
+        "simplistic",
+        "tweaks",
+        "utility",
+        "vanilla-like"
+      ]
+    },
+    {
+      "slug": "apple-skin-lunge-fix",
+      "title": "AppleSkin Lunge Fix",
+      "type": "mod",
+      "downloads": 22642,
+      "loaders": [
+        "fabric",
+        "food",
+        "utility"
+      ]
+    },
+    {
+      "slug": "faithful-64x-appleskin-addon",
+      "title": "Faithful 64x AppleSkin Addon",
+      "type": "resourcepack",
+      "downloads": 17726,
+      "loaders": [
+        "64x",
+        "gui",
+        "minecraft",
+        "modded"
+      ]
+    }
+  ],
+  "Architectury API": [
+    {
+      "slug": "architectury-api",
+      "title": "Architectury API",
+      "type": "mod",
+      "downloads": 111092604,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "neoforge",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "platform",
+      "title": "Platform",
+      "type": "mod",
+      "downloads": 10447868,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "neoforge",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "spirit-api",
+      "title": "SpiritAPI",
+      "type": "mod",
+      "downloads": 603,
+      "loaders": [
+        "fabric",
+        "library",
+        "magic",
+        "neoforge",
+        "technology"
+      ]
+    }
+  ],
+  "Balm": [
+    {
+      "slug": "balm",
+      "title": "Balm",
+      "type": "mod",
+      "downloads": 65903300,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "neoforge"
+      ]
+    },
+    {
+      "slug": "hsds-eye-balm",
+      "title": "HSDS Eye Balm",
+      "type": "resourcepack",
+      "downloads": 17668,
+      "loaders": [
+        "32x",
+        "blocks",
+        "minecraft",
+        "vanilla-like"
+      ]
+    },
+    {
+      "slug": "balmy-food",
+      "title": "Balmy food",
+      "type": "mod",
+      "downloads": 8289,
+      "loaders": [
+        "adventure",
+        "decoration",
+        "food",
+        "forge",
+        "neoforge"
+      ]
+    },
+    {
+      "slug": "farmers-heater",
+      "title": "Farmer's Heaters",
+      "type": "mod",
+      "downloads": 4246,
+      "loaders": [
+        "decoration",
+        "food",
+        "forge",
+        "neoforge",
+        "utility"
+      ]
+    },
+    {
+      "slug": "central-heater",
+      "title": "Central Heater",
+      "type": "mod",
+      "downloads": 4101,
+      "loaders": [
+        "decoration",
+        "equipment",
+        "food",
+        "forge",
+        "game-mechanics",
+        "neoforge",
+        "storage",
+        "technology",
+        "transportation",
+        "utility"
+      ]
+    },
+    {
+      "slug": "corpses-begone",
+      "title": "Corpses Begone",
+      "type": "mod",
+      "downloads": 2395,
+      "loaders": [
+        "food",
+        "forge",
+        "neoforge",
+        "utility"
+      ]
+    }
+  ],
+  "Cloth Config API": [
+    {
+      "slug": "cloth-config",
+      "title": "Cloth Config API",
+      "type": "mod",
+      "downloads": 190566001,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "neoforge"
+      ]
+    },
+    {
+      "slug": "cloth-config-forge",
+      "title": "Cloth Config API Forge",
+      "type": "mod",
+      "downloads": 6737,
+      "loaders": [
+        "forge",
+        "library"
+      ]
+    },
+    {
+      "slug": "cloth-config-api-vintage",
+      "title": "Cloth Config API Vintage",
+      "type": "mod",
+      "downloads": 944,
+      "loaders": [
+        "forge",
+        "library"
+      ]
+    },
+    {
+      "slug": "cave-dweller-evolved-fabric",
+      "title": "Cave Dweller Evolved (Fabric)",
+      "type": "mod",
+      "downloads": 240608,
+      "loaders": [
+        "adventure",
+        "cursed",
+        "fabric",
+        "game-mechanics",
+        "mobs"
+      ]
+    },
+    {
+      "slug": "config-search",
+      "title": "Config Search",
+      "type": "mod",
+      "downloads": 5040,
+      "loaders": [
+        "fabric",
+        "forge",
+        "management",
+        "neoforge",
+        "utility"
+      ]
+    }
+  ],
+  "Collective": [
+    {
+      "slug": "collective",
+      "title": "Collective",
+      "type": "mod",
+      "downloads": 72655475,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "neoforge",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "collectively",
+      "title": "Collectively",
+      "type": "mod",
+      "downloads": 18330,
+      "loaders": [
+        "decoration",
+        "fabric",
+        "library"
+      ]
+    },
+    {
+      "slug": "hive-collective",
+      "title": "Hive Collective\u200c",
+      "type": "mod",
+      "downloads": 655,
+      "loaders": [
+        "adventure",
+        "forge",
+        "game-mechanics",
+        "mobs"
+      ]
+    },
+    {
+      "slug": "collective-framework-reworked",
+      "title": "Collective Framework: Reworked",
+      "type": "mod",
+      "downloads": 638,
+      "loaders": [
+        "forge",
+        "game-mechanics",
+        "library",
+        "management",
+        "optimization",
+        "storage",
+        "technology",
+        "utility"
+      ]
+    },
+    {
+      "slug": "memories-collective-edition",
+      "title": "Memories: Collective Edition",
+      "type": "modpack",
+      "downloads": 376,
+      "loaders": [
+        "adventure",
+        "combat",
+        "forge",
+        "multiplayer",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "the-collectives-smp-modpack",
+      "title": "The Collectives SMP Modpack",
+      "type": "modpack",
+      "downloads": 83,
+      "loaders": [
+        "adventure",
+        "forge",
+        "kitchen-sink",
+        "multiplayer",
+        "technology"
+      ]
+    }
+  ],
+  "Jade": [
+    {
+      "slug": "jade",
+      "title": "Jade \ud83d\udd0d",
+      "type": "mod",
+      "downloads": 75636897,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "neoforge",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "jade-addons-forge",
+      "title": "Jade Addons (Neo/Forge)",
+      "type": "mod",
+      "downloads": 6167277,
+      "loaders": [
+        "forge",
+        "neoforge",
+        "utility"
+      ]
+    },
+    {
+      "slug": "jade-addons-fabric",
+      "title": "Jade Addons (Fabric)",
+      "type": "mod",
+      "downloads": 4883341,
+      "loaders": [
+        "fabric",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "jadens-nether-expansion",
+      "title": "Jaden's Nether Expansion",
+      "type": "mod",
+      "downloads": 4177614,
+      "loaders": [
+        "adventure",
+        "decoration",
+        "equipment",
+        "fabric",
+        "food",
+        "forge",
+        "game-mechanics",
+        "mobs",
+        "neoforge",
+        "utility",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "jadens-nether-expansion-delight",
+      "title": "Jaden's Nether Expansion Delight",
+      "type": "mod",
+      "downloads": 1009858,
+      "loaders": [
+        "decoration",
+        "fabric",
+        "food",
+        "forge",
+        "neoforge"
+      ]
+    },
+    {
+      "slug": "your-reputation-jade",
+      "title": "Your Reputation (Jade)",
+      "type": "mod",
+      "downloads": 406268,
+      "loaders": [
+        "cursed",
+        "fabric",
+        "utility"
+      ]
+    }
+  ],
+  "Just Enough Items": [
+    {
+      "slug": "jei",
+      "title": "Just Enough Items (JEI)",
+      "type": "mod",
+      "downloads": 87678353,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "neoforge",
+        "utility"
+      ]
+    },
+    {
+      "slug": "excal-jei-support",
+      "title": "Excalibur | Just Enough Items (JEI) Support",
+      "type": "resourcepack",
+      "downloads": 90465,
+      "loaders": [
+        "16x",
+        "gui",
+        "minecraft",
+        "modded",
+        "simplistic",
+        "utility"
+      ]
+    },
+    {
+      "slug": "immersive-interfaces-just-enough-items-jei",
+      "title": "Immersive Interfaces - Just Enough Items (JEI)",
+      "type": "resourcepack",
+      "downloads": 38792,
+      "loaders": [
+        "minecraft",
+        "modded",
+        "themed",
+        "tweaks"
+      ]
+    },
+    {
+      "slug": "conquest-of-just-enough-items",
+      "title": "Conquest of Just Enough Items",
+      "type": "resourcepack",
+      "downloads": 7945,
+      "loaders": [
+        "32x",
+        "minecraft",
+        "modded",
+        "realistic",
+        "utility"
+      ]
+    },
+    {
+      "slug": "alacrity-jei-support",
+      "title": "Alacrity | Just Enough Items (JEI) Support",
+      "type": "resourcepack",
+      "downloads": 7040,
+      "loaders": [
+        "32x",
+        "decoration",
+        "gui",
+        "minecraft",
+        "modded",
+        "realistic",
+        "themed",
+        "tweaks",
+        "utility"
+      ]
+    },
+    {
+      "slug": "stoneborn-jei",
+      "title": "STONEBORN - Just Enough Items",
+      "type": "resourcepack",
+      "downloads": 1685,
+      "loaders": [
+        "16x",
+        "gui",
+        "minecraft",
+        "themed"
+      ]
+    }
+  ],
+  "MezzConfig": [
+    {
+      "slug": "mezzconfig",
+      "title": "MezzConfig",
+      "type": "mod",
+      "downloads": 4031988,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "neoforge"
+      ]
+    },
+    {
+      "slug": "mezzconfiggui",
+      "title": "MezzConfigGUI",
+      "type": "mod",
+      "downloads": 109073,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "neoforge",
+        "utility"
+      ]
+    }
+  ],
+  "Platform": [
+    {
+      "slug": "platform",
+      "title": "Platform",
+      "type": "mod",
+      "downloads": 10447868,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "neoforge",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "watermedia-platform-extension",
+      "title": "WATERMeDIA: Platform Extension",
+      "type": "mod",
+      "downloads": 404518,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "social",
+        "utility"
+      ]
+    },
+    {
+      "slug": "rpmtw-update-mod",
+      "title": "RPMTW Platform Mod",
+      "type": "mod",
+      "downloads": 143814,
+      "loaders": [
+        "fabric",
+        "forge",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "adventure-platform-mod",
+      "title": "adventure-platform-mod",
+      "type": "mod",
+      "downloads": 85403,
+      "loaders": [
+        "adventure",
+        "fabric",
+        "library",
+        "neoforge"
+      ]
+    },
+    {
+      "slug": "platforms",
+      "title": "Platforms",
+      "type": "mod",
+      "downloads": 82561,
+      "loaders": [
+        "decoration",
+        "fabric",
+        "forge",
+        "neoforge"
+      ]
+    },
+    {
+      "slug": "mtr-curved-platform",
+      "title": "MTR: Curved Platform",
+      "type": "resourcepack",
+      "downloads": 24626,
+      "loaders": [
+        "16x",
+        "minecraft",
+        "modded",
+        "models"
+      ]
+    }
+  ],
+  "Fast Leaf Decay": [
+    {
+      "slug": "fld",
+      "title": "Fast Leaf Decay",
+      "type": "mod",
+      "downloads": 135427,
+      "loaders": [
+        "fabric",
+        "utility"
+      ]
+    },
+    {
+      "slug": "fast-leaf-decay",
+      "title": "Fast Leaf Decay",
+      "type": "mod",
+      "downloads": 57785,
+      "loaders": [
+        "bukkit",
+        "decoration",
+        "fabric",
+        "folia",
+        "optimization",
+        "paper",
+        "purpur",
+        "spigot",
+        "utility"
+      ]
+    },
+    {
+      "slug": "fast_leaf_decay",
+      "title": "Fast Leaf Decay",
+      "type": "mod",
+      "downloads": 13222,
+      "loaders": [
+        "datapack",
+        "decoration",
+        "fabric",
+        "forge",
+        "game-mechanics",
+        "neoforge",
+        "optimization",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "fast-leaf-decay-kryel",
+      "title": "Fast Leaf Decay",
+      "type": "mod",
+      "downloads": 175,
+      "loaders": [
+        "datapack",
+        "utility"
+      ]
+    },
+    {
+      "slug": "mildly-fast-leaf-decay",
+      "title": "Mildly Fast Leaf Decay",
+      "type": "mod",
+      "downloads": 3085,
+      "loaders": [
+        "fabric",
+        "game-mechanics",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "fast-leaf-decay-datapack",
+      "title": "Fast Leaf Decay Datapack, Treetops Clear in Seconds",
+      "type": "mod",
+      "downloads": 492,
+      "loaders": [
+        "datapack",
+        "fabric",
+        "game-mechanics",
+        "neoforge",
+        "utility"
+      ]
+    }
+  ],
+  "Canary": [
+    {
+      "slug": "canary",
+      "title": "Canary",
+      "type": "mod",
+      "downloads": 4940073,
+      "loaders": [
+        "forge",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "canary-safety",
+      "title": "Canary",
+      "type": "mod",
+      "downloads": 11968,
+      "loaders": [
+        "fabric",
+        "management",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "trinkets-canary",
+      "title": "Trinkets Canary",
+      "type": "mod",
+      "downloads": 188835,
+      "loaders": [
+        "decoration",
+        "equipment",
+        "fabric",
+        "game-mechanics",
+        "quilt",
+        "social",
+        "utility"
+      ]
+    },
+    {
+      "slug": "canaryland",
+      "title": "CanaryLand",
+      "type": "modpack",
+      "downloads": 2680,
+      "loaders": [
+        "adventure",
+        "challenging",
+        "combat",
+        "fabric",
+        "kitchen-sink",
+        "magic",
+        "multiplayer",
+        "quests"
+      ]
+    },
+    {
+      "slug": "canarycore",
+      "title": "CanaryCore",
+      "type": "mod",
+      "downloads": 278,
+      "loaders": [
+        "management",
+        "paper",
+        "spigot",
+        "utility"
+      ]
+    },
+    {
+      "slug": "canary-checkers-textures",
+      "title": "Checkers Textures",
+      "type": "resourcepack",
+      "downloads": 38,
+      "loaders": [
+        "16x",
+        "blocks",
+        "minecraft",
+        "simplistic"
+      ]
+    }
+  ],
+  "Clumps": [
+    {
+      "slug": "clumps",
+      "title": "Clumps",
+      "type": "mod",
+      "downloads": 44081558,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "storage",
+        "utility"
+      ]
+    },
+    {
+      "slug": "ly-clumps",
+      "title": "Clumps",
+      "type": "mod",
+      "downloads": 987064,
+      "loaders": [
+        "datapack",
+        "fabric",
+        "forge",
+        "management",
+        "neoforge",
+        "optimization",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "clumps-plugin",
+      "title": "Clumps",
+      "type": "mod",
+      "downloads": 96494,
+      "loaders": [
+        "bukkit",
+        "folia",
+        "optimization",
+        "paper",
+        "purpur",
+        "spigot"
+      ]
+    },
+    {
+      "slug": "pvp-clumps",
+      "title": "PVP Clumps",
+      "type": "mod",
+      "downloads": 11837,
+      "loaders": [
+        "bukkit",
+        "equipment",
+        "game-mechanics",
+        "optimization",
+        "paper",
+        "purpur",
+        "spigot",
+        "utility"
+      ]
+    },
+    {
+      "slug": "ig-item-clumps",
+      "title": "IG: Item Clumps",
+      "type": "mod",
+      "downloads": 7259,
+      "loaders": [
+        "fabric",
+        "game-mechanics",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "string-clumps",
+      "title": "String Clumps",
+      "type": "mod",
+      "downloads": 6759,
+      "loaders": [
+        "fabric",
+        "optimization",
+        "storage"
+      ]
+    }
+  ],
+  "FerriteCore": [
+    {
+      "slug": "ferrite-core",
+      "title": "FerriteCore",
+      "type": "mod",
+      "downloads": 171783710,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "enhanced-fps",
+      "title": "Enhanced FPS",
+      "type": "modpack",
+      "downloads": 88046,
+      "loaders": [
+        "fabric",
+        "lightweight",
+        "multiplayer",
+        "optimization",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "enhanced-fps-forge",
+      "title": "Enhanced FPS (NeoForge)",
+      "type": "modpack",
+      "downloads": 32380,
+      "loaders": [
+        "lightweight",
+        "multiplayer",
+        "neoforge",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "questcraft-performance-boost",
+      "title": "QuestCraft Performance Boost",
+      "type": "modpack",
+      "downloads": 2711,
+      "loaders": [
+        "fabric",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "living-x-vulkan.",
+      "title": "LIVING X VULKAN",
+      "type": "modpack",
+      "downloads": 1277,
+      "loaders": [
+        "combat",
+        "fabric",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "vulkan-performance-pack",
+      "title": "Vulkan Performance Pack",
+      "type": "modpack",
+      "downloads": 1039,
+      "loaders": [
+        "fabric",
+        "lightweight",
+        "multiplayer",
+        "optimization"
+      ]
+    }
+  ],
+  "Krypton Reno": [
+    {
+      "slug": "krypton-fnp",
+      "title": "Krypton Reno",
+      "type": "mod",
+      "downloads": 6434182,
+      "loaders": [
+        "forge",
+        "management",
+        "neoforge",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "kreno-fpatcher",
+      "title": "KryptonReno's Fabric Patcher",
+      "type": "mod",
+      "downloads": 283050,
+      "loaders": [
+        "fabric",
+        "java-agent",
+        "library",
+        "management",
+        "optimization",
+        "quilt",
+        "utility"
+      ]
+    }
+  ],
+  "Memory Leak Fix": [
+    {
+      "slug": "memoryleakfix",
+      "title": "Memory Leak Fix",
+      "type": "mod",
+      "downloads": 39319818,
+      "loaders": [
+        "fabric",
+        "forge",
+        "optimization",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "optimized-object-pool-memory-leak-fix",
+      "title": "Optimized Object Pool / Memory Leak Fix",
+      "type": "mod",
+      "downloads": 912,
+      "loaders": [
+        "forge",
+        "game-mechanics",
+        "modloader",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "memory-leak-fix-modern-port",
+      "title": "Memory Leak Fix modern port",
+      "type": "mod",
+      "downloads": 521,
+      "loaders": [
+        "forge",
+        "game-mechanics",
+        "utility"
+      ]
+    },
+    {
+      "slug": "put-a-plug-in-it",
+      "title": "Put A Plug In it! (PAPI)",
+      "type": "mod",
+      "downloads": 160369,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "vescompatcomp",
+      "title": "Vesper's Compatibility Compendium",
+      "type": "mod",
+      "downloads": 7788,
+      "loaders": [
+        "decoration",
+        "fabric",
+        "forge",
+        "library",
+        "neoforge",
+        "optimization",
+        "quilt",
+        "utility"
+      ]
+    }
+  ],
+  "MidnightLib": [
+    {
+      "slug": "midnightlib",
+      "title": "MidnightLib",
+      "type": "mod",
+      "downloads": 31884643,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "neoforge",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "config-search",
+      "title": "Config Search",
+      "type": "mod",
+      "downloads": 5040,
+      "loaders": [
+        "fabric",
+        "forge",
+        "management",
+        "neoforge",
+        "utility"
+      ]
+    }
+  ],
+  "Mobtimizations": [
+    {
+      "slug": "mobtimizations",
+      "title": "Mobtimizations - Entity Performance Fixes",
+      "type": "mod",
+      "downloads": 1980286,
+      "loaders": [
+        "fabric",
+        "forge",
+        "mobs",
+        "neoforge",
+        "optimization",
+        "utility"
+      ]
+    }
+  ],
+  "ModernFix": [
+    {
+      "slug": "modernfix",
+      "title": "ModernFix",
+      "type": "mod",
+      "downloads": 85977990,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "modernfix-mvus",
+      "title": "ModernFix-mVUS",
+      "type": "mod",
+      "downloads": 12891702,
+      "loaders": [
+        "fabric",
+        "neoforge",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "continuity-unofficial-port-1.16",
+      "title": "Continuity Unofficial Port 1.16",
+      "type": "mod",
+      "downloads": 16174,
+      "loaders": [
+        "decoration",
+        "fabric",
+        "utility"
+      ]
+    },
+    {
+      "slug": "optimizedvanilla-plus",
+      "title": "OptimizedVanilla+",
+      "type": "modpack",
+      "downloads": 1881,
+      "loaders": [
+        "adventure",
+        "fabric",
+        "lightweight",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "intensive-optimization",
+      "title": "Intensive Optimization",
+      "type": "modpack",
+      "downloads": 663,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "slug": "better-optimizer",
+      "title": "Better Optimizer",
+      "type": "modpack",
+      "downloads": 508,
+      "loaders": [
+        "fabric",
+        "multiplayer",
+        "optimization"
+      ]
+    }
+  ],
+  "Not Enough Recipe Book": [
+    {
+      "slug": "notenoughrecipebook",
+      "title": "Not Enough Recipe Book [NERB]",
+      "type": "mod",
+      "downloads": 8922751,
+      "loaders": [
+        "fabric",
+        "forge",
+        "game-mechanics",
+        "neoforge",
+        "optimization",
+        "quilt",
+        "utility"
+      ]
+    }
+  ],
+  "Packet Fixer": [
+    {
+      "slug": "packet-fixer",
+      "title": "Packet Fixer",
+      "type": "mod",
+      "downloads": 32163856,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "potion-fix",
+      "title": "Potion ID Packet Fixer",
+      "type": "mod",
+      "downloads": 3269,
+      "loaders": [
+        "forge",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "connectionpacketfixer",
+      "title": "Connection Packet Fixer",
+      "type": "mod",
+      "downloads": 2265,
+      "loaders": [
+        "neoforge"
+      ]
+    }
+  ],
+  "Resourceful Config": [
+    {
+      "slug": "resourceful-config",
+      "title": "Resourceful Config",
+      "type": "mod",
+      "downloads": 27644444,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "neoforge",
+        "quilt"
+      ]
+    }
+  ],
+  "Saturn": [
+    {
+      "slug": "saturn",
+      "title": "Saturn",
+      "type": "mod",
+      "downloads": 5876823,
+      "loaders": [
+        "forge",
+        "neoforge",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "saturn-server",
+      "title": "Saturn",
+      "type": "modpack",
+      "downloads": 16422,
+      "loaders": [
+        "fabric",
+        "lightweight",
+        "multiplayer",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "saturn-hamdan1234_1",
+      "title": "saturn",
+      "type": "resourcepack",
+      "downloads": 286,
+      "loaders": [
+        "minecraft"
+      ]
+    },
+    {
+      "slug": "saturnclient",
+      "title": "Saturn Client",
+      "type": "mod",
+      "downloads": 37375,
+      "loaders": [
+        "fabric",
+        "social",
+        "utility"
+      ]
+    },
+    {
+      "slug": "saturn-backpacks",
+      "title": "Saturn's Backpacks",
+      "type": "mod",
+      "downloads": 31631,
+      "loaders": [
+        "adventure",
+        "equipment",
+        "forge",
+        "game-mechanics",
+        "storage"
+      ]
+    },
+    {
+      "slug": "saturn-origin",
+      "title": "Overgrown's Origins: Saturn",
+      "type": "mod",
+      "downloads": 3933,
+      "loaders": [
+        "adventure",
+        "datapack",
+        "fabric",
+        "game-mechanics",
+        "magic",
+        "quilt",
+        "worldgen"
+      ]
+    }
+  ],
+  "OctoLib": [
+    {
+      "slug": "shatterbyte-lib",
+      "title": "ShatterLib | OctoLib",
+      "type": "mod",
+      "downloads": 17986083,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "neoforge",
+        "quilt"
+      ]
+    }
+  ],
+  "Spark": [
+    {
+      "slug": "spark",
+      "title": "spark",
+      "type": "mod",
+      "downloads": 24892280,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "spark-mc",
+      "title": "SPARK",
+      "type": "minecraft_java_server",
+      "downloads": 0,
+      "loaders": [
+        "creator-community",
+        "crossplay",
+        "economy",
+        "media",
+        "network",
+        "offline-mode",
+        "pve",
+        "pvp",
+        "recording-smp",
+        "roleplay",
+        "smp",
+        "social",
+        "survival-mode",
+        "teams",
+        "towns",
+        "vanilla-like",
+        "whitelisted",
+        "world-resets"
+      ]
+    },
+    {
+      "slug": "sparkles",
+      "title": "Sparkles: Stardust Labs Resourcepack",
+      "type": "resourcepack",
+      "downloads": 995441,
+      "loaders": [
+        "combat",
+        "items",
+        "locale",
+        "minecraft",
+        "models",
+        "utility"
+      ]
+    },
+    {
+      "slug": "sparkweave",
+      "title": "Sparkweave Engine",
+      "type": "mod",
+      "downloads": 500491,
+      "loaders": [
+        "fabric",
+        "library",
+        "neoforge",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "sparkle",
+      "title": "Sparkle!",
+      "type": "mod",
+      "downloads": 144833,
+      "loaders": [
+        "decoration",
+        "fabric",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "cobblemon-more-sparkles",
+      "title": "Cobblemon - More Sparkles",
+      "type": "mod",
+      "downloads": 82443,
+      "loaders": [
+        "economy",
+        "equipment",
+        "fabric",
+        "game-mechanics",
+        "management",
+        "technology",
+        "utility"
+      ]
+    }
+  ],
+  "Starlight": [
+    {
+      "slug": "starlightmodpack",
+      "title": "Starlight",
+      "type": "modpack",
+      "downloads": 16226,
+      "loaders": [
+        "fabric",
+        "lightweight",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "project-starlight",
+      "title": "Starlight",
+      "type": "modpack",
+      "downloads": 9951,
+      "loaders": [
+        "fabric",
+        "lightweight",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "starlightt",
+      "title": "Starlight",
+      "type": "resourcepack",
+      "downloads": 904,
+      "loaders": [
+        "16x",
+        "combat",
+        "minecraft",
+        "themed"
+      ]
+    },
+    {
+      "slug": "starlight",
+      "title": "Starlight (Fabric)",
+      "type": "mod",
+      "downloads": 16532473,
+      "loaders": [
+        "fabric",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "starlight-forge",
+      "title": "Starlight (Forge)",
+      "type": "mod",
+      "downloads": 16150445,
+      "loaders": [
+        "forge",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "eternal-starlight",
+      "title": "Eternal Starlight",
+      "type": "mod",
+      "downloads": 771478,
+      "loaders": [
+        "adventure",
+        "decoration",
+        "equipment",
+        "fabric",
+        "food",
+        "magic",
+        "mobs",
+        "neoforge",
+        "worldgen"
+      ]
+    }
+  ],
+  "AI Improvements": [
+    {
+      "slug": "ai-improvements",
+      "title": "AI Improvements: Performance Tuning",
+      "type": "mod",
+      "downloads": 14842107,
+      "loaders": [
+        "forge",
+        "neoforge",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "vanilla-outsider-better-dogs",
+      "title": "VO: Better Dogs",
+      "type": "mod",
+      "downloads": 47495,
+      "loaders": [
+        "adventure",
+        "fabric",
+        "forge",
+        "game-mechanics",
+        "mobs",
+        "neoforge",
+        "utility"
+      ]
+    },
+    {
+      "slug": "sophisticated-wolves",
+      "title": "Sophisticated wolves",
+      "type": "mod",
+      "downloads": 633,
+      "loaders": [
+        "game-mechanics",
+        "mobs",
+        "neoforge",
+        "utility"
+      ]
+    },
+    {
+      "slug": "cupcakecherry",
+      "title": "Cupcake [Cherry]",
+      "type": "modpack",
+      "downloads": 182,
+      "loaders": [
+        "adventure",
+        "fabric",
+        "lightweight",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "ailabs",
+      "title": "Ai/abs",
+      "type": "modpack",
+      "downloads": 107,
+      "loaders": [
+        "adventure",
+        "multiplayer",
+        "neoforge",
+        "optimization"
+      ]
+    }
+  ],
+  "Async Locator": [
+    {
+      "slug": "async-locator",
+      "title": "Async Locator",
+      "type": "mod",
+      "downloads": 6914706,
+      "loaders": [
+        "fabric",
+        "forge",
+        "library",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "async-locator-refined",
+      "title": "Async Locator Refined",
+      "type": "mod",
+      "downloads": 77824,
+      "loaders": [
+        "fabric",
+        "library",
+        "neoforge",
+        "optimization",
+        "utility"
+      ]
+    }
+  ],
+  "Get It Together, Drops!": [
+    {
+      "slug": "get-it-together-drops",
+      "title": "Get It Together, Drops!",
+      "type": "mod",
+      "downloads": 2018913,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "quilt",
+        "utility"
+      ]
+    }
+  ],
+  "Ksyxis": [
+    {
+      "slug": "ksyxis",
+      "title": "Ksyxis",
+      "type": "mod",
+      "downloads": 9491913,
+      "loaders": [
+        "fabric",
+        "forge",
+        "legacy-fabric",
+        "management",
+        "neoforge",
+        "optimization",
+        "ornithe",
+        "quilt",
+        "utility",
+        "worldgen"
+      ]
+    }
+  ],
+  "Noisium": [
+    {
+      "slug": "noisiumforked",
+      "title": "NoisiumForked",
+      "type": "mod",
+      "downloads": 2903570,
+      "loaders": [
+        "fabric",
+        "game-mechanics",
+        "neoforge",
+        "optimization",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "noisium-unofficial-forge-port",
+      "title": "Noisium (Unofficial forge port)",
+      "type": "mod",
+      "downloads": 746741,
+      "loaders": [
+        "forge",
+        "optimization",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "noisiumed",
+      "title": "Noisiumed",
+      "type": "mod",
+      "downloads": 187910,
+      "loaders": [
+        "fabric",
+        "forge",
+        "management",
+        "neoforge",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "moreculling-noisium-backport",
+      "title": "MoreCulling + Noisium Backport",
+      "type": "mod",
+      "downloads": 2863,
+      "loaders": [
+        "fabric",
+        "game-mechanics",
+        "optimization",
+        "worldgen"
+      ]
+    }
+  ],
+  "Radium": [
+    {
+      "slug": "radium",
+      "title": "Radium",
+      "type": "mod",
+      "downloads": 7098910,
+      "loaders": [
+        "cursed",
+        "forge",
+        "neoforge",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "radiumpack",
+      "title": "Radium",
+      "type": "modpack",
+      "downloads": 514,
+      "loaders": [
+        "fabric",
+        "lightweight",
+        "multiplayer",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "radiummodpack",
+      "title": "Radium",
+      "type": "modpack",
+      "downloads": 227,
+      "loaders": [
+        "fabric",
+        "lightweight",
+        "multiplayer",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "rainbows-and-radium",
+      "title": "Rainbows & Radium",
+      "type": "mod",
+      "downloads": 9868,
+      "loaders": [
+        "adventure",
+        "economy",
+        "equipment",
+        "fabric",
+        "game-mechanics",
+        "magic",
+        "quilt",
+        "storage"
+      ]
+    },
+    {
+      "slug": "radiumtech",
+      "title": "RadiumTech",
+      "type": "mod",
+      "downloads": 1031,
+      "loaders": [
+        "adventure",
+        "equipment",
+        "fabric",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "radium-optimization",
+      "title": "Radium Optimization",
+      "type": "modpack",
+      "downloads": 342,
+      "loaders": [
+        "fabric",
+        "lightweight",
+        "optimization"
+      ]
+    }
+  ],
+  "ServerCore": [
+    {
+      "slug": "servercore",
+      "title": "ServerCore",
+      "type": "mod",
+      "downloads": 19686611,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "servercore-sk1mix",
+      "title": "ServerCore",
+      "type": "mod",
+      "downloads": 15,
+      "loaders": [
+        "paper",
+        "technology",
+        "utility"
+      ]
+    },
+    {
+      "slug": "servercorex",
+      "title": "ServerCoreX",
+      "type": "mod",
+      "downloads": 222,
+      "loaders": [
+        "management",
+        "paper",
+        "spigot",
+        "utility"
+      ]
+    },
+    {
+      "slug": "servercore-claimcore",
+      "title": "ServerCore ClaimCore",
+      "type": "mod",
+      "downloads": 106,
+      "loaders": [
+        "game-mechanics",
+        "management",
+        "paper",
+        "purpur",
+        "utility"
+      ]
+    },
+    {
+      "slug": "servercoregfx",
+      "title": "ServerCoreGFX",
+      "type": "mod",
+      "downloads": 21,
+      "loaders": [
+        "economy",
+        "management",
+        "neoforge"
+      ]
+    }
+  ],
+  "BetterAutoSave": [
+    {
+      "slug": "shinoyuki-betterautosave",
+      "title": "Shinoyuki-BetterAutoSave",
+      "type": "mod",
+      "downloads": 34724,
+      "loaders": [
+        "forge",
+        "game-mechanics",
+        "management",
+        "neoforge",
+        "optimization",
+        "utility"
+      ]
+    }
+  ],
+  "Structure Layout Optimizer": [
+    {
+      "slug": "structure-layout-optimizer",
+      "title": "Structure Layout Optimizer",
+      "type": "mod",
+      "downloads": 8982624,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "worldgen"
+      ]
+    }
+  ],
+  "Anti Cords Leaker": [
+    {
+      "slug": "anti-cords-leaker",
+      "title": "Anti Cords Leaker",
+      "type": "resourcepack",
+      "downloads": 7922,
+      "loaders": [
+        "16x",
+        "blocks",
+        "minecraft",
+        "tweaks",
+        "utility"
+      ]
+    }
+  ],
+  "BadOptimizations": [
+    {
+      "slug": "badoptimizations",
+      "title": "BadOptimizations",
+      "type": "mod",
+      "downloads": 49573260,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization"
+      ]
+    }
+  ],
+  "BSL Shaders": [
+    {
+      "slug": "bsl-shaders",
+      "title": "BSL Shaders",
+      "type": "shader",
+      "downloads": 32594143,
+      "loaders": [
+        "atmosphere",
+        "bloom",
+        "cartoon",
+        "colored-lighting",
+        "foliage",
+        "iris",
+        "low",
+        "optifine",
+        "pbr",
+        "reflections",
+        "shadows"
+      ]
+    },
+    {
+      "slug": "bsl-shaders-classic",
+      "title": "BSL Shaders - Classic",
+      "type": "shader",
+      "downloads": 2491317,
+      "loaders": [
+        "atmosphere",
+        "bloom",
+        "colored-lighting",
+        "foliage",
+        "iris",
+        "low",
+        "optifine",
+        "pbr",
+        "reflections",
+        "shadows",
+        "vanilla-like"
+      ]
+    },
+    {
+      "slug": "lux-v1",
+      "title": "Lux V1",
+      "type": "shader",
+      "downloads": 1309037,
+      "loaders": [
+        "atmosphere",
+        "cartoon",
+        "fantasy",
+        "foliage",
+        "iris",
+        "medium",
+        "optifine",
+        "pbr",
+        "reflections",
+        "shadows"
+      ]
+    },
+    {
+      "slug": "opal-shaders",
+      "title": "OPAL Shaders",
+      "type": "shader",
+      "downloads": 409614,
+      "loaders": [
+        "atmosphere",
+        "bloom",
+        "fantasy",
+        "foliage",
+        "high",
+        "iris",
+        "low",
+        "medium",
+        "optifine",
+        "pbr",
+        "reflections",
+        "semi-realistic",
+        "shadows",
+        "vanilla-like"
+      ]
+    },
+    {
+      "slug": "glowing-tools",
+      "title": "Glowing Tools",
+      "type": "mod",
+      "downloads": 39046,
+      "loaders": [
+        "equipment",
+        "fabric",
+        "forge"
+      ]
+    },
+    {
+      "slug": "verlixia",
+      "title": "Verlixia",
+      "type": "shader",
+      "downloads": 34394,
+      "loaders": [
+        "atmosphere",
+        "bloom",
+        "colored-lighting",
+        "iris",
+        "low",
+        "medium",
+        "optifine",
+        "pbr",
+        "realistic",
+        "reflections"
+      ]
+    }
+  ],
+  "Complementary Reimagined": [
+    {
+      "slug": "complementary-reimagined",
+      "title": "Complementary Shaders - Reimagined",
+      "type": "shader",
+      "downloads": 74570367,
+      "loaders": [
+        "atmosphere",
+        "bloom",
+        "cartoon",
+        "colored-lighting",
+        "fantasy",
+        "foliage",
+        "high",
+        "iris",
+        "low",
+        "medium",
+        "optifine",
+        "pbr",
+        "potato",
+        "reflections",
+        "shadows",
+        "vanilla-like"
+      ]
+    },
+    {
+      "slug": "rethinking-voxels",
+      "title": "Rethinking Voxels",
+      "type": "shader",
+      "downloads": 13959467,
+      "loaders": [
+        "atmosphere",
+        "bloom",
+        "colored-lighting",
+        "fantasy",
+        "foliage",
+        "high",
+        "iris",
+        "medium",
+        "optifine",
+        "pbr",
+        "reflections",
+        "screenshot",
+        "shadows"
+      ]
+    },
+    {
+      "slug": "amethyst-shaders",
+      "title": "Amethyst Shaders",
+      "type": "shader",
+      "downloads": 477552,
+      "loaders": [
+        "atmosphere",
+        "bloom",
+        "colored-lighting",
+        "fantasy",
+        "iris",
+        "medium",
+        "optifine",
+        "semi-realistic",
+        "shadows",
+        "vanilla-like"
+      ]
+    },
+    {
+      "slug": "pale-garden-panorama-with-shaders",
+      "title": "Pale Garden Panorama with Shaders",
+      "type": "resourcepack",
+      "downloads": 148027,
+      "loaders": [
+        "gui",
+        "minecraft",
+        "tweaks",
+        "vanilla-like"
+      ]
+    },
+    {
+      "slug": "nova-reimagined",
+      "title": "Nova Reimagined",
+      "type": "shader",
+      "downloads": 16486,
+      "loaders": [
+        "atmosphere",
+        "cartoon",
+        "fantasy",
+        "foliage",
+        "high",
+        "iris",
+        "low",
+        "medium",
+        "optifine",
+        "pbr"
+      ]
+    },
+    {
+      "slug": "bsrshaders",
+      "title": "BSR Shaders",
+      "type": "shader",
+      "downloads": 2714,
+      "loaders": [
+        "colored-lighting",
+        "iris",
+        "optifine",
+        "potato",
+        "vanilla-like"
+      ]
+    }
+  ],
+  "Cull Leaves": [
+    {
+      "slug": "cull-leaves",
+      "title": "Cull Leaves",
+      "type": "mod",
+      "downloads": 11232054,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "cull-less-leaves",
+      "title": "Cull Less Leaves",
+      "type": "mod",
+      "downloads": 7870359,
+      "loaders": [
+        "fabric",
+        "optimization",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "cull-less-leaves-reforged",
+      "title": "Cull Less Leaves Reforged",
+      "type": "mod",
+      "downloads": 4093982,
+      "loaders": [
+        "forge",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "cull-fewer-leaves",
+      "title": "Cull Fewer Leaves",
+      "type": "mod",
+      "downloads": 914063,
+      "loaders": [
+        "fabric",
+        "optimization",
+        "utility"
+      ]
+    }
+  ],
+  "Dynamic FPS": [
+    {
+      "slug": "dynamic-fps",
+      "title": "Dynamic FPS",
+      "type": "mod",
+      "downloads": 73912226,
+      "loaders": [
+        "fabric",
+        "forge",
+        "management",
+        "neoforge",
+        "optimization",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "dynamic-fps-reforged",
+      "title": "Dynamic FPS Reforged",
+      "type": "mod",
+      "downloads": 17279,
+      "loaders": [
+        "forge",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "legacydynamicfps",
+      "title": "Legacy Dynamic FPS",
+      "type": "mod",
+      "downloads": 10564,
+      "loaders": [
+        "management",
+        "optimization",
+        "ornithe",
+        "utility"
+      ]
+    },
+    {
+      "slug": "nodynamicfps",
+      "title": "NoDynamicFps",
+      "type": "mod",
+      "downloads": 33368,
+      "loaders": [
+        "fabric",
+        "optimization",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "particull",
+      "title": "PartiCull",
+      "type": "mod",
+      "downloads": 36672,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "fastchest-reforged",
+      "title": "FastChest Reforged",
+      "type": "mod",
+      "downloads": 22113,
+      "loaders": [
+        "forge",
+        "game-mechanics",
+        "optimization",
+        "storage",
+        "utility"
+      ]
+    }
+  ],
+  "Embeddium": [
+    {
+      "slug": "embeddium",
+      "title": "Embeddium",
+      "type": "mod",
+      "downloads": 38621264,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "rubidium-extra",
+      "title": "Embeddium (Rubidium) Extra",
+      "type": "mod",
+      "downloads": 8962070,
+      "loaders": [
+        "cursed",
+        "forge",
+        "neoforge",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "textrues-embeddium-options",
+      "title": "TexTrue's Embeddium Options",
+      "type": "mod",
+      "downloads": 3371543,
+      "loaders": [
+        "forge",
+        "neoforge",
+        "utility"
+      ]
+    },
+    {
+      "slug": "sodium-device-check",
+      "title": "Sodium/Embeddium Device Check \u94a0/\u94f7-\u8bbe\u5907\u68c0\u6d4b",
+      "type": "mod",
+      "downloads": 99192,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "se-leafculling",
+      "title": "Sodium/Embeddium Leaf Culling",
+      "type": "mod",
+      "downloads": 63553,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "embeddium-plus",
+      "title": "Embeddium plus",
+      "type": "modpack",
+      "downloads": 25437,
+      "loaders": [
+        "forge",
+        "lightweight",
+        "multiplayer",
+        "optimization"
+      ]
+    }
+  ],
+  "Entity Culling": [
+    {
+      "slug": "entityculling",
+      "title": "Entity Culling",
+      "type": "mod",
+      "downloads": 194678378,
+      "loaders": [
+        "babric",
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "entity-culling",
+      "title": "Entity Culling",
+      "type": "mod",
+      "downloads": 26036,
+      "loaders": [
+        "forge",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "entitycullingunofficial",
+      "title": "Entity Culling Unofficial",
+      "type": "mod",
+      "downloads": 27698,
+      "loaders": [
+        "forge",
+        "game-mechanics",
+        "mobs",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "better-entity-culling-bec",
+      "title": "Better Entity Culling (BEC)",
+      "type": "mod",
+      "downloads": 3269,
+      "loaders": [
+        "fabric"
+      ]
+    },
+    {
+      "slug": "entity-culling-backport",
+      "title": "Entity Culling backport",
+      "type": "mod",
+      "downloads": 1091,
+      "loaders": [
+        "forge",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "no-sodium-entity-culling",
+      "title": "No Sodium Entity Culling",
+      "type": "mod",
+      "downloads": 349,
+      "loaders": [
+        "neoforge",
+        "utility"
+      ]
+    }
+  ],
+  "ImmediatelyFast": [
+    {
+      "slug": "immediatelyfast",
+      "title": "ImmediatelyFast",
+      "type": "mod",
+      "downloads": 141514539,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "immediatelyfast-reforged",
+      "title": "ImmediatelyFast Reforged (Unofficial)",
+      "type": "mod",
+      "downloads": 15275,
+      "loaders": [
+        "forge",
+        "optimization",
+        "utility"
+      ]
+    },
+    {
+      "slug": "immediatelyfast-backport",
+      "title": "ImmediatelyFast Backport",
+      "type": "mod",
+      "downloads": 5663,
+      "loaders": [
+        "fabric",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "joshuas-optimization",
+      "title": "Joshua's optimization",
+      "type": "modpack",
+      "downloads": 3033,
+      "loaders": [
+        "fabric",
+        "lightweight",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "fastimageframe",
+      "title": "Fast ImageFrame",
+      "type": "mod",
+      "downloads": 1742,
+      "loaders": [
+        "fabric",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "vulkan-performance-pack",
+      "title": "Vulkan Performance Pack",
+      "type": "modpack",
+      "downloads": 1039,
+      "loaders": [
+        "fabric",
+        "lightweight",
+        "multiplayer",
+        "optimization"
+      ]
+    }
+  ],
+  "Kerria": [
+    {
+      "slug": "kerria-opt",
+      "title": "Kerria",
+      "type": "mod",
+      "downloads": 1163879,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization"
+      ]
+    }
+  ],
+  "Optimized Block Entities": [
+    {
+      "slug": "obe",
+      "title": "Optimized Block Entities [OBE]",
+      "type": "mod",
+      "downloads": 2624117,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "obe-chinese-pack",
+      "title": "Optimized Block Entitiest Chinese Pack",
+      "type": "resourcepack",
+      "downloads": 415,
+      "loaders": [
+        "locale",
+        "minecraft",
+        "modded"
+      ]
+    },
+    {
+      "slug": "obe-x-hypixel-skyblock",
+      "title": "OBE x Hypixel Skyblock",
+      "type": "resourcepack",
+      "downloads": 16858,
+      "loaders": [
+        "16x",
+        "blocks",
+        "entities",
+        "minecraft",
+        "modded",
+        "models",
+        "vanilla-like"
+      ]
+    }
+  ],
+  "Oculus": [
+    {
+      "slug": "oculus",
+      "title": "Oculus",
+      "type": "mod",
+      "downloads": 39223746,
+      "loaders": [
+        "decoration",
+        "forge",
+        "neoforge",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "geckoanimfix",
+      "title": "Iris/Oculus & GeckoLib Compat",
+      "type": "mod",
+      "downloads": 8651435,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ]
+    },
+    {
+      "slug": "iris-flw-compat",
+      "title": "Iris & Oculus Flywheel Compat",
+      "type": "mod",
+      "downloads": 4561498,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization"
+      ]
+    },
+    {
+      "slug": "iris-shader-folder",
+      "title": "Iris/Oculus Shader Folder",
+      "type": "mod",
+      "downloads": 1303802,
+      "loaders": [
+        "fabric",
+        "forge",
+        "management",
+        "neoforge",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "irissearch",
+      "title": "Iris & Oculus Search",
+      "type": "mod",
+      "downloads": 505209,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ]
+    },
+    {
+      "slug": "oculus-particle-fix",
+      "title": "Oculus Particle Fix",
+      "type": "mod",
+      "downloads": 93092,
+      "loaders": [
+        "decoration",
+        "forge"
+      ]
+    }
+  ],
+  "Remove Reloading Screen": [
+    {
+      "slug": "rrls",
+      "title": "Remove Reloading Screen",
+      "type": "mod",
+      "downloads": 29306751,
+      "loaders": [
+        "cursed",
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "quilt",
+        "utility"
+      ]
+    },
+    {
+      "slug": "rrlb",
+      "title": "Remove Reloading Bar",
+      "type": "mod",
+      "downloads": 5387,
+      "loaders": [
+        "decoration",
+        "fabric",
+        "neoforge",
+        "optimization",
+        "quilt",
+        "utility"
+      ]
+    }
+  ],
+  "Embeddium Extra": [
+    {
+      "slug": "rubidium-extra",
+      "title": "Embeddium (Rubidium) Extra",
+      "type": "mod",
+      "downloads": 8962070,
+      "loaders": [
+        "cursed",
+        "forge",
+        "neoforge",
+        "optimization",
+        "utility"
+      ]
+    }
+  ],
+  "Sildur's Vibrant Shaders": [
+    {
+      "slug": "sildurs-vibrant-shaders",
+      "title": "Sildur's Vibrant Shaders",
+      "type": "shader",
+      "downloads": 815254,
+      "loaders": [
+        "atmosphere",
+        "bloom",
+        "fantasy",
+        "foliage",
+        "high",
+        "iris",
+        "low",
+        "medium",
+        "optifine",
+        "pbr",
+        "potato",
+        "reflections",
+        "semi-realistic",
+        "shadows"
+      ]
+    },
+    {
+      "slug": "donutsmp001001",
+      "title": "DonutSMP Pack 2026",
+      "type": "modpack",
+      "downloads": 350,
+      "loaders": [
+        "adventure",
+        "combat",
+        "fabric",
+        "multiplayer"
+      ]
+    }
+  ],
+  "Chunky": [
+    {
+      "slug": "chunky",
+      "title": "Chunky",
+      "type": "mod",
+      "downloads": 20874017,
+      "loaders": [
+        "bukkit",
+        "fabric",
+        "folia",
+        "forge",
+        "neoforge",
+        "optimization",
+        "paper",
+        "spigot",
+        "sponge",
+        "utility",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "newbiichunkymod",
+      "title": "Chunky",
+      "type": "mod",
+      "downloads": 725,
+      "loaders": [
+        "adventure",
+        "cursed",
+        "economy",
+        "forge",
+        "game-mechanics",
+        "neoforge"
+      ]
+    },
+    {
+      "slug": "chunkyborder",
+      "title": "Chunky Border",
+      "type": "mod",
+      "downloads": 402497,
+      "loaders": [
+        "bukkit",
+        "fabric",
+        "folia",
+        "forge",
+        "game-mechanics",
+        "management",
+        "neoforge",
+        "paper",
+        "spigot",
+        "transportation",
+        "utility"
+      ]
+    },
+    {
+      "slug": "chunky-offline",
+      "title": "Chunky Offline",
+      "type": "mod",
+      "downloads": 111658,
+      "loaders": [
+        "datapack",
+        "fabric",
+        "forge",
+        "management",
+        "neoforge",
+        "optimization",
+        "quilt",
+        "utility",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "chunky-extension",
+      "title": "Chunky Extension",
+      "type": "mod",
+      "downloads": 47237,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "optimization",
+        "quilt",
+        "utility",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "auto-chunky",
+      "title": "Auto Chunky",
+      "type": "mod",
+      "downloads": 10246,
+      "loaders": [
+        "fabric",
+        "management",
+        "optimization",
+        "storage",
+        "technology",
+        "utility",
+        "worldgen"
+      ]
+    }
+  ],
+  "AntiXray": [
+    {
+      "slug": "anti-xray",
+      "title": "AntiXray",
+      "type": "mod",
+      "downloads": 639618,
+      "loaders": [
+        "fabric",
+        "forge",
+        "management",
+        "neoforge",
+        "quilt",
+        "technology",
+        "utility",
+        "worldgen"
+      ]
+    },
+    {
+      "slug": "antyxray",
+      "title": "Antixray",
+      "type": "mod",
+      "downloads": 85240,
+      "loaders": [
+        "bukkit",
+        "economy",
+        "folia",
+        "game-mechanics",
+        "management",
+        "paper",
+        "purpur",
+        "spigot",
+        "storage",
+        "technology"
+      ]
+    },
+    {
+      "slug": "carrageis-antixray",
+      "title": "AntiXRAY",
+      "type": "mod",
+      "downloads": 3930,
+      "loaders": [
+        "game-mechanics",
+        "paper",
+        "purpur",
+        "utility"
+      ]
+    },
+    {
+      "slug": "g-antixray",
+      "title": "G-AntiXray",
+      "type": "resourcepack",
+      "downloads": 33220,
+      "loaders": [
+        "blocks",
+        "environment",
+        "locale",
+        "minecraft",
+        "tweaks",
+        "utility",
+        "vanilla-like"
+      ]
+    },
+    {
+      "slug": "antixrayop",
+      "title": "AntiXrayOP",
+      "type": "mod",
+      "downloads": 8133,
+      "loaders": [
+        "bukkit",
+        "folia",
+        "game-mechanics",
+        "management",
+        "paper",
+        "purpur",
+        "spigot",
+        "utility"
+      ]
+    },
+    {
+      "slug": "viper-antixray",
+      "title": "Viper AntiXray",
+      "type": "mod",
+      "downloads": 7737,
+      "loaders": [
+        "fabric",
+        "management",
+        "technology",
+        "utility"
+      ]
+    }
+  ],
+  "Beautified Chat Server": [
+    {
+      "slug": "beautified-chat-server",
+      "title": "Beautified Chat [Server]",
+      "type": "mod",
+      "downloads": 63878,
+      "loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt",
+        "social"
+      ]
+    }
+  ],
+  "Combatlog": [
+    {
+      "slug": "combatlog",
+      "title": "Combatlog",
+      "type": "mod",
+      "downloads": 61862,
+      "loaders": [
+        "fabric",
+        "forge",
+        "management",
+        "neoforge",
+        "social",
+        "utility"
+      ]
+    },
+    {
+      "slug": "carrageis-combatlog",
+      "title": "CombatLOG",
+      "type": "mod",
+      "downloads": 2547,
+      "loaders": [
+        "game-mechanics",
+        "paper",
+        "purpur"
+      ]
+    },
+    {
+      "slug": "combatlogbygk",
+      "title": "Combatlog",
+      "type": "mod",
+      "downloads": 1076,
+      "loaders": [
+        "adventure",
+        "bukkit",
+        "game-mechanics",
+        "management",
+        "paper",
+        "purpur",
+        "social",
+        "spigot"
+      ]
+    },
+    {
+      "slug": "combatlog-kairomc78",
+      "title": "CombatLog",
+      "type": "mod",
+      "downloads": 83,
+      "loaders": [
+        "bukkit",
+        "game-mechanics",
+        "management",
+        "paper",
+        "purpur",
+        "social",
+        "technology"
+      ]
+    },
+    {
+      "slug": "combatlog-plus",
+      "title": "CombatLog+",
+      "type": "mod",
+      "downloads": 35459,
+      "loaders": [
+        "adventure",
+        "bukkit",
+        "equipment",
+        "game-mechanics",
+        "management",
+        "paper",
+        "spigot",
+        "utility"
+      ]
+    },
+    {
+      "slug": "combatlog999",
+      "title": "CombatLog999",
+      "type": "mod",
+      "downloads": 9448,
+      "loaders": [
+        "adventure",
+        "bukkit",
+        "equipment",
+        "game-mechanics",
+        "paper",
+        "purpur",
+        "spigot",
+        "utility"
+      ]
+    }
+  ],
+  "TPA Teleport": [
+    {
+      "slug": "tpa-teleport",
+      "title": "/Tpa Teleport",
+      "type": "mod",
+      "downloads": 30660,
+      "loaders": [
+        "fabric",
+        "forge",
+        "game-mechanics",
+        "neoforge",
+        "social",
+        "utility"
+      ]
+    },
+    {
+      "slug": "just-tpa",
+      "title": "Just TPA",
+      "type": "mod",
+      "downloads": 250032,
+      "loaders": [
+        "bukkit",
+        "game-mechanics",
+        "paper",
+        "social",
+        "spigot",
+        "transportation",
+        "utility"
+      ]
+    },
+    {
+      "slug": "teleportcraft",
+      "title": "TeleportCraft",
+      "type": "mod",
+      "downloads": 146356,
+      "loaders": [
+        "forge",
+        "game-mechanics",
+        "social",
+        "transportation",
+        "utility"
+      ]
+    },
+    {
+      "slug": "ziy-swthb",
+      "title": "Simple-Warp-Tpa-Home-Back",
+      "type": "mod",
+      "downloads": 49534,
+      "loaders": [
+        "adventure",
+        "decoration",
+        "fabric",
+        "forge",
+        "game-mechanics",
+        "management",
+        "neoforge",
+        "optimization",
+        "technology",
+        "transportation",
+        "utility"
+      ]
+    },
+    {
+      "slug": "simpletpa-plus",
+      "title": "SimpleTPA",
+      "type": "mod",
+      "downloads": 41651,
+      "loaders": [
+        "fabric",
+        "forge",
+        "social",
+        "transportation"
+      ]
+    },
+    {
+      "slug": "simple-tpa-vexo",
+      "title": "Simple tpa",
+      "type": "mod",
+      "downloads": 36276,
+      "loaders": [
+        "bukkit",
+        "folia",
+        "management",
+        "paper",
+        "purpur",
+        "spigot",
+        "technology",
+        "transportation"
+      ]
+    }
+  ],
+  "UltimateAntiSeedCracker": [
+    {
+      "slug": "ultimateantiseedcracker",
+      "title": "UltimateAntiSeedCracker",
+      "type": "mod",
+      "downloads": 987,
+      "loaders": [
+        "datapack",
+        "worldgen"
+      ]
+    }
+  ]
+}

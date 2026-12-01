@@ -1,0 +1,72 @@
+1. Content & Gameplay	Banners (Talhanations)	1.0.1	BOTH	S,N,L,M,H	mod	talhanations-banners		
+1. Content & Gameplay	ChainVein	4.3.0	BOTH	S,N,L,M,H	mod	chainvein		
+1. Content & Gameplay	Epic Knights: Armor and Weapons	10.15	BOTH	S,N,L,M,H	mod	epic-knights-shields-armor-and-weapons		
+1. Content & Gameplay	Siege Weapons	0.2.5	BOTH	S,N,L,M,H	mod	siegeweapons		
+1. Content & Gameplay	Simple Voice Chat	forge-1.20.1-2.6.24	BOTH	S,N,L,M,H	mod	simple-voice-chat		
+1. Content & Gameplay	Walking Horses	1.0.0	BOTH	S,N,L,M,H	mod	walking-horses		
+1. Content & Gameplay	Waystones	14.1.21+forge-1.20.1	BOTH	S,N,L,M,H	mod	waystones		
+1. Content & Gameplay	Unknown entry #8 (missing from list)	n/a	BOTH	S,N,L,M,H	mod			
+1. Content & Gameplay	Unknown entry #9 (missing from list)	n/a	BOTH	S,N,L,M,H	mod			
+1. Content & Gameplay	Unknown entry #10 (missing from list)	n/a	BOTH	S,N,L,M,H	mod			
+1. Content & Gameplay	Unknown entry #11 (missing from list)	n/a	BOTH	S,N,L,M,H	mod			
+1. Content & Gameplay	Darceno's Minecarts	1.3+mod	SERVER	S,N,L,M,H	mod	darcenos-minecarts		
+1. Content & Gameplay	Just Player Heads	n/a	SERVER	S	mod	just-player-heads	simple-player-heads	Simple Player Heads 1.2.1+plugin
+1. Content & Gameplay	Timber Strike	n/a	SERVER	S	mod	timber-strike	treechopperultra	TreeChopperUltra 1.7.0
+2. World Generation	Lithostitched	1.4.11-forge-1.20	SERVER	N,L,M,H	mod	lithostitched		
+2. World Generation	Tectonic	3.0.17	SERVER	S,N,L,M,H	mod	tectonic		
+3. Utilities, QoL & Libraries	AppleSkin	2.5.1+mc1.20.1	BOTH	S,N,L,M,H	mod	appleskin		
+3. Utilities, QoL & Libraries	Architectury API	9.2.14+forge	BOTH	S,N,L,M,H	mod	architectury-api		
+3. Utilities, QoL & Libraries	Balm	7.3.44+forge-1.20.1	BOTH	S,N,L,M,H	mod	balm		
+3. Utilities, QoL & Libraries	Cloth Config API	11.1.136+forge	BOTH	N,L,M,H	mod	cloth-config		
+3. Utilities, QoL & Libraries	Collective	n/a	BOTH	S	mod	collective		
+3. Utilities, QoL & Libraries	Jade	11.13.3+forge	BOTH	S,N,L,M,H	mod	jade		
+3. Utilities, QoL & Libraries	Just Enough Items (JEI)	15.62.0.219	BOTH	S,N,L,M,H	mod	jei		
+3. Utilities, QoL & Libraries	MezzConfig	0.6.8	BOTH	N,L,M,H	mod	mezzconfig		
+3. Utilities, QoL & Libraries	Platform	1.4.2	BOTH	S,N,L,M,H	mod	platform		
+3. Utilities, QoL & Libraries	Fast Leaf Decay	2.0.0	SERVER	S	mod	fast-leaf-decay		
+4. Performance, Rendering & Visuals	Canary	n/a	BOTH	S	mod	canary		
+4. Performance, Rendering & Visuals	Clumps	n/a	BOTH	S	mod	clumps	clumps-plugin	Clumps plugin (no 1.20.1 Folia build)
+4. Performance, Rendering & Visuals	FerriteCore	6.0.1	BOTH	S,N,L,M,H	mod	ferrite-core		
+4. Performance, Rendering & Visuals	Krypton Reno	26.1.1-1.20.1	BOTH	S	mod	krypton-fnp		
+4. Performance, Rendering & Visuals	Memory Leak Fix	v1.1.5	BOTH	S,N,L,M,H	mod	memoryleakfix		
+4. Performance, Rendering & Visuals	MidnightLib	1.9.2+1.20.1-forge	BOTH	N,L,M,H	mod	midnightlib		
+4. Performance, Rendering & Visuals	Mobtimizations	n/a	BOTH	S	mod	mobtimizations		
+4. Performance, Rendering & Visuals	ModernFix	5.27.85+mc1.20.1	BOTH	S,N,L,M,H	mod	modernfix		
+4. Performance, Rendering & Visuals	Not Enough Recipe Book [NERB]	0.4.1	BOTH	S,N,L,M,H	mod	notenoughrecipebook		
+4. Performance, Rendering & Visuals	Packet Fixer	n/a	BOTH	S	mod	packet-fixer		
+4. Performance, Rendering & Visuals	Resourceful Config	2.1.3	BOTH	S	mod	resourceful-config		
+4. Performance, Rendering & Visuals	Saturn	n/a	BOTH	S	mod	saturn		
+4. Performance, Rendering & Visuals	ShatterLib / OctoLib	0.5.0.1	BOTH	S,N,L,M,H	mod	shatterbyte-lib		
+4. Performance, Rendering & Visuals	Spark	n/a	BOTH	S	mod	spark		
+4. Performance, Rendering & Visuals	Starlight (Forge)	1.1.2+1.20	BOTH	S,N,L,M,H	mod	starlight-forge		
+4. Performance, Rendering & Visuals	AI Improvements	n/a	SERVER	S	mod	ai-improvements		
+4. Performance, Rendering & Visuals	Async Locator	1.20-1.3.0	SERVER	S	mod	async-locator		
+4. Performance, Rendering & Visuals	Get It Together, Drops!	n/a	SERVER	S	mod	get-it-together-drops		
+4. Performance, Rendering & Visuals	Ksyxis	1.4.6	SERVER	S	mod	ksyxis		
+4. Performance, Rendering & Visuals	Noisium	n/a	SERVER	S	mod	noisium		
+4. Performance, Rendering & Visuals	Radium	0.12.4	SERVER	S	mod	radium		
+4. Performance, Rendering & Visuals	ServerCore	n/a	SERVER	S	mod	servercore		
+4. Performance, Rendering & Visuals	Shinoyuki-BetterAutoSave	0.20.2-forge	SERVER	S	mod	shinoyuki-betterautosave	autosaveall	AutoSaveAll 2.0.86
+4. Performance, Rendering & Visuals	Structure Layout Optimizer	1.0.11+1.20.1-forge	SERVER	S	mod	structure-layout-optimizer		
+4. Performance, Rendering & Visuals	Anti Cords Leaker	n/a	CLIENT	N,L,M,H	resourcepack	anti-cords-leaker		
+4. Performance, Rendering & Visuals	BadOptimizations	2.4.1	CLIENT	S,N,L,M,H	mod	badoptimizations		
+4. Performance, Rendering & Visuals	BSL Shaders	10.1.8	CLIENT	H	shader	bsl-shaders		
+4. Performance, Rendering & Visuals	Complementary Shaders - Reimagined	r5.9.3	CLIENT	M	shader	complementary-reimagined		
+4. Performance, Rendering & Visuals	Cull Leaves	4.1.1+1.20.1-forge	CLIENT	N,L,M,H	mod	cull-leaves		
+4. Performance, Rendering & Visuals	Dynamic FPS	3.11.4	CLIENT	N,L,M,H	mod	dynamic-fps		
+4. Performance, Rendering & Visuals	Embeddium	0.3.31+mc1.20.1	CLIENT	N,L,M,H	mod	embeddium		
+4. Performance, Rendering & Visuals	Entity Culling	1.11.2	CLIENT	N,L,M,H	mod	entityculling		
+4. Performance, Rendering & Visuals	ImmediatelyFast	1.5.5+1.20.4-forge	CLIENT	N,L,M,H	mod	immediatelyfast		
+4. Performance, Rendering & Visuals	Kerria	1.3.2+1.20.1-forge	CLIENT	N,L,M,H	mod	kerria-opt		
+4. Performance, Rendering & Visuals	Optimized Block Entities [OBE]	1.2.1-patch.3	CLIENT	N,L,M,H	mod	obe		
+4. Performance, Rendering & Visuals	Oculus (shader engine)	1.20.1-1.8.0	CLIENT	L,M,H	mod	oculus		
+4. Performance, Rendering & Visuals	Remove Reloading Screen	4.0.6.1+mc1.20.1-forge	CLIENT	N,L,M,H	mod	rrls		
+4. Performance, Rendering & Visuals	Embeddium (Rubidium) Extra	0.5.4.4+mc1.20.1-build.131	CLIENT	N,L,M,H	mod	rubidium-extra		
+4. Performance, Rendering & Visuals	Sildur's Vibrant Shaders (Lite)	2.02	CLIENT	L	shader	sildurs-vibrant-shaders		
+5. Server Management & Security	Chunky (Pregenerator)	n/a	BOTH	S	mod	chunky		
+5. Server Management & Security	AntiXray	1.4.6+1.20.1	SERVER	S	mod	anti-xray	antyxray	Antixray 4.3.0
+5. Server Management & Security	Beautified Chat [Server]	n/a	SERVER	S	mod	beautified-chat-server		
+5. Server Management & Security	Combatlog	2.8.5-forge+1.20.1	SERVER	S	mod	combatlog	eternalcombat	EternalCombat 2.6.0
+5. Server Management & Security	TPA Teleport	1.0.0	SERVER	S	mod	tpa-teleport	ps-tpa	PS TPA 1.0.0
+5. Server Management & Security	UltimateAntiSeedCracker	n/a	SERVER	S	datapack	ultimateantiseedcracker		
+Not on Modrinth	Custom server jar (not a Modrinth record)	build 72	SERVER	S	server			
