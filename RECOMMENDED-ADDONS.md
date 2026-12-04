@@ -33,7 +33,6 @@ Other Folia-tagged storage options if you want more than one:
 | [Backpack Plus](https://modrinth.com/mod/backpack-plus) | `3.2.0` | — | per-player backpacks (Basic / Golden / Diamond tiers) |
 | [AxVaults](https://modrinth.com/mod/axvaults) | `2.9.3` | — | permission-based player vaults, any item |
 | [ExtraStorage](https://modrinth.com/mod/extrastorage-plugin) | `3.16.3` | — | personal storage that soaks up mined/picked-up items |
-| [SlateCore](https://modrinth.com/mod/slatecore) | `1.0.0` | `SlateCore-1.0.0.jar` | deepslate generator, cobble-gen style |
 
 ## Install (server `plugins/` folder)
 

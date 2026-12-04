@@ -74,25 +74,6 @@
     "file_url": "https://cdn.modrinth.com/data/gbBsQu7L/versions/u2wyehFT/MCrosAutoMiner-1.0.0-1.20.all.jar",
     "url": "https://modrinth.com/mod/mcrosautominer"
   },
-  "slatecore": {
-    "title": "SlateCore",
-    "desc": "Adds a Deepslate generator to Minecraft like the Cobblestone generator.",
-    "slugs": "slatecore",
-    "version": "1.0.0",
-    "loaders": [
-      "bukkit",
-      "folia",
-      "paper",
-      "purpur",
-      "spigot"
-    ],
-    "date": "2026-09-28",
-    "downloads": 21,
-    "license": "CC-BY-NC-4.0",
-    "file": "SlateCore-1.0.0.jar",
-    "file_url": "https://cdn.modrinth.com/data/dxoMGXZy/versions/3UCAYDwl/SlateCore-1.0.0.jar",
-    "url": "https://modrinth.com/mod/slatecore"
-  },
   "networks": {
     "title": "Networks",
     "desc": "Redstone-Free Automatic Storage Systems, Vanilla-integrated",

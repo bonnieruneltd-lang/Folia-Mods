@@ -13,9 +13,8 @@ version below is a 1.20.1 build with Modrinth's `folia` loader tag.
 | SmartSpawner | `1.4.1` | `SmartSpawner-1.4.1.jar` | GUI spawners that produce items + XP instead of mobs |
 | MCrosAutoMiner | `1.0.0-1.20.all` | `MCrosAutoMiner-1.0.0-1.20.all.jar` | configurable auto-mines |
 | Networks | `3.0.12` | `Networks-3.0.12.jar` | automatic chest storage networks (AE2-style) |
-| SlateCore (optional) | `1.0.0` | `SlateCore-1.0.0.jar` | deepslate generator |
 
-## B. Server-side swaps \u2014 different project than the shipped mod
+## B. Server-side swaps — different project than the shipped mod
 
 | # | Was (Forge) | Becomes (Folia) | Version | File | Parity |
 |---|-------------|-----------------|---------|------|--------|
@@ -33,7 +32,7 @@ version below is a 1.20.1 build with Modrinth's `folia` loader tag.
 | 70 | TPA Teleport 1.0.0 | **TPA** | `4.0.2` | `TPA-4.0.2.jar` | drop-in |
 | 72 | Forge server jar | **Folia 1.20.1** | `1.20.1` | papermc.io | platform swap |
 
-## C. Client-side swaps \u2014 different project
+## C. Client-side swaps — different project
 
 | # | Was (Forge) | Becomes (Fabric) | Version |
 |---|-------------|------------------|---------|
@@ -41,10 +40,10 @@ version below is a 1.20.1 build with Modrinth's `folia` loader tag.
 | 62 | Oculus 1.20.1-1.8.0 | **Iris** | `1.7.6+1.20.1` |
 | 64 | Embeddium (Rubidium) Extra 0.5.4.4 | **Sodium Extra** | `mc1.20.1-0.5.9` |
 
-(The three shader packs \u2014 BSL 10.1.8, Complementary Reimagined r5.9.3, Sildur's 2.02 \u2014 are not
+(The three shader packs — BSL 10.1.8, Complementary Reimagined r5.9.3, Sildur's 2.02 — are not
 replaced at all; they stay the same packs and just need Iris/Oculus as the loader.)
 
-## Not new \u2014 same project, different artefact (for contrast)
+## Not new — same project, different artefact (for contrast)
 
 Simple Voice Chat `bukkit-2.6.24`, Fast Leaf Decay `2.0.1`, Chunky `1.3.146`, Darceno's Minecarts
 datapack `1.3`, Timber datapack `3.0`, Tectonic datapack `2.2.2`, UltimateAntiSeedCracker datapack
