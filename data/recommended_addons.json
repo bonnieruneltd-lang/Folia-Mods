@@ -36,25 +36,6 @@
     "file_url": "https://cdn.modrinth.com/data/hXruFeqV/versions/H3LpCzIx/JobsPlus.jar",
     "url": "https://modrinth.com/mod/jobs-plus"
   },
-  "ocean-minecubes": {
-    "title": "Minecubes",
-    "desc": "Feature-packed 3D Cube Generators with GUI editor, AutoMine, Auto Smelt, and virtual storage for Paper & Folia.",
-    "slugs": "ocean-minecubes",
-    "version": "2.1.0",
-    "loaders": [
-      "bukkit",
-      "folia",
-      "paper",
-      "purpur",
-      "spigot"
-    ],
-    "date": "2026-11-05",
-    "downloads": 15,
-    "license": "MIT",
-    "file": "MineCubes-2.1.0.jar",
-    "file_url": "https://cdn.modrinth.com/data/JJaUkLfI/versions/2dXCzfx6/MineCubes-2.1.0.jar",
-    "url": "https://modrinth.com/mod/ocean-minecubes"
-  },
   "smartspawner": {
     "title": "SmartSpawner",
     "desc": "Add custom GUI spawners that generate items and XP instead of spawning mobs.",
@@ -111,5 +92,24 @@
     "file": "SlateCore-1.0.0.jar",
     "file_url": "https://cdn.modrinth.com/data/dxoMGXZy/versions/3UCAYDwl/SlateCore-1.0.0.jar",
     "url": "https://modrinth.com/mod/slatecore"
+  },
+  "networks": {
+    "title": "Networks",
+    "desc": "Redstone-Free Automatic Storage Systems, Vanilla-integrated",
+    "slugs": "networks",
+    "version": "3.0.12",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur"
+    ],
+    "date": "2025-06-21",
+    "downloads": 9457,
+    "license": "Apache-2.0",
+    "file": "Networks-3.0.12.jar",
+    "file_url": "https://cdn.modrinth.com/data/KKr3r1PM/versions/j5zKE5W0/Networks-3.0.12.jar",
+    "url": "https://modrinth.com/mod/networks",
+    "source": "https://github.com/kwantux/networks",
+    "wiki": "https://networks.kwantux.de"
   }
 }

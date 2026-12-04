@@ -1,38 +1,39 @@
-# Recommended add-ons \u2014 more ways to harvest & generate resources (Folia 1.20.1)
+# Recommended add-ons — harvesting, generation & storage (Folia 1.20.1)
 
-Optional additions on top of the 1:1 replacements in `ALTERNATIVES.md`. Every row below is a **1.20.1
-build carrying Modrinth's `folia` loader tag**, verified against the live API, with the exact file to
-download.
+Optional additions on top of the 1:1 replacements in `ALTERNATIVES.md`. Every Modrinth row below is a
+**1.20.1 build carrying the `folia` loader tag**, verified against the live API, with the exact file.
 
-## Featured (the three adds)
+## Featured add-ons
 
 | Add-on | Version | File | What it adds | Download |
 |--------|---------|------|--------------|----------|
-| **Steadfast Rechargeable Tools** | `1.3.0` | `RechargeableTools-1.3.0-mc1.21.jar` | Vein miner + timber + 3x3 mining + tree felling + excavator + auto-harvest, all in one, driven by a charge-based economy | [Modrinth](https://modrinth.com/mod/steadfast-rechargeable-tools) |
-| **JobsPlus** | `1.0.3` | `JobsPlus.jar` | Earn XP and money for mining / woodcutting / fishing / building; level up and prestige | [Modrinth](https://modrinth.com/mod/jobs-plus) |
-| **Minecubes (generators)** | `2.1.0` | `MineCubes-2.1.0.jar` | 3D cube generator machines with GUI editor, AutoMine, Auto Smelt and virtual storage \u2014 the "resource generator" pick | [Modrinth](https://modrinth.com/mod/ocean-minecubes) |
+| **Steadfast Rechargeable Tools** | `1.3.0` | `RechargeableTools-1.3.0-mc1.21.jar` | Vein miner + timber + 3x3 mining + tree felling + excavator + auto-harvest in one plugin, with a charge-based economy | [Modrinth](https://modrinth.com/mod/steadfast-rechargeable-tools) |
+| **JobsPlus** | `1.0.3` | `JobsPlus.jar` | XP and money for mining / woodcutting / fishing / building; levels and prestige | [Modrinth](https://modrinth.com/mod/jobs-plus) |
+| **SmartSpawner** | `1.4.1` | `SmartSpawner-1.4.1.jar` | Placed spawners with a GUI that *produce items and XP* instead of spawning mobs | [Modrinth](https://modrinth.com/mod/smartspawner) |
+| **MCrosAutoMiner** | `1.0.0-1.20.all` | `MCrosAutoMiner-1.0.0-1.20.all.jar` | Fully customisable auto-mines — set it up once and let it dig for you | [Modrinth](https://modrinth.com/mod/mcrosautominer) |
+| **Networks** | `3.0.12` | `Networks-3.0.12.jar` | Redstone-free automatic storage networks (input / sorting / misc chests) — the AE2-style answer for a plugin server | [Modrinth](https://modrinth.com/mod/networks) |
 
-Notes
-- **Rechargeable Tools** ships a single `-mc1.21`-named jar that also lists 1.20.1 in its game versions
-  (cross-version jar) \u2014 drop it in and smoke-test on your Folia 1.20.1 server before going live.
-- **JobsPlus** is small/third-party (3.7k downloads); reward amounts and action hooks live in
-  `plugins/JobsPlus/`. If you want a bigger jobs ecosystem later, `JobSystem` 1.1.5 and `xJobs` 1.0.2
-  are the closest Folia-tagged alternates.
-- **Minecubes** is the generator answer \u2014 generators you configure in a GUI that auto-mine and
-  auto-smelt into virtual storage. Pair with **Magnetic** (`telekinesis-paper-2.3.2-1.20.1.jar`) so the
-  output and mob/XP drops flow straight into inventories.
+## Huge storage networks
 
-## Generator options (pick one)
+**Networks 3.0.12** — `Networks-3.0.12.jar` is the one to use. Apache-2.0, source at
+`github.com/kwantux/networks`, docs at `networks.kwantux.de`. A network is a group of linked chests:
+input containers feed it, sorting containers take only their filtered item, leftover goes to the misc
+containers — so a base can dump everything into one wall of chests and have it sorted automatically.
+Folia support has been in since 3.0.0 (all 3.0.x builds are tagged `folia, paper, purpur`).
+The optional **Networks Terminals** addon (ME-like central access terminal) is distributed from the
+project's wiki/Discord, not Modrinth — grab it there if you want AE2-style terminal access.
 
-| Plugin | Version | File | What it generates |
-|--------|---------|------|-------------------|
-| [Minecubes](https://modrinth.com/mod/ocean-minecubes) | `2.1.0` | `MineCubes-2.1.0.jar` | Configurable 3D cube generators + auto-mine + auto-smelt + virtual storage |
-| [SmartSpawner](https://modrinth.com/mod/smartspawner) | `1.4.1` | `SmartSpawner-1.4.1.jar` | Placed spawners that produce items + XP (no mob load) |
-| [MCrosAutoMiner](https://modrinth.com/mod/mcrosautominer) | `1.0.0-1.20.all` | `MCrosAutoMiner-1.0.0-1.20.all.jar` | Fully customisable auto-mines (quarry-like) |
-| [SlateCore](https://modrinth.com/mod/slatecore) | `1.0.0` | `SlateCore-1.0.0.jar` | Deepslate generator, like a cobblestone generator |
+Applied Energistics 2 and Refined Storage are Forge/Fabric **mods**: they cannot be loaded by Folia,
+which is exactly why a plugin network like this is the replacement.
 
-(World generators \u2014 `VoidGen`, `TerraformGenerator`, `VoidWorldGenerator` \u2014 also appear under
-"generator" and are Folia-tagged, but they shape the world rather than produce resources.)
+Other Folia-tagged storage options if you want more than one:
+
+| Plugin | Version | File | What it is |
+|--------|---------|------|------------|
+| [Backpack Plus](https://modrinth.com/mod/backpack-plus) | `3.2.0` | — | per-player backpacks (Basic / Golden / Diamond tiers) |
+| [AxVaults](https://modrinth.com/mod/axvaults) | `2.9.3` | — | permission-based player vaults, any item |
+| [ExtraStorage](https://modrinth.com/mod/extrastorage-plugin) | `3.16.3` | — | personal storage that soaks up mined/picked-up items |
+| [SlateCore](https://modrinth.com/mod/slatecore) | `1.0.0` | `SlateCore-1.0.0.jar` | deepslate generator, cobble-gen style |
 
 ## Install (server `plugins/` folder)
 
@@ -40,8 +41,21 @@ Notes
 plugins/
   RechargeableTools-1.3.0-mc1.21.jar
   JobsPlus.jar
-  MineCubes-2.1.0.jar
-  telekinesis-paper-2.3.2-1.20.1.jar   # Magnetic, optional
+  SmartSpawner-1.4.1.jar
+  MCrosAutoMiner-1.0.0-1.20.all.jar
+  Networks-3.0.12.jar
 ```
 
-Machine-readable: `data/recommended_addons.json`; search code `tools/find_generators.py`.
+## Notes
+
+- **Rechargeable Tools** ships a single `-mc1.21`-named jar whose game versions also list 1.20.1
+  (cross-version jar) — smoke-test it on the Folia 1.20.1 server before going live.
+- **JobsPlus** is small/third-party (~3.7k downloads); `JobSystem` 1.1.5 and `xJobs` 1.0.2 are the
+  closest Folia-tagged alternates if you outgrow it.
+- **SmartSpawner** is also the anti-lag choice: it produces resources without spawning entities, which
+  suits Folia's regionised ticking.
+- No auto-pickup helper is included in this set — the Networks input chests already collect what your
+  farms and auto-mines drop.
+
+Machine-readable: `data/recommended_addons.json`; search code `tools/find_generators.py` and
+`tools/find_storage.py`.

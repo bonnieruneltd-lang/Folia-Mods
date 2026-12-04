@@ -208,7 +208,7 @@ treated as "author declares Folia support". No jar was executed.
 | `ALTERNATIVES.md` | Folia replacement for every entry + the ready-to-install plugin stack |
 | `MODS-META.md` | metadata list: slug, project ID, type, loaders, side support, downloads, licence |
 | `SIDES.md` | the pack split into server-side (53) and client-side (15) lists |
-| `RECOMMENDED-ADDONS.md` | optional Folia add-ons: harvesting tools, JobsPlus, resource generators |
+| `RECOMMENDED-ADDONS.md` | optional Folia add-ons: Rechargeable Tools, JobsPlus, SmartSpawner, MCrosAutoMiner, Networks storage |
 | `FOLIA-VERSIONS.md` | full 72-row verdict table, grouped by category |
 | `data/folia_versions.json` | per-entry evidence: every 1.20.1 build, loaders, dates, verdict |
 | `data/folia_versions.csv` | flat table for spreadsheets |
