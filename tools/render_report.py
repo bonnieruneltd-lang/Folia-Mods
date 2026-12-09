@@ -131,12 +131,15 @@ def rollup():
     return "\n".join(lines)
 
 
-README = """# Folia-Mods — UNE Modpack vs. Folia 1.20.1
+README = """# Folia-Mods — Folia 1.20.1 replacement list for the UNE Modpack
 
-The UNE pack ships **Forge 47.4.10 on Minecraft 1.20.1**. Folia is a Paper fork with
-regionised multithreading: it loads **Bukkit/Paper plugins and datapacks**, never Forge mods.
-So the question for every one of the {total} entries is not "is there a newer jar?" but
-"does this project publish a `folia` build (or a datapack) for 1.20.1 on Modrinth?".
+**What this repository is:** a list of **Folia alternatives**, built **for Folia**. The UNE pack
+ships **Forge 47.4.10 on Minecraft 1.20.1**; Folia is a Paper fork with regionised multithreading
+that loads **Bukkit/Paper plugins and datapacks**, never Forge mods. So the deliverable here is not
+a mod catalogue or a "newer jar?" report — it is the **Folia replacement** for every entry: which
+Folia-tagged plugin or datapack to install instead, at which exact version. Everything in
+`ALTERNATIVES.md`, `RECOMMENDED-ADDONS.md` and `SWAPPED-SUBSTITUTES.md` is chosen because it runs
+on Folia, and the server stack they describe is the Folia build this pack becomes.
 
 Full per-entry answer: **[FOLIA-VERSIONS.md](FOLIA-VERSIONS.md)** — all {total} rows, every pack flag.
 Replacement plan: **[ALTERNATIVES.md](ALTERNATIVES.md)** — one Folia build per entry. Mod metadata
