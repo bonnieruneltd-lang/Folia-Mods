@@ -70,6 +70,11 @@ def counts(rows):
 
 HEADER = """# UNE Modpack — Folia versions for every pack
 
+**Purpose:** this table exists to produce the Folia replacement list — the repo is built for Folia, so
+each row answers "what do I install on Folia 1.20.1 instead of this Forge mod?", never "is there a
+newer Forge jar?". Rows with a `folia`-tagged build or a datapack are the Folia replacements; blocked
+rows point at the plugin/datapack substitutes in `ALTERNATIVES.md`.
+
 Target: **Minecraft 1.20.1 / Forge 47.4.10** shipped pack, audited against **Folia 1.20.1**.
 Data: Modrinth API `v2` (`/project/{{slug}}/version?game_versions=[\"1.20.1\"]`), generated {date}.
 

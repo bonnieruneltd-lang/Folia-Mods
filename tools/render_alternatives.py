@@ -61,12 +61,13 @@ def table_rows():
     return "\n".join(out)
 
 
-HEAD = """# UNE Modpack \u2192 Folia 1.20.1: alternative for every mod
+HEAD = """# UNE Modpack \u2192 Folia 1.20.1: a Folia replacement for every mod
 
-One row per entry of the UNE mod list. The alternative is the Folia-compatible build that replaces the
-Forge mod, with the exact 1.20.1 version that carries Modrinth's `folia` loader tag (datapacks need no
-loader). Client-side entries stay as they are \u2014 a Forge client still connects to a Folia server \u2014 and a
-Fabric twin is listed where one exists.
+**Purpose:** this document is the Folia alternative list \u2014 the repo is built for Folia, so every row
+below is a Folia replacement, not a Forge version bump. The alternative is the Folia-compatible build
+that replaces the Forge mod, with the exact 1.20.1 version that carries Modrinth's `folia` loader tag
+(datapacks need no loader). Client-side entries stay as they are \u2014 a Forge client still connects to a
+Folia server \u2014 and a Fabric twin is listed where one exists.
 
 Parity: **drop-in** (install and configure) \u00b7 **partial** (core feature covered, behaviour differs) \u00b7
 **rebuild** (content must be re-authored) \u00b7 **built-in** (Folia already does it) \u00b7 **keep** (client-side,

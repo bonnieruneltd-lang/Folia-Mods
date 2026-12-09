@@ -1,9 +1,10 @@
-# UNE Modpack → Folia 1.20.1: alternative for every mod
+# UNE Modpack → Folia 1.20.1: a Folia replacement for every mod
 
-One row per entry of the UNE mod list. The alternative is the Folia-compatible build that replaces the
-Forge mod, with the exact 1.20.1 version that carries Modrinth's `folia` loader tag (datapacks need no
-loader). Client-side entries stay as they are — a Forge client still connects to a Folia server — and a
-Fabric twin is listed where one exists.
+**Purpose:** this document is the Folia alternative list — the repo is built for Folia, so every row
+below is a Folia replacement, not a Forge version bump. The alternative is the Folia-compatible build
+that replaces the Forge mod, with the exact 1.20.1 version that carries Modrinth's `folia` loader tag
+(datapacks need no loader). Client-side entries stay as they are — a Forge client still connects to a
+Folia server — and a Fabric twin is listed where one exists.
 
 Parity: **drop-in** (install and configure) · **partial** (core feature covered, behaviour differs) ·
 **rebuild** (content must be re-authored) · **built-in** (Folia already does it) · **keep** (client-side,
