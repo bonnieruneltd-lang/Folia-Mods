@@ -1,0 +1,13 @@
+# Agent runtime state — may contain conversation data. Never commit.
+.cline-home/
+
+# Local secrets / credentials
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+
+# Python
+__pycache__/
+*.pyc
