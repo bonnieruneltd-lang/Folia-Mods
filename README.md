@@ -69,7 +69,7 @@ counts there are content/perf mods that would simply not exist server-side.
 
 | Blocked entry | Folia replacement | Version | Parity |
 |---------------|-------------------|---------|--------|
-| Banners (Talhanations) | FlagsH | `4.5.5` | partial |
+| Banners (Talhanations) | datapack rebuild (banner patterns) | `` | rebuild |
 | ChainVein | VeinMiner | `2.4.2` | drop-in |
 | Epic Knights: Armor and Weapons | RP Engine | `0.3.3` | rebuild |
 | Siege Weapons | ExecutableItems | `7.26.12.8` | rebuild |
@@ -77,18 +77,13 @@ counts there are content/perf mods that would simply not exist server-side.
 | Waystones | HuskHomes | `4.11.1` | partial |
 | Just Player Heads | Simple Player Heads | `1.2.1+plugin` | drop-in |
 | Canary | PerfoBooster | `2.9` | partial |
-| Clumps | zItemStacker | `2.1.0` | partial |
 | FerriteCore | Master Optimizer | `1.5.0` | partial |
-| Krypton Reno | Modern Networking | `1.2.8-bukkit` | partial |
 | Mobtimizations | Smart Optimizer | `5.0` | partial |
 | ModernFix | LagFixer | `1.7.2-folia` | partial |
-| Packet Fixer | PacketEvents | `2.15.0+spigot` | partial |
 | Saturn | NoLag-Ultimate | `21.5.7` | partial |
 | Spark | spark (Bukkit plugin, upstream) | `1.10.53` | partial |
 | AI Improvements | Smart Optimizer | `5.0` | partial |
-| Async Locator | ChunkManager | `1.5.1` | partial |
 | Get It Together, Drops! | StarStacker | `1.0` | partial |
-| Radium | TickFlow | `1.2` | partial |
 | ServerCore | OptimizationForLB | `3.0.2` | partial |
 | Shinoyuki-BetterAutoSave | AutoSaveAll | `2.0.86` | partial |
 | AntiXray | Orebfuscator | `5.6.2` | drop-in |
@@ -100,9 +95,9 @@ counts there are content/perf mods that would simply not exist server-side.
 
 Lithostitched, Architectury API, Balm, Collective, MezzConfig, Platform, Memory Leak Fix, MidnightLib, Resourceful Config, ShatterLib / OctoLib, Starlight (Forge), Ksyxis, Noisium.
 
-### Nothing available — drop these (1)
+### Nothing available — drop these (6)
 
-Structure Layout Optimizer.
+Clumps, Krypton Reno, Packet Fixer, Async Locator, Radium, Structure Layout Optimizer.
 
 Library mods (Architectury API, Balm, Cloth Config, Collective, Platform, MezzConfig, MidnightLib,
 Resourceful Config, OctoLib, Lithostitched, Krypton Reno…) are marked **not required** in

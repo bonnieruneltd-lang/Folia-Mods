@@ -27,11 +27,11 @@ a `folia` build (READY / DATAPACK) can be installed — the rest are replaced pe
 | 16 | Tectonic | 3.0.17 | S,N,L,M,H | opt/req | DATAPACK `2.2.2` | Tectonic (datapack) 2.2.2 |
 | 26 | Fast Leaf Decay | 2.0.0 | S | ?/? | READY `2.0.1` | Fast Leaf Decay (Bukkit plugin) 2.0.1 |
 | 42 | AI Improvements | n/a | S | unsup/req | BLOCKED | Smart Optimizer 5.0 |
-| 43 | Async Locator | 1.20-1.3.0 | S | unsup/req | BLOCKED | ChunkManager 1.5.1 |
+| 43 | Async Locator | 1.20-1.3.0 | S | unsup/req | BLOCKED | — |
 | 44 | Get It Together, Drops! | n/a | S | unsup/req | BLOCKED | StarStacker 1.0 |
 | 45 | Ksyxis | 1.4.6 | S | unsup/req | BLOCKED | built-in |
 | 46 | Noisium | n/a | S | unsup/req | BLOCKED | built-in |
-| 47 | Radium | 0.12.4 | S | unsup/req | BLOCKED | TickFlow 1.2 |
+| 47 | Radium | 0.12.4 | S | unsup/req | BLOCKED | — |
 | 48 | ServerCore | n/a | S | unsup/req | BLOCKED | OptimizationForLB 3.0.2 |
 | 49 | Shinoyuki-BetterAutoSave | 0.20.2-forge | S | unsup/req | BLOCKED | AutoSaveAll 2.0.86 |
 | 50 | Structure Layout Optimizer | 1.0.11+1.20.1-forge | S | unsup/req | BLOCKED | — |
@@ -50,7 +50,7 @@ satisfy Forge dependencies (9 of them: Architectury API, Balm, Cloth Config API,
 
 | # | Mod | Shipped | Packs | MR C/S | Folia 1.20.1 | Folia alternative |
 |---|-----|---------|-------|--------|-------------|-------------------|
-| 1 | Banners (Talhanations) | 1.0.1 | S,N,L,M,H | req/req | BLOCKED | FlagsH 4.5.5 |
+| 1 | Banners (Talhanations) | 1.0.1 | S,N,L,M,H | req/req | BLOCKED | datapack rebuild (banner patterns) |
 | 2 | ChainVein | 4.3.0 | S,N,L,M,H | req/req | BLOCKED | VeinMiner 2.4.2 |
 | 3 | Epic Knights: Armor and Weapons | 10.15 | S,N,L,M,H | req/req | BLOCKED | RP Engine 0.3.3 |
 | 4 | Siege Weapons | 0.2.5 | S,N,L,M,H | req/req | BLOCKED | ExecutableItems 7.26.12.8 |
@@ -67,15 +67,15 @@ satisfy Forge dependencies (9 of them: Architectury API, Balm, Cloth Config API,
 | 24 | MezzConfig | 0.6.8 | N,L,M,H | opt/opt | BLOCKED | not required |
 | 25 | Platform | 1.4.2 | S,N,L,M,H | opt/opt | BLOCKED | not required |
 | 27 | Canary | n/a | S | opt/opt | BLOCKED | PerfoBooster 2.9 |
-| 28 | Clumps | n/a | S | opt/opt | BLOCKED | zItemStacker 2.1.0 |
+| 28 | Clumps | n/a | S | opt/opt | BLOCKED | — |
 | 29 | FerriteCore | 6.0.1 | S,N,L,M,H | opt/opt | BLOCKED | Master Optimizer 1.5.0 |
-| 30 | Krypton Reno | 26.1.1-1.20.1 | S | opt/opt | BLOCKED | Modern Networking 1.2.8-bukkit |
+| 30 | Krypton Reno | 26.1.1-1.20.1 | S | opt/opt | BLOCKED | — |
 | 31 | Memory Leak Fix | v1.1.5 | S,N,L,M,H | opt/opt | BLOCKED | built-in |
 | 32 | MidnightLib | 1.9.2+1.20.1-forge | N,L,M,H | opt/opt | BLOCKED | not required |
 | 33 | Mobtimizations | n/a | S | req/req | BLOCKED | Smart Optimizer 5.0 |
 | 34 | ModernFix | 5.27.85+mc1.20.1 | S,N,L,M,H | opt/opt | BLOCKED | LagFixer 1.7.2-folia |
 | 35 | Not Enough Recipe Book [NERB] | 0.4.1 | S,N,L,M,H | req/req | BLOCKED | Not Enough Recipe Book (Fabric) 0.4.1 |
-| 36 | Packet Fixer | n/a | S | opt/opt | BLOCKED | PacketEvents 2.15.0+spigot |
+| 36 | Packet Fixer | n/a | S | opt/opt | BLOCKED | — |
 | 37 | Resourceful Config | 2.1.3 | S | opt/opt | BLOCKED | not required |
 | 38 | Saturn | n/a | S | opt/opt | BLOCKED | NoLag-Ultimate 21.5.7 |
 | 39 | ShatterLib / OctoLib | 0.5.0.1 | S,N,L,M,H | req/req | BLOCKED | not required |

@@ -22,9 +22,9 @@
     "url": "https://modrinth.com/mod/talhanations-banners",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "FlagsH 4.5.5",
-    "alt_slug": "flagsh",
-    "alt_parity": "partial"
+    "alternative": "datapack rebuild (banner patterns)",
+    "alt_slug": "",
+    "alt_parity": "rebuild"
   },
   {
     "num": 2,
@@ -751,9 +751,9 @@
     "url": "https://modrinth.com/mod/clumps",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "zItemStacker 2.1.0",
-    "alt_slug": "zitemstacker",
-    "alt_parity": "partial"
+    "alternative": "",
+    "alt_slug": "",
+    "alt_parity": ""
   },
   {
     "num": 29,
@@ -805,9 +805,9 @@
     "url": "https://modrinth.com/mod/krypton-fnp",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "Modern Networking 1.2.8-bukkit",
-    "alt_slug": "modernnetworking",
-    "alt_parity": "partial"
+    "alternative": "",
+    "alt_slug": "",
+    "alt_parity": ""
   },
   {
     "num": 31,
@@ -967,9 +967,9 @@
     "url": "https://modrinth.com/mod/packet-fixer",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "PacketEvents 2.15.0+spigot",
-    "alt_slug": "packetevents",
-    "alt_parity": "partial"
+    "alternative": "",
+    "alt_slug": "",
+    "alt_parity": ""
   },
   {
     "num": 37,
@@ -1156,9 +1156,9 @@
     "url": "https://modrinth.com/mod/async-locator",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "ChunkManager 1.5.1",
-    "alt_slug": "chunkmanager",
-    "alt_parity": "partial"
+    "alternative": "",
+    "alt_slug": "",
+    "alt_parity": ""
   },
   {
     "num": 44,
@@ -1264,9 +1264,9 @@
     "url": "https://modrinth.com/mod/radium",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "TickFlow 1.2",
-    "alt_slug": "tickflow",
-    "alt_parity": "partial"
+    "alternative": "",
+    "alt_slug": "",
+    "alt_parity": ""
   },
   {
     "num": 48,

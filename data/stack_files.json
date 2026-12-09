@@ -1,17 +1,4 @@
 {
-  "flagsh": {
-    "version": "4.5.5",
-    "file": "FlagsH-4.5.5.jar",
-    "url": "https://cdn.modrinth.com/data/aUr0vpz1/versions/fCZXM9UW/FlagsH-4.5.5.jar",
-    "loaders": [
-      "bukkit",
-      "folia",
-      "paper",
-      "purpur",
-      "spigot"
-    ],
-    "date": "2026-10-28"
-  },
   "rp-engine": {
     "version": "0.3.3",
     "file": "RPEngine-0.3.3.jar",
@@ -74,19 +61,6 @@
     ],
     "date": "2025-10-01"
   },
-  "modernnetworking": {
-    "version": "1.2.8-bukkit",
-    "file": "modernnetworking-bukkit-1.2.8.jar",
-    "url": "https://cdn.modrinth.com/data/yMou0v20/versions/mhd015p2/modernnetworking-bukkit-1.2.8.jar",
-    "loaders": [
-      "bukkit",
-      "folia",
-      "paper",
-      "purpur",
-      "spigot"
-    ],
-    "date": "2025-12-31"
-  },
   "lagfixer": {
     "version": "1.7.2-folia",
     "file": "LagFixer-1.7.2-folia.jar",
@@ -95,19 +69,6 @@
       "folia"
     ],
     "date": "2026-10-20"
-  },
-  "packetevents": {
-    "version": "2.15.0+spigot",
-    "file": "packetevents-spigot-2.15.0.jar",
-    "url": "https://cdn.modrinth.com/data/HYKaKraK/versions/p66aDgeL/packetevents-spigot-2.15.0.jar",
-    "loaders": [
-      "bukkit",
-      "folia",
-      "paper",
-      "purpur",
-      "spigot"
-    ],
-    "date": "2026-12-08"
   },
   "nolag-ultimate": {
     "version": "21.5.7",
@@ -122,19 +83,6 @@
     ],
     "date": "2026-09-05"
   },
-  "chunkmanager": {
-    "version": "1.5.1",
-    "file": "chunkmanager-1.5.1.jar",
-    "url": "https://cdn.modrinth.com/data/JkQhp32B/versions/83RwnAQb/chunkmanager-1.5.1.jar",
-    "loaders": [
-      "bukkit",
-      "folia",
-      "paper",
-      "purpur",
-      "spigot"
-    ],
-    "date": "2026-12-06"
-  },
   "starstacker": {
     "version": "1.0",
     "file": "StarStacker-1.0.jar",
@@ -147,17 +95,6 @@
       "spigot"
     ],
     "date": "2025-11-25"
-  },
-  "tickflow": {
-    "version": "1.2",
-    "file": "TickFlow-1.2.jar",
-    "url": "https://cdn.modrinth.com/data/5CelgHL5/versions/5wLkVGc3/TickFlow-1.2.jar",
-    "loaders": [
-      "folia",
-      "paper",
-      "purpur"
-    ],
-    "date": "2026-03-06"
   },
   "optimizationforlb": {
     "version": "3.0.2",
@@ -282,18 +219,6 @@
       "spigot"
     ],
     "date": "2026-07-05"
-  },
-  "zitemstacker": {
-    "version": "2.1.0",
-    "file": "zItemStacker-2.1.0.jar",
-    "url": "https://cdn.modrinth.com/data/fIxhH5IG/versions/uIa900ox/zItemStacker-2.1.0.jar",
-    "loaders": [
-      "folia",
-      "paper",
-      "purpur",
-      "spigot"
-    ],
-    "date": "2026-09-14"
   },
   "autosaveall": {
     "version": "2.0.86",

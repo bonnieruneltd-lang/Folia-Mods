@@ -14,7 +14,7 @@ Every record in the pack list, with its Modrinth identity and the Folia verdict/
 
 | # | Mod (shipped) | Slug / project ID | Type | Loaders | Modrinth side (C/S) | Downloads | Licence | Folia 1.20.1 | Alternative |
 |---|---------------|-------------------|------|---------|-----------|-----------|---------|-------------|------------|
-| 1 | Banners (Talhanations) (1.0.1) | [talhanations-banners](https://modrinth.com/mod/talhanations-banners)<br>`jp6Yu6Es` | mod | forge | req/req | 2,191 | All-Rights-Reserved | BLOCKED | FlagsH 4.5.5 |
+| 1 | Banners (Talhanations) (1.0.1) | [talhanations-banners](https://modrinth.com/mod/talhanations-banners)<br>`jp6Yu6Es` | mod | forge | req/req | 2,191 | All-Rights-Reserved | BLOCKED | datapack rebuild (banner patterns) |
 | 2 | ChainVein (4.3.0) | [chainvein](https://modrinth.com/mod/chainvein)<br>`QAajHeqM` | mod | fabric,forge,quilt | req/req | 74,036 | All-Rights-Reserved | BLOCKED | VeinMiner 2.4.2 |
 | 3 | Epic Knights: Armor and Weapons (10.15) | [epic-knights-shields-armor-and-weapons](https://modrinth.com/mod/epic-knights-shields-armor-and-weapons)<br>`L6jvzao4` | mod | fabric,forge,neoforge | req/req | 1,762,111 | All-Rights-Reserved | BLOCKED | RP Engine 0.3.3 |
 | 4 | Siege Weapons (0.2.5) | [siegeweapons](https://modrinth.com/mod/siegeweapons)<br>`d4elsJgD` | mod | forge | req/req | 48,618 | All-Rights-Reserved | BLOCKED | ExecutableItems 7.26.12.8 |
@@ -56,26 +56,26 @@ Every record in the pack list, with its Modrinth identity and the Folia verdict/
 | # | Mod (shipped) | Slug / project ID | Type | Loaders | Modrinth side (C/S) | Downloads | Licence | Folia 1.20.1 | Alternative |
 |---|---------------|-------------------|------|---------|-----------|-----------|---------|-------------|------------|
 | 27 | Canary (n/a) | [canary](https://modrinth.com/mod/canary)<br>`qa2H4BS9` | mod | forge | opt/opt | 4,941,767 | LGPL-3.0-only | BLOCKED | PerfoBooster 2.9 |
-| 28 | Clumps (n/a) | [clumps](https://modrinth.com/mod/clumps)<br>`Wnxd13zP` | mod | fabric,forge,neoforge | opt/opt | 44,121,006 | MIT | BLOCKED | zItemStacker 2.1.0 |
+| 28 | Clumps (n/a) | [clumps](https://modrinth.com/mod/clumps)<br>`Wnxd13zP` | mod | fabric,forge,neoforge | opt/opt | 44,121,006 | MIT | BLOCKED | — |
 | 29 | FerriteCore (6.0.1) | [ferrite-core](https://modrinth.com/mod/ferrite-core)<br>`uXXizFIs` | mod | fabric,forge,neoforge,quilt | opt/opt | 171,937,325 | MIT | BLOCKED | Master Optimizer 1.5.0 |
-| 30 | Krypton Reno (26.1.1-1.20.1) | [krypton-fnp](https://modrinth.com/mod/krypton-fnp)<br>`JkxWVYwU` | mod | forge,neoforge | opt/opt | 6,438,924 | LGPL-3.0-only | BLOCKED | Modern Networking 1.2.8-bukkit |
+| 30 | Krypton Reno (26.1.1-1.20.1) | [krypton-fnp](https://modrinth.com/mod/krypton-fnp)<br>`JkxWVYwU` | mod | forge,neoforge | opt/opt | 6,438,924 | LGPL-3.0-only | BLOCKED | — |
 | 31 | Memory Leak Fix (v1.1.5) | [memoryleakfix](https://modrinth.com/mod/memoryleakfix)<br>`NRjRiSSD` | mod | fabric,forge,quilt | opt/opt | 39,332,319 | LGPL-2.1-only | BLOCKED | built-in |
 | 32 | MidnightLib (1.9.2+1.20.1-forge) | [midnightlib](https://modrinth.com/mod/midnightlib)<br>`codAaoxh` | mod | fabric,forge,neoforge,quilt | opt/opt | 31,916,079 | MIT | BLOCKED | not required |
 | 33 | Mobtimizations (n/a) | [mobtimizations](https://modrinth.com/mod/mobtimizations)<br>`Kbz7UydC` | mod | fabric,forge,neoforge | req/req | 1,981,243 | All-Rights-Reserved | BLOCKED | Smart Optimizer 5.0 |
 | 34 | ModernFix (5.27.85+mc1.20.1) | [modernfix](https://modrinth.com/mod/modernfix)<br>`nmDcB62a` | mod | fabric,forge,neoforge | opt/opt | 86,042,309 | LGPL-3.0-only | BLOCKED | LagFixer 1.7.2-folia |
 | 35 | Not Enough Recipe Book [NERB] (0.4.1) | [notenoughrecipebook](https://modrinth.com/mod/notenoughrecipebook)<br>`bQh7xzFq` | mod | fabric,forge,neoforge,quilt | req/req | 8,930,489 | All-Rights-Reserved | BLOCKED | Not Enough Recipe Book (Fabric) 0.4.1 |
-| 36 | Packet Fixer (n/a) | [packet-fixer](https://modrinth.com/mod/packet-fixer)<br>`c7m1mi73` | mod | fabric,forge,neoforge,quilt | opt/opt | 32,188,586 | MIT | BLOCKED | PacketEvents 2.15.0+spigot |
+| 36 | Packet Fixer (n/a) | [packet-fixer](https://modrinth.com/mod/packet-fixer)<br>`c7m1mi73` | mod | fabric,forge,neoforge,quilt | opt/opt | 32,188,586 | MIT | BLOCKED | — |
 | 37 | Resourceful Config (2.1.3) | [resourceful-config](https://modrinth.com/mod/resourceful-config)<br>`M1953qlQ` | mod | fabric,forge,neoforge,quilt | opt/opt | 27,671,749 | MIT | BLOCKED | not required |
 | 38 | Saturn (n/a) | [saturn](https://modrinth.com/mod/saturn)<br>`2eT495vq` | mod | forge,neoforge | opt/opt | 5,879,925 | LGPL-3.0-only | BLOCKED | NoLag-Ultimate 21.5.7 |
 | 39 | ShatterLib / OctoLib (0.5.0.1) | [shatterbyte-lib](https://modrinth.com/mod/shatterbyte-lib)<br>`RH2KUdKJ` | mod | fabric,forge,neoforge,quilt | req/req | 18,001,980 | All-Rights-Reserved | BLOCKED | not required |
 | 40 | Spark (n/a) | [spark](https://modrinth.com/mod/spark)<br>`l6YH9Als` | mod | fabric,forge,neoforge,quilt | opt/opt | 24,914,233 | GPL-3.0-only | BLOCKED | spark (Bukkit plugin, upstream) 1.10.53 |
 | 41 | Starlight (Forge) (1.1.2+1.20) | [starlight-forge](https://modrinth.com/mod/starlight-forge)<br>`iRfIGC1s` | mod | forge | opt/opt | 16,160,712 | LGPL-3.0-only | BLOCKED | built-in |
 | 42 | AI Improvements (n/a) | [ai-improvements](https://modrinth.com/mod/ai-improvements)<br>`DSVgwcji` | mod | forge,neoforge | uns/req | 14,852,673 | All-Rights-Reserved | BLOCKED | Smart Optimizer 5.0 |
-| 43 | Async Locator (1.20-1.3.0) | [async-locator](https://modrinth.com/mod/async-locator)<br>`rkN8aqci` | mod | fabric,forge | uns/req | 6,917,554 | MIT | BLOCKED | ChunkManager 1.5.1 |
+| 43 | Async Locator (1.20-1.3.0) | [async-locator](https://modrinth.com/mod/async-locator)<br>`rkN8aqci` | mod | fabric,forge | uns/req | 6,917,554 | MIT | BLOCKED | — |
 | 44 | Get It Together, Drops! (n/a) | [get-it-together-drops](https://modrinth.com/mod/get-it-together-drops)<br>`T0OUgf8P` | mod | fabric,forge,neoforge,quilt | uns/req | 2,020,474 | MIT | BLOCKED | StarStacker 1.0 |
 | 45 | Ksyxis (1.4.6) | [ksyxis](https://modrinth.com/mod/ksyxis)<br>`2ecVyZ49` | mod | fabric,forge,legacy-fabric,neoforge,ornithe,quilt | uns/req | 9,500,454 | MIT | BLOCKED | built-in |
 | 46 | Noisium (n/a) | [noisium](https://modrinth.com/mod/noisium)<br>`KuNKN7d2` | mod | fabric,forge,neoforge,quilt | uns/req | 25,414,668 | LGPL-3.0-only | BLOCKED | built-in |
-| 47 | Radium (0.12.4) | [radium](https://modrinth.com/mod/radium)<br>`2gvRmQXx` | mod | forge,neoforge | uns/req | 7,103,209 | LGPL-3.0-only | BLOCKED | TickFlow 1.2 |
+| 47 | Radium (0.12.4) | [radium](https://modrinth.com/mod/radium)<br>`2gvRmQXx` | mod | forge,neoforge | uns/req | 7,103,209 | LGPL-3.0-only | BLOCKED | — |
 | 48 | ServerCore (n/a) | [servercore](https://modrinth.com/mod/servercore)<br>`4WWQxlQP` | mod | fabric,forge,neoforge | uns/req | 19,713,835 | MIT | BLOCKED | OptimizationForLB 3.0.2 |
 | 49 | Shinoyuki-BetterAutoSave (0.20.2-forge) | [shinoyuki-betterautosave](https://modrinth.com/mod/shinoyuki-betterautosave)<br>`WAXR3mM5` | mod | forge,neoforge | uns/req | 34,816 | AGPL-3.0-or-later | BLOCKED | AutoSaveAll 2.0.86 |
 | 50 | Structure Layout Optimizer (1.0.11+1.20.1-forge) | [structure-layout-optimizer](https://modrinth.com/mod/structure-layout-optimizer)<br>`ayPU0OHc` | mod | fabric,forge,neoforge | uns/req | 8,998,231 | MIT | BLOCKED | — |
