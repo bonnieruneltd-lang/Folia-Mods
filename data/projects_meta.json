@@ -2372,44 +2372,6 @@
     "updated": "2026-12-01T13:39:59.833961Z",
     "game_versions_count": 34
   },
-  "craftengine": {
-    "id": "tRX6FMfQ",
-    "slug": "craftengine",
-    "title": "CraftEngine",
-    "description": "serverside mod framework for custom items, blocks, recipes and more",
-    "project_type": "mod",
-    "loaders": [
-      "bukkit",
-      "folia",
-      "paper",
-      "purpur",
-      "spigot"
-    ],
-    "client_side": "unsupported",
-    "server_side": "required",
-    "downloads": 30096,
-    "followers": 228,
-    "license": "GPL-3.0-only",
-    "source_url": "https://github.com/Xiao-MoMi/craft-engine",
-    "wiki_url": "https://xiao-momi.github.io/craft-engine-wiki/",
-    "issues_url": "https://github.com/Xiao-MoMi/craft-engine/issues",
-    "game_versions": [
-      "1.20",
-      "1.20.1",
-      "1.20.2",
-      "1.20.3",
-      "1.20.4",
-      "1.20.5"
-    ],
-    "categories": [
-      "game-mechanics",
-      "management",
-      "utility"
-    ],
-    "published": "2025-04-12T18:46:03.170263Z",
-    "updated": "2026-11-27T18:17:08.362298Z",
-    "game_versions_count": 24
-  },
   "huskhomes": {
     "id": "J6U9o3JG",
     "slug": "huskhomes",

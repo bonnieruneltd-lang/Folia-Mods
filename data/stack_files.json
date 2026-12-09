@@ -1,0 +1,384 @@
+{
+  "flagsh": {
+    "version": "4.5.5",
+    "file": "FlagsH-4.5.5.jar",
+    "url": "https://cdn.modrinth.com/data/aUr0vpz1/versions/fCZXM9UW/FlagsH-4.5.5.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-10-28"
+  },
+  "rp-engine": {
+    "version": "0.3.3",
+    "file": "RPEngine-0.3.3.jar",
+    "url": "https://cdn.modrinth.com/data/T9lWNa2Y/versions/RUgVCEL0/RPEngine-0.3.3.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-12-08"
+  },
+  "executableitems": {
+    "version": "7.26.12.8",
+    "file": "ExecutableItems-7.26.12.8.jar",
+    "url": "https://cdn.modrinth.com/data/g8Zwnnmn/versions/ckmYYIBv/ExecutableItems-7.26.12.8.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-12-08"
+  },
+  "roadspeedmounts": {
+    "version": "1.4.3",
+    "file": "RoadSpeedMounts-1.4.3.jar",
+    "url": "https://cdn.modrinth.com/data/gQinHSXN/versions/i3BMmKPl/RoadSpeedMounts-1.4.3.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-10-28"
+  },
+  "perfobooster": {
+    "version": "2.9",
+    "file": "PerfoBooster-2.9.jar",
+    "url": "https://cdn.modrinth.com/data/ko3c7w1p/versions/491s6ZOU/PerfoBooster-2.9.jar",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur"
+    ],
+    "date": "2025-08-09"
+  },
+  "masteroptimizer": {
+    "version": "1.5.0",
+    "file": "MasterOptimizer-1.5.0.jar",
+    "url": "https://cdn.modrinth.com/data/j4ql2eaC/versions/97RnGB7Q/MasterOptimizer-1.5.0.jar",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2025-10-01"
+  },
+  "modernnetworking": {
+    "version": "1.2.8-bukkit",
+    "file": "modernnetworking-bukkit-1.2.8.jar",
+    "url": "https://cdn.modrinth.com/data/yMou0v20/versions/mhd015p2/modernnetworking-bukkit-1.2.8.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2025-12-31"
+  },
+  "lagfixer": {
+    "version": "1.7.2-folia",
+    "file": "LagFixer-1.7.2-folia.jar",
+    "url": "https://cdn.modrinth.com/data/fD1X4Kwd/versions/1E3uHH5Z/LagFixer-1.7.2-folia.jar",
+    "loaders": [
+      "folia"
+    ],
+    "date": "2026-10-20"
+  },
+  "packetevents": {
+    "version": "2.15.0+spigot",
+    "file": "packetevents-spigot-2.15.0.jar",
+    "url": "https://cdn.modrinth.com/data/HYKaKraK/versions/p66aDgeL/packetevents-spigot-2.15.0.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-12-08"
+  },
+  "nolag-ultimate": {
+    "version": "21.5.7",
+    "file": "NoLag-21.5.7.jar",
+    "url": "https://cdn.modrinth.com/data/IMZ8mAN2/versions/KWq60UmY/NoLag-21.5.7.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-09-05"
+  },
+  "chunkmanager": {
+    "version": "1.5.1",
+    "file": "chunkmanager-1.5.1.jar",
+    "url": "https://cdn.modrinth.com/data/JkQhp32B/versions/83RwnAQb/chunkmanager-1.5.1.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-12-06"
+  },
+  "starstacker": {
+    "version": "1.0",
+    "file": "StarStacker-1.0.jar",
+    "url": "https://cdn.modrinth.com/data/5uPed48D/versions/E7L8HvbU/StarStacker-1.0.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2025-11-25"
+  },
+  "tickflow": {
+    "version": "1.2",
+    "file": "TickFlow-1.2.jar",
+    "url": "https://cdn.modrinth.com/data/5CelgHL5/versions/5wLkVGc3/TickFlow-1.2.jar",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur"
+    ],
+    "date": "2026-03-06"
+  },
+  "optimizationforlb": {
+    "version": "3.0.2",
+    "file": "OptimizationForLB-3.0.2.jar",
+    "url": "https://cdn.modrinth.com/data/5qcwyLB4/versions/gYYdBNIZ/OptimizationForLB-3.0.2.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-10-25"
+  },
+  "smart-optimizer": {
+    "version": "5.0",
+    "file": "SmartOptimizer.jar",
+    "url": "https://cdn.modrinth.com/data/lEJHtKfF/versions/3leTKmWL/SmartOptimizer.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-09-09"
+  },
+  "veinminer": {
+    "version": "2.4.2",
+    "file": "veinminer-paper-2.4.2.jar",
+    "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/1GsfXkQh/veinminer-paper-2.4.2.jar",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur"
+    ],
+    "date": "2025-04-06"
+  },
+  "huskhomes": {
+    "version": "4.11.1",
+    "file": "HuskHomes-Paper-4.11.1.jar",
+    "url": "https://cdn.modrinth.com/data/J6U9o3JG/versions/kY52YCNm/HuskHomes-Paper-4.11.1.jar",
+    "loaders": [
+      "folia",
+      "paper",
+      "spigot"
+    ],
+    "date": "2026-10-29"
+  },
+  "simple-player-heads": {
+    "version": "1.2.1+plugin",
+    "file": "simple-player-heads-plugin-1.2.1.jar",
+    "url": "https://cdn.modrinth.com/data/n24AL2Sz/versions/gdeU9nF7/simple-player-heads-plugin-1.2.1.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-07-27"
+  },
+  "treechopperultra": {
+    "version": "1.7.0",
+    "file": "TreeChopper-1.7.0.jar",
+    "url": "https://cdn.modrinth.com/data/iMNl8Px9/versions/9hlVdtG5/TreeChopper-1.7.0.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "spigot"
+    ],
+    "date": "2026-06-23"
+  },
+  "orebfuscator": {
+    "version": "5.6.2",
+    "file": "orebfuscator-bukkit-5.6.2.jar",
+    "url": "https://cdn.modrinth.com/data/XY7PHeei/versions/ACrIxTN8/orebfuscator-bukkit-5.6.2.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-09-19"
+  },
+  "thesimplecombatlog": {
+    "version": "2.6.1",
+    "file": "SimpleCombatLog-2.6.1.jar",
+    "url": "https://cdn.modrinth.com/data/79ZvL4gp/versions/hYsKckp0/SimpleCombatLog-2.6.1.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "spigot"
+    ],
+    "date": "2026-03-28"
+  },
+  "tpa.66666": {
+    "version": "4.0.2",
+    "file": "TPA-4.0.2.jar",
+    "url": "https://cdn.modrinth.com/data/t0Xh802L/versions/OMqtECRn/TPA-4.0.2.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-11-01"
+  },
+  "lpc-chat": {
+    "version": "4.4.0",
+    "file": "LPC-4.4.0.jar",
+    "url": "https://cdn.modrinth.com/data/LOlAU5yB/versions/ujzZ1xJ4/LPC-4.4.0.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-07-05"
+  },
+  "zitemstacker": {
+    "version": "2.1.0",
+    "file": "zItemStacker-2.1.0.jar",
+    "url": "https://cdn.modrinth.com/data/fIxhH5IG/versions/uIa900ox/zItemStacker-2.1.0.jar",
+    "loaders": [
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-09-14"
+  },
+  "autosaveall": {
+    "version": "2.0.86",
+    "file": "AutoSaveAll-2.0.86-ALPHA.jar",
+    "url": "https://cdn.modrinth.com/data/j8o6grOV/versions/luG3kKLo/AutoSaveAll-2.0.86-ALPHA.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-09-20"
+  },
+  "simple-voice-chat": {
+    "version": "bukkit-2.6.24",
+    "file": "voicechat-bukkit-2.6.24.jar",
+    "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/EJth3OAr/voicechat-bukkit-2.6.24.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "purpur",
+      "spigot"
+    ],
+    "date": "2026-09-20"
+  },
+  "fast-leaf-decay": {
+    "version": "2.0.1",
+    "file": "fast-leaf-decay-2.0.1.jar",
+    "url": "https://cdn.modrinth.com/data/PcKMtamx/versions/5mcgUsCb/fast-leaf-decay-2.0.1.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "spigot"
+    ],
+    "date": "2026-03-03"
+  },
+  "chunky": {
+    "version": "1.3.146",
+    "file": "Chunky-1.3.146.jar",
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/y4mBluVX/Chunky-1.3.146.jar",
+    "loaders": [
+      "bukkit",
+      "folia",
+      "paper",
+      "spigot"
+    ],
+    "date": "2024-05-06"
+  },
+  "darcenos-minecarts": {
+    "version": "1.3",
+    "file": "darcenos-minecarts-1.3.zip",
+    "url": "https://cdn.modrinth.com/data/RZw0JtqY/versions/fWXHCo6J/darcenos-minecarts-1.3.zip",
+    "loaders": [
+      "datapack"
+    ],
+    "date": "2024-04-25"
+  },
+  "timber-strike": {
+    "version": "3.0",
+    "file": "Timber Strike v3.01.20.4.zip",
+    "url": "https://cdn.modrinth.com/data/dLucfkDg/versions/WocEwq3l/Timber%20Strike%20v3.01.20.4.zip",
+    "loaders": [
+      "datapack"
+    ],
+    "date": "2024-12-01"
+  },
+  "tectonic": {
+    "version": "2.2.2",
+    "file": "tectonic-datapack-v2.2.2.zip",
+    "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/stwi8gQ3/tectonic-datapack-v2.2.2.zip",
+    "loaders": [
+      "datapack"
+    ],
+    "date": "2024-04-24"
+  },
+  "ultimateantiseedcracker": {
+    "version": "1.0.0",
+    "file": "UltimateAntiSeedCracker.zip",
+    "url": "https://cdn.modrinth.com/data/4PxXKlFu/versions/4lXrBPMP/UltimateAntiSeedCracker.zip",
+    "loaders": [
+      "datapack"
+    ],
+    "date": "2024-03-10"
+  }
+}

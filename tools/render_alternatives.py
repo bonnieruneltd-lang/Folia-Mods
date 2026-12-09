@@ -3,6 +3,8 @@
 import json
 
 ROWS = json.load(open("/workspace/data/folia_versions.json"))
+STACK_FILES = json.load(open("/workspace/data/stack_files.json"))
+ADDONS = json.load(open("/workspace/data/required_addons.json"))
 ALTS = []
 for line in open("/workspace/data/alt_map.tsv"):
     if not line.strip():
@@ -70,46 +72,59 @@ that replaces the Forge mod, with the exact 1.20.1 version that carries Modrinth
 Folia server \u2014 and a Fabric twin is listed where one exists.
 
 Parity: **drop-in** (install and configure) \u00b7 **partial** (core feature covered, behaviour differs) \u00b7
-**rebuild** (content must be re-authored) \u00b7 **built-in** (Folia already does it) \u00b7 **keep** (client-side,
+**rebuild** (content must be re-authored) \u00b7 **built-in** (Folia already does it) \u00b7 **not required**
+(library mod with no Folia equivalent \u2014 nothing to install) \u00b7 **keep** (client-side,
 no server change) \u00b7 **external** (upstream jar, not on Modrinth) \u00b7 **none** (no equivalent, drop it).
 
 """
 
-STACK = """## Folia 1.20.1 server stack for this pack
-
-Every jar below is a 1.20.1 build with the `folia` loader tag on Modrinth:
-
-```
-plugins/
-  voicechat-bukkit-2.6.24.jar           Simple Voice Chat    (was forge-1.20.1-2.6.24)
-  veinminer-paper-2.4.2.jar             VeinMiner            (was ChainVein 4.3.0)
-  HuskHomes-Paper-4.11.1.jar            HuskHomes            (was Waystones + TPA Teleport)
-  TPA-4.0.2.jar                         TPA                  (optional bare /tpa)
-  fast-leaf-decay-2.0.1.jar             Fast Leaf Decay      (was 2.0.0 - no Folia tag)
-  Chunky-1.3.146.jar                    Chunky               (already in the pack)
-  orebfuscator-bukkit-5.6.2.jar         Orebfuscator         (was AntiXray 1.4.6)
-  SimpleCombatLog-2.6.1.jar             The Simple Combat Log(was Combatlog 2.8.5)
-  simple-player-heads-plugin-1.2.1.jar  Simple Player Heads  (was Just Player Heads)
-  TreeChopper-1.7.0.jar                 TreeChopperUltra     (was Timber Strike)
-  zItemStacker-2.1.0.jar                zItemStacker         (was Clumps)
-  AutoSaveAll-2.0.86-ALPHA.jar          AutoSaveAll          (was BetterAutoSave)
-  LPC-4.4.0.jar                         LPC chat formatter   (was Beautified Chat)
-  SmartOptimizer.jar                    Smart Optimizer      (was AI Improvements, partial)
-
-world/datapacks/
-  darcenos-minecarts-1.3.zip            Darceno's Minecarts  (same release, datapack build)
-  timber-strike-3.0.zip                 Timber Strike        (datapack build)
-  tectonic-2.2.2.zip                    Tectonic             (2.x line only)
-  ultimateantiseedcracker-1.0.0.zip     UltimateAntiSeedCracker
-```
-
-"""
+def stack():
+    """Build the install list from the curated map + verified file names."""
+    plugins = {}
+    datapacks = {}
+    for a in ALTS:
+        if a["slug"] not in STACK_FILES or a["name"] == "none":
+            continue
+        bucket = datapacks if a["kind"] == "datapack" else plugins
+        rec = bucket.setdefault(a["slug"], {"name": a["name"], "was": []})
+        rec["was"].append(a["entry"])
+    lines = ["## Folia 1.20.1 server stack for this pack", "",
+             "Every jar below is a 1.20.1 build with the `folia` loader tag on Modrinth. The add-ons at the",
+             "end of `plugins/` are **required** — they are part of the stack, not optional extras.", "",
+             "```", "plugins/"]
+    for slug in sorted(plugins, key=lambda s: plugins[s]["name"].lower()):
+        rec = plugins[slug]
+        was = [e for e in rec["was"] if e not in rec["name"]]
+        suffix = f"  (was {', '.join(was)})" if was else ""
+        lines.append(f"  {STACK_FILES[slug]['file']:<38} {rec['name']}{suffix}")
+    lines.append("")
+    lines.append("  # required add-ons — part of the stack, not optional")
+    for slug in sorted(ADDONS, key=lambda s: ADDONS[s]["title"].lower()):
+        a = ADDONS[slug]
+        lines.append(f"  {a['file']:<38} {a['title']}")
+    lines.append("")
+    lines.append("world/datapacks/")
+    for slug in sorted(datapacks, key=lambda s: datapacks[s]["name"].lower()):
+        rec = datapacks[slug]
+        was = [e for e in rec["was"] if e not in rec["name"]]
+        suffix = f"  (was {', '.join(was)})" if was else ""
+        lines.append(f"  {STACK_FILES[slug]['file']:<38} {rec['name']}{suffix}")
+    lines += ["```", "", "## Required add-ons (part of the stack)", "",
+              "These five are promoted from optional to required: the Folia build installs them alongside the",
+              "1:1 replacements. All are 1.20.1 builds tagged `folia` on Modrinth.", "",
+              "| Add-on | Version | File | What it adds |", "|--------|---------|------|--------------|"]
+    for slug in sorted(ADDONS, key=lambda s: ADDONS[s]["title"].lower()):
+        a = ADDONS[slug]
+        lines.append(f"| [{a['title']}]({a['url']}) | `{a['version']}` | `{a['file']}` | "
+                     f"{a['desc'].split(' - ')[0].rstrip('.')} |")
+    lines.append("")
+    return "\n".join(lines)
 
 
 def main():
     header = ("| # | Shipped entry | Folia alternative | Kind | Parity | Notes |\n"
               "|---|---------------|-------------------|------|--------|-------|")
-    parts = [HEAD, STACK, "## Per-entry mapping\n",
+    parts = [HEAD, stack(), "## Per-entry mapping\n",
              header + "\n" + table_rows(),
              "\n## Totals\n"]
     counts = {}

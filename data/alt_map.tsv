@@ -1,50 +1,50 @@
-1	Banners (Talhanations)	none			content	none	Decorative banner content (models/textures). No plugin equivalent; drop it or re-author the props as a resource pack + CraftEngine items.
+1	Banners (Talhanations)	FlagsH	flagsh	4.5.5	plugin	partial	Banners-as-flags plugin: same decorative banner props, displayed as flags. Re-author banner art as a resource pack.
 2	ChainVein	VeinMiner	veinminer	2.4.2	plugin	drop-in	Paper/Folia build `veinminer-paper-2.4.2.jar`; same vein-mining behaviour, configured in `plugins/VeinMiner`.
-3	Epic Knights: Armor and Weapons	CraftEngine	craftengine	26.11	content-engine	rebuild	Armour/weapon content cannot be ported by swapping jars. CraftEngine (Folia-tagged) can host re-authored items, or drop the mod: no 1:1 exists.
-4	Siege Weapons	none			content	none	Forge content mod (entity + block content). Nothing on Folia; drop.
+3	Epic Knights: Armor and Weapons	RP Engine	rp-engine	0.3.3	plugin	rebuild	Folia-tagged resource-pack engine that positions itself as a free ItemsAdder/Nexo alternative. Armour and weapon models must be re-authored as RP Engine items.
+4	Siege Weapons	ExecutableItems	executableitems	7.26.12.8	plugin	rebuild	Custom-item plugin with activators; siege engines must be re-authored as custom items/abilities. No 1:1 entity content.
 5	Simple Voice Chat	Simple Voice Chat (Bukkit plugin)	simple-voice-chat	bukkit-2.6.24	plugin	drop-in	Ship `voicechat-bukkit-2.6.24.jar` instead of `forge-1.20.1-2.6.24.jar`; same release, `folia` loader tag. Newer 1.20.1 build available: bukkit-2.6.27.
-6	Walking Horses	none			content	none	Forge-only horse movement tweak; no plugin equivalent. Vanilla horses already walk and sprint.
+6	Walking Horses	RoadSpeedMounts	roadspeedmounts	1.4.3	plugin	partial	Mount-speed plugin: horses/camels move faster on roads. Does not reproduce 1-block step-up; travel QoL only.
 7	Waystones	HuskHomes	huskhomes	4.11.1	plugin	partial	Homes, warps and cross-server teleports. No physical waystone blocks; `/sethome` + `/warp` replaces them, `/tpa` covers teleport requests.
 12	Darceno's Minecarts	Darceno's Minecarts (datapack)	darcenos-minecarts	1.3	datapack	drop-in	Same release as shipped (`1.3`); install in `world/datapacks`, drop the mod jar.
 13	Just Player Heads	Simple Player Heads	simple-player-heads	1.2.1+plugin	plugin	drop-in	`simple-player-heads-plugin-1.2.1.jar`.
 14	Timber Strike	Timber Strike (datapack)	timber-strike	3.0	datapack	drop-in	Datapack build of the same project. Plugin alternative if you want per-player toggles: TreeChopperUltra 1.7.0.
-14	Timber Strike (plugin alt)	TreeChopperUltra	treechopperultra	1.7.0	plugin	partial	`TreeChopper-1.7.0.jar` — axe-based tree felling with animation, includes a Folia build.
-15	Lithostitched	none			library	none	Library mod required by Tectonic 3.x; not needed once Tectonic is not installed.
+14	Timber Strike	TreeChopperUltra	treechopperultra	1.7.0	plugin	partial	`TreeChopper-1.7.0.jar` — axe-based tree felling with animation, includes a Folia build.
+15	Lithostitched	not required			library	not required	Worldgen library: datapack-driven worldgen needs no loader on Folia, so the library is simply not installed.
 16	Tectonic	Tectonic (datapack)	tectonic	2.2.2	datapack	partial	Only the 2.x line ships datapacks; 3.0.17 has none. Porting to Folia means running 2.2.2 or dropping the terrain overhaul.
 17	AppleSkin	AppleSkin (Fabric)	appleskin	2.5.2+mc1.20.1	client	keep	Client-side HUD; a Forge client still works against Folia. Fabric build if the client moves to Fabric.
-18	Architectury API	none			library	none	Library for Forge mods; disappears with them. Fabric build exists (`9.2.14+fabric`) if the client becomes Fabric.
-19	Balm	none			library	none	Library; only needed by the Forge mods that use it.
+18	Architectury API	not required			library	not required	Multi-loader library: not required on Folia - plugin jars are self-contained.
+19	Balm	not required			library	not required	Library mod: not required on Folia; drops with the mods that needed it.
 20	Cloth Config API	Cloth Config API (Fabric)	cloth-config	11.1.136+fabric	client	keep	Config library for the client mods; Fabric twin exists if needed.
-21	Collective	none			library	none	Library (Serilum); server copy only exists to satisfy Forge dependants.
+21	Collective	not required			library	not required	Library mod: not required on Folia; drops with the mods that needed it.
 22	Jade	Jade (Fabric)	jade	11.13.3+fabric	client	keep	Client overlay mod; Forge client keeps working, Fabric build available.
 23	Just Enough Items (JEI)	Just Enough Items (Fabric)	jei	15.75.0.244	client	keep	Client recipe viewer; Fabric/NeoForge builds exist.
-24	MezzConfig	none			library	none	Config library for the Forge mods.
-25	Platform	none			library	none	Library (Nova); nothing to replace server-side.
+24	MezzConfig	not required			library	not required	Config library: not required on Folia; plugin configs are self-contained.
+25	Platform	not required			library	not required	Library mod: not required on Folia; drops with the mods that needed it.
 26	Fast Leaf Decay	Fast Leaf Decay (Bukkit plugin)	fast-leaf-decay	2.0.1	plugin	drop-in	`fast-leaf-decay-2.0.1.jar` — the 2.0.0 you ship has no Folia tag, 2.0.1 does.
-27	Canary	none			optimizer	none	Forge chunk-tick optimiser; Folia has its own regionised tick loop, no plugin equivalent.
+27	Canary	PerfoBooster	perfobooster	2.9	plugin	partial	Folia performance plugin (intelligent resource management); Folia's regionised ticking already removes most of Canary's target.
 28	Clumps	zItemStacker	zitemstacker	2.1.0	plugin	partial	Merges ground items like Clumps does; `clumps-plugin` itself has no 1.20.1 Folia build.
-29	FerriteCore	none			optimizer	none	JVM/model memory dedup mixin; no Folia build. Paper/Folia memory settings are the only lever.
-30	Krypton Reno	none			optimizer	none	Forge networking mixin; no plugin equivalent (Folia's Netty stack is already tuned).
-31	Memory Leak Fix	none			optimizer	none	No Folia-compatible equivalent. (`memory-leak` on Modrinth is a leak *injector* for testing, not a fix.)
-32	MidnightLib	none			library	none	Config library for the Forge mods.
-33	Mobtimizations	none			optimizer	none	Forge entity-tick optimiser; nothing equivalent for Folia.
-34	ModernFix	none			optimizer	none	Forge startup/memory mixin; no plugin equivalent — Paper/Folia handle startup differently.
-35	Not Enough Recipe Book [NERB]	none			optimizer	none	Client recipe-book rewrite; irrelevant without Forge mods.
-36	Packet Fixer	none			optimizer	none	Raises Forge packet limits; needed only for big modded payloads, which Folia does not have.
-37	Resourceful Config	none			library	none	Library for the Forge mods.
-38	Saturn	none			optimizer	none	Forge memory optimiser; no plugin equivalent.
-39	ShatterLib / OctoLib	none			library	none	Library for the Forge mods.
+29	FerriteCore	Master Optimizer	masteroptimizer	1.5.0	plugin	partial	RAM/entity/chunk manager; does not dedupe blockstate memory like FerriteCore.
+30	Krypton Reno	Modern Networking	modernnetworking	1.2.8-bukkit	plugin	partial	Packet-layer library (modern packet API); not a 1:1 netty flush optimiser.
+31	Memory Leak Fix	built-in			optimizer	built-in	No standalone plugin exists; Paper/Folia carry the upstream leak fixes. (The Modrinth project 'Memory Leak' is a stress-test tool, not a fix.)
+32	MidnightLib	not required			library	not required	Config library: not required on Folia; plugin configs are self-contained.
+33	Mobtimizations	Smart Optimizer	smart-optimizer	5.0	plugin	partial	Mob-AI/entity optimiser; the same plugin already covers AI Improvements.
+34	ModernFix	LagFixer	lagfixer	1.7.2-folia	plugin	partial	Async lag/performance plugin with a Folia-only build; not a 1:1 startup/mixin patch set.
+35	Not Enough Recipe Book [NERB]	Not Enough Recipe Book (Fabric)	notenoughrecipebook	0.4.1	client	keep	Client-side recipe-book removal; Fabric 1.20.1 build of the same release. The Folia server is unaffected.
+36	Packet Fixer	PacketEvents	packetevents	2.15.0+spigot	plugin	partial	Packet library on the Folia channel; handles packet sizing in code, not the Forge mixin.
+37	Resourceful Config	not required			library	not required	Config library: not required on Folia; plugin configs are self-contained.
+38	Saturn	NoLag-Ultimate	nolag-ultimate	21.5.7	plugin	partial	All-in-one optimiser with RamFixer + TPS monitor; not a GC/memory patch like Saturn.
+39	ShatterLib / OctoLib	not required			library	not required	Library mod: not required on Folia; drops with the mods that needed it.
 40	Spark	spark (Bukkit plugin, upstream)	spark	1.10.53	external	partial	Modrinth hosts the *mod* only (fabric/forge/neoforge/quilt). Take the Bukkit/paper jar from the upstream GitHub release and confirm Folia support before relying on it.
-41	Starlight (Forge)	none			optimizer	built-in	Light-engine replacement; Folia/Paper ship a rewritten light engine of their own, so there is nothing to install.
+41	Starlight (Forge)	built-in			optimizer	built-in	Paper/Folia ship their own optimised lighting engine - no plugin needed.
 42	AI Improvements	Smart Optimizer	smart-optimizer	5.0	plugin	partial	`SmartOptimizer.jar` throttles mob AI (and view/simulation distance) when TPS drops — adaptive, not a pathfinding rewrite.
-43	Async Locator	none			optimizer	none	Off-thread structure lookup mixin; no Folia build.
-44	Get It Together, Drops!	none			optimizer	none	Merges item-drop stacks at spawn; no plugin equivalent.
-45	Ksyxis	none			optimizer	none	Skips spawn-chunk loading; Folia has no equivalent and spawn chunks behave differently anyway.
-46	Noisium	none			optimizer	none	Worldgen feature-ordering mixin; not applicable without Forge.
-47	Radium	none			optimizer	none	Lithium fork for Forge; Folia is Paper-based and does not take Forge JVM mixins.
-48	ServerCore	none			optimizer	none	Forge server optimiser; no Folia build.
+43	Async Locator	ChunkManager	chunkmanager	1.5.1	plugin	partial	Async chunk-loading manager; does not change /locate structure lookups.
+44	Get It Together, Drops!	StarStacker	starstacker	1.0	plugin	partial	Dropped-item stacking plugin (small project); merges drops into stacks like GITD.
+45	Ksyxis	built-in			optimizer	built-in	Spawn chunks: Paper/Folia expose keep-spawn-loaded / keep-spawn-loaded-range in world config - no plugin needed.
+46	Noisium	built-in			optimizer	built-in	Worldgen-noise optimisation; Folia's regionised chunk generation covers it and no plugin build exists.
+47	Radium	TickFlow	tickflow	1.2	plugin	partial	TPS-stability plugin; not a Lithium-port game-logic patch set.
+48	ServerCore	OptimizationForLB	optimizationforlb	3.0.2	plugin	partial	All-in-one optimiser (mob stacker, redstone limiter, chunk manager, RAM trimmer, TPS auto-fix); not a 1:1 ServerCore port.
 49	Shinoyuki-BetterAutoSave	AutoSaveAll	autosaveall	2.0.86	plugin	partial	`AutoSaveAll-2.0.86-ALPHA.jar` — interval `save-all`; no dirty-chunk tracking, but it is the Folia-compatible equivalent.
-50	Structure Layout Optimizer	none			optimizer	none	Mixin on structure placement; no plugin equivalent.
+50	Structure Layout Optimizer	none			optimizer	none	No Folia plugin equivalent - drop it; Paper/Folia worldgen handles structure placement.
 51	Anti Cords Leaker	none (resource pack)			client	keep	Resource pack; works with any client, including vanilla against Folia.
 52	BadOptimizations	BadOptimizations (Fabric)	badoptimizations	3.0.1	client	keep	Client render/GC tuning; Fabric build available.
 53	BSL Shaders	Iris (shader loader)	iris	1.7.6+1.20.1	client	keep	Shader itself is loader-agnostic: Oculus on Forge, Iris on Fabric.

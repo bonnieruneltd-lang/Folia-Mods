@@ -1,9 +1,10 @@
-# Recommended add-ons — harvesting, generation & storage (Folia 1.20.1)
+# Required add-ons — harvesting, generation & storage (Folia 1.20.1)
 
-Optional additions on top of the 1:1 replacements in `ALTERNATIVES.md`. Every Modrinth row below is a
+Part of the core Folia stack in `ALTERNATIVES.md`: these five are **required**, not optional — the Folia
+build installs them alongside the 1:1 replacements. Every Modrinth row below is a
 **1.20.1 build carrying the `folia` loader tag**, verified against the live API, with the exact file.
 
-## Featured add-ons
+## The five required add-ons
 
 | Add-on | Version | File | What it adds | Download |
 |--------|---------|------|--------------|----------|
@@ -20,13 +21,13 @@ Optional additions on top of the 1:1 replacements in `ALTERNATIVES.md`. Every Mo
 input containers feed it, sorting containers take only their filtered item, leftover goes to the misc
 containers — so a base can dump everything into one wall of chests and have it sorted automatically.
 Folia support has been in since 3.0.0 (all 3.0.x builds are tagged `folia, paper, purpur`).
-The optional **Networks Terminals** addon (ME-like central access terminal) is distributed from the
+The additional **Networks Terminals** addon (ME-like central access terminal) is distributed from the
 project's wiki/Discord, not Modrinth — grab it there if you want AE2-style terminal access.
 
 Applied Energistics 2 and Refined Storage are Forge/Fabric **mods**: they cannot be loaded by Folia,
 which is exactly why a plugin network like this is the replacement.
 
-Other Folia-tagged storage options if you want more than one:
+Other Folia-tagged storage options — only if you deliberately replace Networks:
 
 | Plugin | Version | File | What it is |
 |--------|---------|------|------------|
@@ -34,7 +35,7 @@ Other Folia-tagged storage options if you want more than one:
 | [AxVaults](https://modrinth.com/mod/axvaults) | `2.9.3` | — | permission-based player vaults, any item |
 | [ExtraStorage](https://modrinth.com/mod/extrastorage-plugin) | `3.16.3` | — | personal storage that soaks up mined/picked-up items |
 
-## Install (server `plugins/` folder)
+## Install (server `plugins/` folder — part of the stack)
 
 ```
 plugins/
@@ -49,12 +50,12 @@ plugins/
 
 - **Rechargeable Tools** ships a single `-mc1.21`-named jar whose game versions also list 1.20.1
   (cross-version jar) — smoke-test it on the Folia 1.20.1 server before going live.
-- **JobsPlus** is small/third-party (~3.7k downloads); `JobSystem` 1.1.5 and `xJobs` 1.0.2 are the
+- **JobsPlus** is small/third-party (~700 downloads); `JobSystem` 1.1.5 and `xJobs` 1.0.2 are the
   closest Folia-tagged alternates if you outgrow it.
 - **SmartSpawner** is also the anti-lag choice: it produces resources without spawning entities, which
   suits Folia's regionised ticking.
 - No auto-pickup helper is included in this set — the Networks input chests already collect what your
   farms and auto-mines drop.
 
-Machine-readable: `data/recommended_addons.json`; search code `tools/find_generators.py` and
+Machine-readable: `data/required_addons.json`; search code `tools/find_generators.py` and
 `tools/find_storage.py`.

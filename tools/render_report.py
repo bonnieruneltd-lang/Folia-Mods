@@ -4,6 +4,14 @@ import json
 from collections import OrderedDict
 
 ROWS = json.load(open("/workspace/data/folia_versions.json"))
+ALTS = {}
+for line in open("/workspace/data/alt_map.tsv"):
+    if not line.strip():
+        continue
+    num, entry, name, slug, ver, kind, parity, note = line.rstrip("\n").split("\t")
+    ALTS.setdefault(int(num), []).append(
+        {"name": name, "slug": slug, "version": ver, "kind": kind, "parity": parity, "note": note}
+    )
 PACKS = ["S", "N", "L", "M", "H"]
 PACK_LABEL = {
     "S": "S — Server",
@@ -143,7 +151,7 @@ ships **Forge 47.4.10 on Minecraft 1.20.1**; Folia is a Paper fork with regionis
 that loads **Bukkit/Paper plugins and datapacks**, never Forge mods. So the deliverable here is not
 a mod catalogue or a "newer jar?" report — it is the **Folia replacement** for every entry: which
 Folia-tagged plugin or datapack to install instead, at which exact version. Everything in
-`ALTERNATIVES.md`, `RECOMMENDED-ADDONS.md` and `SWAPPED-SUBSTITUTES.md` is chosen because it runs
+`ALTERNATIVES.md`, `REQUIRED-ADDONS.md` and `SWAPPED-SUBSTITUTES.md` is chosen because it runs
 on Folia, and the server stack they describe is the Folia build this pack becomes.
 
 Full per-entry answer: **[FOLIA-VERSIONS.md](FOLIA-VERSIONS.md)** — all {total} rows, every pack flag.
@@ -162,11 +170,15 @@ Replacement plan: **[ALTERNATIVES.md](ALTERNATIVES.md)** — one Folia build per
 
 Of the **{server_side} entries that actually touch the server**, only **{usable}** survive on Folia.
 The other {blocked_server} have no Folia build, which is the whole story of this audit: the pack
-cannot be flipped to Folia by swapping versions — it needs a rebuild around plugins.
+cannot be flipped to Folia by swapping versions — it needs a rebuild around plugins. Every one of
+them now carries a replacement, a **not required** note or a **built-in** mapping in `ALTERNATIVES.md`.
 
 ## Folia 1.20.1 install list (exact files)
 
 {usable_table}
+
+Full server stack — every replacement plus the five required add-ons, with exact file names:
+**[ALTERNATIVES.md](ALTERNATIVES.md)**.
 
 Notes
 
@@ -176,6 +188,7 @@ Notes
 - **Tectonic** 3.0.17 (shipped) publishes no datapack build in the 3.x line; the newest 1.20.1 datapack build is 2.2.2, so a Folia port means downgrading Tectonic (or dropping it).
 - **UltimateAntiSeedCracker** is a datapack and works as shipped.
 - **Spark**: the Modrinth project is mod-only (no `folia` loader on any 1.20.1 version), so it is marked blocked; if a profiler is required, take the upstream Bukkit build and verify Folia support yourself.
+- **Required add-ons** are part of the stack, not optional: Steadfast Rechargeable Tools `1.3.0`, JobsPlus `1.0.3`, SmartSpawner `1.4.1`, MCrosAutoMiner `1.0.0-1.20.all` and Networks `3.0.12` — see [REQUIRED-ADDONS.md](REQUIRED-ADDONS.md).
 
 ## Per-pack rollup
 
@@ -184,17 +197,22 @@ Notes
 Folia only ever sees the **S** pack; N/L/M/H are client packs and stay on Forge. The blocked
 counts there are content/perf mods that would simply not exist server-side.
 
-## Blocked entries with a verified Folia drop-in
+## Blocked entries with a verified Folia replacement
 
 {repl_table}
+
+### Not required / built-in — install nothing ({noreq_count})
+
+{noreq_list}
 
 ### Nothing available — drop these ({drop_count})
 
 {drop_list}
 
 Library mods (Architectury API, Balm, Cloth Config, Collective, Platform, MezzConfig, MidnightLib,
-Resourceful Config, OctoLib, NERB, Lithostitched, Krypton Reno…) disappear together with the mods
-that needed them, so they cost nothing extra.
+Resourceful Config, OctoLib, Lithostitched, Krypton Reno…) are marked **not required** in
+`ALTERNATIVES.md`: they disappear together with the mods that needed them, so they cost nothing extra.
+The same table marks the pure-performance mods as **built-in** where Paper/Folia already does the job.
 
 ## Caveats / open items
 
@@ -203,7 +221,7 @@ that needed them, so they cost nothing extra.
 - Verdicts come from Modrinth loader tags only: a `folia` loader tag on a 1.20.1 version is
 treated as "author declares Folia support". No jar was executed.
 - AppleSkin, Jade and JEI are packaged as BOTH in the mod list but are client-facing; on Folia they
-  are simply not installed server-side, which is why they appear under "drop these".
+  are simply not installed server-side, so `ALTERNATIVES.md` keeps them on the client (`keep`).
 - Client packs N/L/M/H stay on Forge 47.4.10 and are unaffected: only the S pack becomes Folia.
 - Slug mapping was validated by exact version string: all {verified} entries that ship a concrete
   version were matched back to a 1.20.1 build of the same project (see `tools/audit.py`).
@@ -216,13 +234,14 @@ treated as "author declares Folia support". No jar was executed.
 | `ALTERNATIVES.md` | Folia replacement for every entry + the ready-to-install plugin stack |
 | `MODS-META.md` | metadata list: slug, project ID, type, loaders, side support, downloads, licence |
 | `SIDES.md` | the pack split into server-side (53) and client-side (15) lists |
-| `RECOMMENDED-ADDONS.md` | optional Folia add-ons: Rechargeable Tools, JobsPlus, SmartSpawner, MCrosAutoMiner, Networks storage |
+| `REQUIRED-ADDONS.md` | required Folia add-ons (part of the server stack): Rechargeable Tools, JobsPlus, SmartSpawner, MCrosAutoMiner, Networks storage |
 | `SWAPPED-SUBSTITUTES.md` | the replacements that come from a *different* project than the shipped Forge mod |
 | `FOLIA-VERSIONS.md` | full 72-row verdict table, grouped by category |
 | `data/folia_versions.json` | per-entry evidence: every 1.20.1 build, loaders, dates, verdict |
 | `data/folia_versions.csv` | flat table for spreadsheets |
 | `data/entries.tsv` | input list used for the audit |
 | `data/alt_map.tsv` | curated alternative per entry (input of ALTERNATIVES.md) |
+| `data/stack_files.json` | verified 1.20.1 `folia` file names for every jar in the stack |
 | `data/mods_meta.json` / `.csv` | merged metadata + verdict + alternative per entry |
 | `data/projects_meta.json` | raw Modrinth project metadata cache |
 | `tools/audit.py` | builds the JSON/CSV from the Modrinth API |
@@ -257,15 +276,26 @@ def usable_table():
     return "\n".join(lines)
 
 
+def _server_alts(num):
+    """Alternatives that actually put something on the Folia server."""
+    return [a for a in ALTS.get(num, []) if a["parity"] in ("drop-in", "partial", "rebuild", "external")]
+
+
+def _none_alts(num):
+    """Explicitly unmapped: no Folia equivalent exists."""
+    return [a for a in ALTS.get(num, []) if a["parity"] == "none"]
+
+
 def repl_table():
-    rows = [r for r in ROWS if r["verdict"] == "BLOCKED" and r.get("replacement")]
     lines = [
-        "| Blocked entry | Folia drop-in (slug) | Version |",
-        "|---------------|----------------------|---------|",
+        "| Blocked entry | Folia replacement | Version | Parity |",
+        "|---------------|-------------------|---------|--------|",
     ]
-    for r in rows:
-        ver = r.get("replacement_version") or "none for 1.20.1"
-        lines.append(f"| {r['name']} | `{r['replacement']}` | {ver} |")
+    for r in ROWS:
+        if r["verdict"] != "BLOCKED":
+            continue
+        for a in _server_alts(r["num"]):
+            lines.append(f"| {r['name']} | {a['name']} | `{a['version']}` | {a['parity']} |")
     return "\n".join(lines)
 
 
@@ -273,7 +303,10 @@ def write_readme():
     c = counts(ROWS)
     server_rows = [r for r in ROWS if r["side"] in ("BOTH", "SERVER") and r["verdict"] != "UNKNOWN"]
     usable = [r for r in ROWS if r["verdict"] in ("READY", "DATAPACK")]
-    drop = [r for r in ROWS if r["verdict"] == "BLOCKED" and not r.get("replacement_version")]
+    drop = [r for r in ROWS if r["verdict"] == "BLOCKED"
+            and (not ALTS.get(r["num"]) or _none_alts(r["num"]))]
+    noreq = [r for r in ROWS if r["verdict"] == "BLOCKED"
+             and any(a["parity"] in ("not required", "built-in") for a in ALTS.get(r["num"], []))]
     verified = len([r for r in ROWS if r["shipped_version"] not in ("n/a", "build 72")
                     and any(v["matches_shipped"] for v in r["versions_all"])])
     na_count = len([r for r in ROWS if r["shipped_version"] == "n/a" and r["verdict"] != "UNKNOWN"])
@@ -283,6 +316,8 @@ def write_readme():
         na_count=na_count,
         drop_count=len(drop),
         drop_list=", ".join(r["name"] for r in drop) + ".",
+        noreq_count=len(noreq),
+        noreq_list=", ".join(r["name"] for r in noreq) + ".",
         ready=c["READY"],
         datapack=c["DATAPACK"],
         client=c["CLIENT"],

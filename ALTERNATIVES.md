@@ -7,49 +7,84 @@ that replaces the Forge mod, with the exact 1.20.1 version that carries Modrinth
 Folia server — and a Fabric twin is listed where one exists.
 
 Parity: **drop-in** (install and configure) · **partial** (core feature covered, behaviour differs) ·
-**rebuild** (content must be re-authored) · **built-in** (Folia already does it) · **keep** (client-side,
+**rebuild** (content must be re-authored) · **built-in** (Folia already does it) · **not required**
+(library mod with no Folia equivalent — nothing to install) · **keep** (client-side,
 no server change) · **external** (upstream jar, not on Modrinth) · **none** (no equivalent, drop it).
 
 
 ## Folia 1.20.1 server stack for this pack
 
-Every jar below is a 1.20.1 build with the `folia` loader tag on Modrinth:
+Every jar below is a 1.20.1 build with the `folia` loader tag on Modrinth. The add-ons at the
+end of `plugins/` are **required** — they are part of the stack, not optional extras.
 
 ```
 plugins/
-  voicechat-bukkit-2.6.24.jar           Simple Voice Chat    (was forge-1.20.1-2.6.24)
-  veinminer-paper-2.4.2.jar             VeinMiner            (was ChainVein 4.3.0)
-  HuskHomes-Paper-4.11.1.jar            HuskHomes            (was Waystones + TPA Teleport)
-  TPA-4.0.2.jar                         TPA                  (optional bare /tpa)
-  fast-leaf-decay-2.0.1.jar             Fast Leaf Decay      (was 2.0.0 - no Folia tag)
-  Chunky-1.3.146.jar                    Chunky               (already in the pack)
-  orebfuscator-bukkit-5.6.2.jar         Orebfuscator         (was AntiXray 1.4.6)
-  SimpleCombatLog-2.6.1.jar             The Simple Combat Log(was Combatlog 2.8.5)
-  simple-player-heads-plugin-1.2.1.jar  Simple Player Heads  (was Just Player Heads)
-  TreeChopper-1.7.0.jar                 TreeChopperUltra     (was Timber Strike)
-  zItemStacker-2.1.0.jar                zItemStacker         (was Clumps)
-  AutoSaveAll-2.0.86-ALPHA.jar          AutoSaveAll          (was BetterAutoSave)
-  LPC-4.4.0.jar                         LPC chat formatter   (was Beautified Chat)
-  SmartOptimizer.jar                    Smart Optimizer      (was AI Improvements, partial)
+  AutoSaveAll-2.0.86-ALPHA.jar           AutoSaveAll  (was Shinoyuki-BetterAutoSave)
+  chunkmanager-1.5.1.jar                 ChunkManager  (was Async Locator)
+  Chunky-1.3.146.jar                     Chunky (Bukkit plugin)  (was Chunky (Pregenerator))
+  ExecutableItems-7.26.12.8.jar          ExecutableItems  (was Siege Weapons)
+  fast-leaf-decay-2.0.1.jar              Fast Leaf Decay (Bukkit plugin)
+  FlagsH-4.5.5.jar                       FlagsH  (was Banners (Talhanations))
+  HuskHomes-Paper-4.11.1.jar             HuskHomes  (was Waystones)
+  LagFixer-1.7.2-folia.jar               LagFixer  (was ModernFix)
+  LPC-4.4.0.jar                          LPC Minimessage - Chat Formatter  (was Beautified Chat [Server])
+  MasterOptimizer-1.5.0.jar              Master Optimizer  (was FerriteCore)
+  modernnetworking-bukkit-1.2.8.jar      Modern Networking  (was Krypton Reno)
+  NoLag-21.5.7.jar                       NoLag-Ultimate  (was Saturn)
+  OptimizationForLB-3.0.2.jar            OptimizationForLB  (was ServerCore)
+  orebfuscator-bukkit-5.6.2.jar          Orebfuscator  (was AntiXray)
+  packetevents-spigot-2.15.0.jar         PacketEvents  (was Packet Fixer)
+  PerfoBooster-2.9.jar                   PerfoBooster  (was Canary)
+  RoadSpeedMounts-1.4.3.jar              RoadSpeedMounts  (was Walking Horses)
+  RPEngine-0.3.3.jar                     RP Engine  (was Epic Knights: Armor and Weapons)
+  simple-player-heads-plugin-1.2.1.jar   Simple Player Heads  (was Just Player Heads)
+  voicechat-bukkit-2.6.24.jar            Simple Voice Chat (Bukkit plugin)
+  SmartOptimizer.jar                     Smart Optimizer  (was Mobtimizations, AI Improvements)
+  StarStacker-1.0.jar                    StarStacker  (was Get It Together, Drops!)
+  SimpleCombatLog-2.6.1.jar              The Simple Combat Log  (was Combatlog)
+  TickFlow-1.2.jar                       TickFlow  (was Radium)
+  TPA-4.0.2.jar                          TPA  (was TPA Teleport)
+  TreeChopper-1.7.0.jar                  TreeChopperUltra  (was Timber Strike)
+  veinminer-paper-2.4.2.jar              VeinMiner  (was ChainVein)
+  zItemStacker-2.1.0.jar                 zItemStacker  (was Clumps)
+
+  # required add-ons — part of the stack, not optional
+  JobsPlus.jar                           JobsPlus
+  MCrosAutoMiner-1.0.0-1.20.all.jar      MCrosAutoMiner
+  Networks-3.0.12.jar                    Networks
+  SmartSpawner-1.4.1.jar                 SmartSpawner
+  RechargeableTools-1.3.0-mc1.21.jar     Steadfast Rechargeable Tools
 
 world/datapacks/
-  darcenos-minecarts-1.3.zip            Darceno's Minecarts  (same release, datapack build)
-  timber-strike-3.0.zip                 Timber Strike        (datapack build)
-  tectonic-2.2.2.zip                    Tectonic             (2.x line only)
-  ultimateantiseedcracker-1.0.0.zip     UltimateAntiSeedCracker
+  darcenos-minecarts-1.3.zip             Darceno's Minecarts (datapack)
+  tectonic-datapack-v2.2.2.zip           Tectonic (datapack)
+  Timber Strike v3.01.20.4.zip           Timber Strike (datapack)
+  UltimateAntiSeedCracker.zip            UltimateAntiSeedCracker (datapack)
 ```
 
+## Required add-ons (part of the stack)
+
+These five are promoted from optional to required: the Folia build installs them alongside the
+1:1 replacements. All are 1.20.1 builds tagged `folia` on Modrinth.
+
+| Add-on | Version | File | What it adds |
+|--------|---------|------|--------------|
+| [JobsPlus](https://modrinth.com/mod/jobs-plus) | `1.0.3` | `JobsPlus.jar` | Earn XP and money as you play, level up and prestige |
+| [MCrosAutoMiner](https://modrinth.com/mod/mcrosautominer) | `1.0.0-1.20.all` | `MCrosAutoMiner-1.0.0-1.20.all.jar` | Adds auto‑mines with full customization |
+| [Networks](https://modrinth.com/mod/networks) | `3.0.12` | `Networks-3.0.12.jar` | Redstone-Free Automatic Storage Systems, Vanilla-integrated |
+| [SmartSpawner](https://modrinth.com/mod/smartspawner) | `1.4.1` | `SmartSpawner-1.4.1.jar` | Add custom GUI spawners that generate items and XP instead of spawning mobs |
+| [Steadfast Rechargeable Tools](https://modrinth.com/mod/steadfast-rechargeable-tools) | `1.3.0` | `RechargeableTools-1.3.0-mc1.21.jar` | Vein Miner, Timber, 3x3 Mining, Tree Felling, Excavator, Auto Harvest |
 
 ## Per-entry mapping
 
 | # | Shipped entry | Folia alternative | Kind | Parity | Notes |
 |---|---------------|-------------------|------|--------|-------|
-| 1 | Banners (Talhanations) (1.0.1) | — | — | none | Decorative banner content (models/textures). No plugin equivalent; drop it or re-author the props as a resource pack + CraftEngine items. |
+| 1 | Banners (Talhanations) (1.0.1) | [FlagsH](https://modrinth.com/mod/flagsh) `4.5.5` | Bukkit plugin (folia) | partial | Banners-as-flags plugin: same decorative banner props, displayed as flags. Re-author banner art as a resource pack. |
 | 2 | ChainVein (4.3.0) | [VeinMiner](https://modrinth.com/mod/veinminer) `2.4.2` | Bukkit plugin (folia) | drop-in | Paper/Folia build `veinminer-paper-2.4.2.jar`; same vein-mining behaviour, configured in `plugins/VeinMiner`. |
-| 3 | Epic Knights: Armor and Weapons (10.15) | [CraftEngine](https://modrinth.com/mod/craftengine) `26.11` | Plugin framework | rebuild | Armour/weapon content cannot be ported by swapping jars. CraftEngine (Folia-tagged) can host re-authored items, or drop the mod: no 1:1 exists. |
-| 4 | Siege Weapons (0.2.5) | — | — | none | Forge content mod (entity + block content). Nothing on Folia; drop. |
+| 3 | Epic Knights: Armor and Weapons (10.15) | [RP Engine](https://modrinth.com/mod/rp-engine) `0.3.3` | Bukkit plugin (folia) | rebuild | Folia-tagged resource-pack engine that positions itself as a free ItemsAdder/Nexo alternative. Armour and weapon models must be re-authored as RP Engine items. |
+| 4 | Siege Weapons (0.2.5) | [ExecutableItems](https://modrinth.com/mod/executableitems) `7.26.12.8` | Bukkit plugin (folia) | rebuild | Custom-item plugin with activators; siege engines must be re-authored as custom items/abilities. No 1:1 entity content. |
 | 5 | Simple Voice Chat (forge-1.20.1-2.6.24) | [Simple Voice Chat (Bukkit plugin)](https://modrinth.com/mod/simple-voice-chat) `bukkit-2.6.24` | Bukkit plugin (folia) | drop-in | Ship `voicechat-bukkit-2.6.24.jar` instead of `forge-1.20.1-2.6.24.jar`; same release, `folia` loader tag. Newer 1.20.1 build available: bukkit-2.6.27. |
-| 6 | Walking Horses (1.0.0) | — | — | none | Forge-only horse movement tweak; no plugin equivalent. Vanilla horses already walk and sprint. |
+| 6 | Walking Horses (1.0.0) | [RoadSpeedMounts](https://modrinth.com/mod/roadspeedmounts) `1.4.3` | Bukkit plugin (folia) | partial | Mount-speed plugin: horses/camels move faster on roads. Does not reproduce 1-block step-up; travel QoL only. |
 | 7 | Waystones (14.1.21+forge-1.20.1) | [HuskHomes](https://modrinth.com/mod/huskhomes) `4.11.1` | Bukkit plugin (folia) | partial | Homes, warps and cross-server teleports. No physical waystone blocks; `/sethome` + `/warp` replaces them, `/tpa` covers teleport requests. |
 | 8 | Unknown entry #8 (missing from list) | — | — | — | entry missing from the supplied list |
 | 9 | Unknown entry #9 (missing from list) | — | — | — | entry missing from the supplied list |
@@ -58,42 +93,42 @@ world/datapacks/
 | 12 | Darceno's Minecarts (1.3+mod) | [Darceno's Minecarts (datapack)](https://modrinth.com/datapack/darcenos-minecarts) `1.3` | Datapack | drop-in | Same release as shipped (`1.3`); install in `world/datapacks`, drop the mod jar. |
 | 13 | Just Player Heads (n/a) | [Simple Player Heads](https://modrinth.com/mod/simple-player-heads) `1.2.1+plugin` | Bukkit plugin (folia) | drop-in | `simple-player-heads-plugin-1.2.1.jar`. |
 | 14 | Timber Strike (n/a) | [Timber Strike (datapack)](https://modrinth.com/datapack/timber-strike) `3.0`<br>[TreeChopperUltra](https://modrinth.com/mod/treechopperultra) `1.7.0` | Bukkit plugin (folia), Datapack | drop-in, partial | Datapack build of the same project. Plugin alternative if you want per-player toggles: TreeChopperUltra 1.7.0. `TreeChopper-1.7.0.jar` — axe-based tree felling with animation, includes a Folia build. |
-| 15 | Lithostitched (1.4.11-forge-1.20) | — | — | none | Library mod required by Tectonic 3.x; not needed once Tectonic is not installed. |
+| 15 | Lithostitched (1.4.11-forge-1.20) | not required | — | not required | Worldgen library: datapack-driven worldgen needs no loader on Folia, so the library is simply not installed. |
 | 16 | Tectonic (3.0.17) | [Tectonic (datapack)](https://modrinth.com/datapack/tectonic) `2.2.2` | Datapack | partial | Only the 2.x line ships datapacks; 3.0.17 has none. Porting to Folia means running 2.2.2 or dropping the terrain overhaul. |
 | 17 | AppleSkin (2.5.1+mc1.20.1) | [AppleSkin (Fabric)](https://modrinth.com/mod/appleskin) `2.5.2+mc1.20.1` | Client mod | keep | Client-side HUD; a Forge client still works against Folia. Fabric build if the client moves to Fabric. |
-| 18 | Architectury API (9.2.14+forge) | — | — | none | Library for Forge mods; disappears with them. Fabric build exists (`9.2.14+fabric`) if the client becomes Fabric. |
-| 19 | Balm (7.3.44+forge-1.20.1) | — | — | none | Library; only needed by the Forge mods that use it. |
+| 18 | Architectury API (9.2.14+forge) | not required | — | not required | Multi-loader library: not required on Folia - plugin jars are self-contained. |
+| 19 | Balm (7.3.44+forge-1.20.1) | not required | — | not required | Library mod: not required on Folia; drops with the mods that needed it. |
 | 20 | Cloth Config API (11.1.136+forge) | [Cloth Config API (Fabric)](https://modrinth.com/mod/cloth-config) `11.1.136+fabric` | Client mod | keep | Config library for the client mods; Fabric twin exists if needed. |
-| 21 | Collective (n/a) | — | — | none | Library (Serilum); server copy only exists to satisfy Forge dependants. |
+| 21 | Collective (n/a) | not required | — | not required | Library mod: not required on Folia; drops with the mods that needed it. |
 | 22 | Jade (11.13.3+forge) | [Jade (Fabric)](https://modrinth.com/mod/jade) `11.13.3+fabric` | Client mod | keep | Client overlay mod; Forge client keeps working, Fabric build available. |
 | 23 | Just Enough Items (JEI) (15.62.0.219) | [Just Enough Items (Fabric)](https://modrinth.com/mod/jei) `15.75.0.244` | Client mod | keep | Client recipe viewer; Fabric/NeoForge builds exist. |
-| 24 | MezzConfig (0.6.8) | — | — | none | Config library for the Forge mods. |
-| 25 | Platform (1.4.2) | — | — | none | Library (Nova); nothing to replace server-side. |
+| 24 | MezzConfig (0.6.8) | not required | — | not required | Config library: not required on Folia; plugin configs are self-contained. |
+| 25 | Platform (1.4.2) | not required | — | not required | Library mod: not required on Folia; drops with the mods that needed it. |
 | 26 | Fast Leaf Decay (2.0.0) | [Fast Leaf Decay (Bukkit plugin)](https://modrinth.com/mod/fast-leaf-decay) `2.0.1` | Bukkit plugin (folia) | drop-in | `fast-leaf-decay-2.0.1.jar` — the 2.0.0 you ship has no Folia tag, 2.0.1 does. |
-| 27 | Canary (n/a) | — | — | none | Forge chunk-tick optimiser; Folia has its own regionised tick loop, no plugin equivalent. |
+| 27 | Canary (n/a) | [PerfoBooster](https://modrinth.com/mod/perfobooster) `2.9` | Bukkit plugin (folia) | partial | Folia performance plugin (intelligent resource management); Folia's regionised ticking already removes most of Canary's target. |
 | 28 | Clumps (n/a) | [zItemStacker](https://modrinth.com/mod/zitemstacker) `2.1.0` | Bukkit plugin (folia) | partial | Merges ground items like Clumps does; `clumps-plugin` itself has no 1.20.1 Folia build. |
-| 29 | FerriteCore (6.0.1) | — | — | none | JVM/model memory dedup mixin; no Folia build. Paper/Folia memory settings are the only lever. |
-| 30 | Krypton Reno (26.1.1-1.20.1) | — | — | none | Forge networking mixin; no plugin equivalent (Folia's Netty stack is already tuned). |
-| 31 | Memory Leak Fix (v1.1.5) | — | — | none | No Folia-compatible equivalent. (`memory-leak` on Modrinth is a leak *injector* for testing, not a fix.) |
-| 32 | MidnightLib (1.9.2+1.20.1-forge) | — | — | none | Config library for the Forge mods. |
-| 33 | Mobtimizations (n/a) | — | — | none | Forge entity-tick optimiser; nothing equivalent for Folia. |
-| 34 | ModernFix (5.27.85+mc1.20.1) | — | — | none | Forge startup/memory mixin; no plugin equivalent — Paper/Folia handle startup differently. |
-| 35 | Not Enough Recipe Book [NERB] (0.4.1) | — | — | none | Client recipe-book rewrite; irrelevant without Forge mods. |
-| 36 | Packet Fixer (n/a) | — | — | none | Raises Forge packet limits; needed only for big modded payloads, which Folia does not have. |
-| 37 | Resourceful Config (2.1.3) | — | — | none | Library for the Forge mods. |
-| 38 | Saturn (n/a) | — | — | none | Forge memory optimiser; no plugin equivalent. |
-| 39 | ShatterLib / OctoLib (0.5.0.1) | — | — | none | Library for the Forge mods. |
+| 29 | FerriteCore (6.0.1) | [Master Optimizer](https://modrinth.com/mod/masteroptimizer) `1.5.0` | Bukkit plugin (folia) | partial | RAM/entity/chunk manager; does not dedupe blockstate memory like FerriteCore. |
+| 30 | Krypton Reno (26.1.1-1.20.1) | [Modern Networking](https://modrinth.com/mod/modernnetworking) `1.2.8-bukkit` | Bukkit plugin (folia) | partial | Packet-layer library (modern packet API); not a 1:1 netty flush optimiser. |
+| 31 | Memory Leak Fix (v1.1.5) | built-in | — | built-in | No standalone plugin exists; Paper/Folia carry the upstream leak fixes. (The Modrinth project 'Memory Leak' is a stress-test tool, not a fix.) |
+| 32 | MidnightLib (1.9.2+1.20.1-forge) | not required | — | not required | Config library: not required on Folia; plugin configs are self-contained. |
+| 33 | Mobtimizations (n/a) | [Smart Optimizer](https://modrinth.com/mod/smart-optimizer) `5.0` | Bukkit plugin (folia) | partial | Mob-AI/entity optimiser; the same plugin already covers AI Improvements. |
+| 34 | ModernFix (5.27.85+mc1.20.1) | [LagFixer](https://modrinth.com/mod/lagfixer) `1.7.2-folia` | Bukkit plugin (folia) | partial | Async lag/performance plugin with a Folia-only build; not a 1:1 startup/mixin patch set. |
+| 35 | Not Enough Recipe Book [NERB] (0.4.1) | [Not Enough Recipe Book (Fabric)](https://modrinth.com/mod/notenoughrecipebook) `0.4.1` | Client mod | keep | Client-side recipe-book removal; Fabric 1.20.1 build of the same release. The Folia server is unaffected. |
+| 36 | Packet Fixer (n/a) | [PacketEvents](https://modrinth.com/mod/packetevents) `2.15.0+spigot` | Bukkit plugin (folia) | partial | Packet library on the Folia channel; handles packet sizing in code, not the Forge mixin. |
+| 37 | Resourceful Config (2.1.3) | not required | — | not required | Config library: not required on Folia; plugin configs are self-contained. |
+| 38 | Saturn (n/a) | [NoLag-Ultimate](https://modrinth.com/mod/nolag-ultimate) `21.5.7` | Bukkit plugin (folia) | partial | All-in-one optimiser with RamFixer + TPS monitor; not a GC/memory patch like Saturn. |
+| 39 | ShatterLib / OctoLib (0.5.0.1) | not required | — | not required | Library mod: not required on Folia; drops with the mods that needed it. |
 | 40 | Spark (n/a) | [spark (Bukkit plugin, upstream)](https://modrinth.com/mod/spark) `1.10.53` | Upstream plugin | partial | Modrinth hosts the *mod* only (fabric/forge/neoforge/quilt). Take the Bukkit/paper jar from the upstream GitHub release and confirm Folia support before relying on it. |
-| 41 | Starlight (Forge) (1.1.2+1.20) | — | — | built-in | Light-engine replacement; Folia/Paper ship a rewritten light engine of their own, so there is nothing to install. |
+| 41 | Starlight (Forge) (1.1.2+1.20) | built-in | — | built-in | Paper/Folia ship their own optimised lighting engine - no plugin needed. |
 | 42 | AI Improvements (n/a) | [Smart Optimizer](https://modrinth.com/mod/smart-optimizer) `5.0` | Bukkit plugin (folia) | partial | `SmartOptimizer.jar` throttles mob AI (and view/simulation distance) when TPS drops — adaptive, not a pathfinding rewrite. |
-| 43 | Async Locator (1.20-1.3.0) | — | — | none | Off-thread structure lookup mixin; no Folia build. |
-| 44 | Get It Together, Drops! (n/a) | — | — | none | Merges item-drop stacks at spawn; no plugin equivalent. |
-| 45 | Ksyxis (1.4.6) | — | — | none | Skips spawn-chunk loading; Folia has no equivalent and spawn chunks behave differently anyway. |
-| 46 | Noisium (n/a) | — | — | none | Worldgen feature-ordering mixin; not applicable without Forge. |
-| 47 | Radium (0.12.4) | — | — | none | Lithium fork for Forge; Folia is Paper-based and does not take Forge JVM mixins. |
-| 48 | ServerCore (n/a) | — | — | none | Forge server optimiser; no Folia build. |
+| 43 | Async Locator (1.20-1.3.0) | [ChunkManager](https://modrinth.com/mod/chunkmanager) `1.5.1` | Bukkit plugin (folia) | partial | Async chunk-loading manager; does not change /locate structure lookups. |
+| 44 | Get It Together, Drops! (n/a) | [StarStacker](https://modrinth.com/mod/starstacker) `1.0` | Bukkit plugin (folia) | partial | Dropped-item stacking plugin (small project); merges drops into stacks like GITD. |
+| 45 | Ksyxis (1.4.6) | built-in | — | built-in | Spawn chunks: Paper/Folia expose keep-spawn-loaded / keep-spawn-loaded-range in world config - no plugin needed. |
+| 46 | Noisium (n/a) | built-in | — | built-in | Worldgen-noise optimisation; Folia's regionised chunk generation covers it and no plugin build exists. |
+| 47 | Radium (0.12.4) | [TickFlow](https://modrinth.com/mod/tickflow) `1.2` | Bukkit plugin (folia) | partial | TPS-stability plugin; not a Lithium-port game-logic patch set. |
+| 48 | ServerCore (n/a) | [OptimizationForLB](https://modrinth.com/mod/optimizationforlb) `3.0.2` | Bukkit plugin (folia) | partial | All-in-one optimiser (mob stacker, redstone limiter, chunk manager, RAM trimmer, TPS auto-fix); not a 1:1 ServerCore port. |
 | 49 | Shinoyuki-BetterAutoSave (0.20.2-forge) | [AutoSaveAll](https://modrinth.com/mod/autosaveall) `2.0.86` | Bukkit plugin (folia) | partial | `AutoSaveAll-2.0.86-ALPHA.jar` — interval `save-all`; no dirty-chunk tracking, but it is the Folia-compatible equivalent. |
-| 50 | Structure Layout Optimizer (1.0.11+1.20.1-forge) | — | — | none | Mixin on structure placement; no plugin equivalent. |
+| 50 | Structure Layout Optimizer (1.0.11+1.20.1-forge) | — | — | none | No Folia plugin equivalent - drop it; Paper/Folia worldgen handles structure placement. |
 | 51 | Anti Cords Leaker (n/a) | none (resource pack) | Client mod | keep | Resource pack; works with any client, including vanilla against Folia. |
 | 52 | BadOptimizations (2.4.1) | [BadOptimizations (Fabric)](https://modrinth.com/mod/badoptimizations) `3.0.1` | Client mod | keep | Client render/GC tuning; Fabric build available. |
 | 53 | BSL Shaders (10.1.8) | [Iris (shader loader)](https://modrinth.com/mod/iris) `1.7.6+1.20.1` | Client mod | keep | Shader itself is loader-agnostic: Oculus on Forge, Iris on Fabric. |
@@ -119,11 +154,12 @@ world/datapacks/
 
 ## Totals
 
-- none: **28**
-- keep: **19**
+- partial: **20**
+- keep: **20**
 - drop-in: **11**
-- partial: **7**
+- not required: **9**
 - unmapped: **4**
-- rebuild: **1**
+- built-in: **4**
+- rebuild: **2**
 - drop-in, partial: **1**
-- built-in: **1**
+- none: **1**

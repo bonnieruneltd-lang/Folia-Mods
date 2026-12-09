@@ -22,9 +22,9 @@
     "url": "https://modrinth.com/mod/talhanations-banners",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "FlagsH 4.5.5",
+    "alt_slug": "flagsh",
+    "alt_parity": "partial"
   },
   {
     "num": 2,
@@ -76,8 +76,8 @@
     "url": "https://modrinth.com/mod/epic-knights-shields-armor-and-weapons",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "CraftEngine 26.11",
-    "alt_slug": "craftengine",
+    "alternative": "RP Engine 0.3.3",
+    "alt_slug": "rp-engine",
     "alt_parity": "rebuild"
   },
   {
@@ -103,9 +103,9 @@
     "url": "https://modrinth.com/mod/siegeweapons",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "ExecutableItems 7.26.12.8",
+    "alt_slug": "executableitems",
+    "alt_parity": "rebuild"
   },
   {
     "num": 5,
@@ -157,9 +157,9 @@
     "url": "https://modrinth.com/mod/walking-horses",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "RoadSpeedMounts 1.4.3",
+    "alt_slug": "roadspeedmounts",
+    "alt_parity": "partial"
   },
   {
     "num": 7,
@@ -400,9 +400,9 @@
     "url": "https://modrinth.com/mod/lithostitched",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
+    "alternative": "not required",
     "alt_slug": "",
-    "alt_parity": ""
+    "alt_parity": "not required"
   },
   {
     "num": 16,
@@ -481,9 +481,9 @@
     "url": "https://modrinth.com/mod/architectury-api",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
+    "alternative": "not required",
     "alt_slug": "",
-    "alt_parity": ""
+    "alt_parity": "not required"
   },
   {
     "num": 19,
@@ -508,9 +508,9 @@
     "url": "https://modrinth.com/mod/balm",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
+    "alternative": "not required",
     "alt_slug": "",
-    "alt_parity": ""
+    "alt_parity": "not required"
   },
   {
     "num": 20,
@@ -562,9 +562,9 @@
     "url": "https://modrinth.com/mod/collective",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
+    "alternative": "not required",
     "alt_slug": "",
-    "alt_parity": ""
+    "alt_parity": "not required"
   },
   {
     "num": 22,
@@ -643,9 +643,9 @@
     "url": "https://modrinth.com/mod/mezzconfig",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
+    "alternative": "not required",
     "alt_slug": "",
-    "alt_parity": ""
+    "alt_parity": "not required"
   },
   {
     "num": 25,
@@ -670,9 +670,9 @@
     "url": "https://modrinth.com/mod/platform",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
+    "alternative": "not required",
     "alt_slug": "",
-    "alt_parity": ""
+    "alt_parity": "not required"
   },
   {
     "num": 26,
@@ -724,9 +724,9 @@
     "url": "https://modrinth.com/mod/canary",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "PerfoBooster 2.9",
+    "alt_slug": "perfobooster",
+    "alt_parity": "partial"
   },
   {
     "num": 28,
@@ -778,9 +778,9 @@
     "url": "https://modrinth.com/mod/ferrite-core",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "Master Optimizer 1.5.0",
+    "alt_slug": "masteroptimizer",
+    "alt_parity": "partial"
   },
   {
     "num": 30,
@@ -805,9 +805,9 @@
     "url": "https://modrinth.com/mod/krypton-fnp",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "Modern Networking 1.2.8-bukkit",
+    "alt_slug": "modernnetworking",
+    "alt_parity": "partial"
   },
   {
     "num": 31,
@@ -832,9 +832,9 @@
     "url": "https://modrinth.com/mod/memoryleakfix",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
+    "alternative": "built-in",
     "alt_slug": "",
-    "alt_parity": ""
+    "alt_parity": "built-in"
   },
   {
     "num": 32,
@@ -859,9 +859,9 @@
     "url": "https://modrinth.com/mod/midnightlib",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
+    "alternative": "not required",
     "alt_slug": "",
-    "alt_parity": ""
+    "alt_parity": "not required"
   },
   {
     "num": 33,
@@ -886,9 +886,9 @@
     "url": "https://modrinth.com/mod/mobtimizations",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "Smart Optimizer 5.0",
+    "alt_slug": "smart-optimizer",
+    "alt_parity": "partial"
   },
   {
     "num": 34,
@@ -913,9 +913,9 @@
     "url": "https://modrinth.com/mod/modernfix",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "LagFixer 1.7.2-folia",
+    "alt_slug": "lagfixer",
+    "alt_parity": "partial"
   },
   {
     "num": 35,
@@ -940,9 +940,9 @@
     "url": "https://modrinth.com/mod/notenoughrecipebook",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "Not Enough Recipe Book (Fabric) 0.4.1",
+    "alt_slug": "notenoughrecipebook",
+    "alt_parity": "keep"
   },
   {
     "num": 36,
@@ -967,9 +967,9 @@
     "url": "https://modrinth.com/mod/packet-fixer",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "PacketEvents 2.15.0+spigot",
+    "alt_slug": "packetevents",
+    "alt_parity": "partial"
   },
   {
     "num": 37,
@@ -994,9 +994,9 @@
     "url": "https://modrinth.com/mod/resourceful-config",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
+    "alternative": "not required",
     "alt_slug": "",
-    "alt_parity": ""
+    "alt_parity": "not required"
   },
   {
     "num": 38,
@@ -1021,9 +1021,9 @@
     "url": "https://modrinth.com/mod/saturn",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "NoLag-Ultimate 21.5.7",
+    "alt_slug": "nolag-ultimate",
+    "alt_parity": "partial"
   },
   {
     "num": 39,
@@ -1048,9 +1048,9 @@
     "url": "https://modrinth.com/mod/shatterbyte-lib",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
+    "alternative": "not required",
     "alt_slug": "",
-    "alt_parity": ""
+    "alt_parity": "not required"
   },
   {
     "num": 40,
@@ -1102,9 +1102,9 @@
     "url": "https://modrinth.com/mod/starlight-forge",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
+    "alternative": "built-in",
     "alt_slug": "",
-    "alt_parity": ""
+    "alt_parity": "built-in"
   },
   {
     "num": 42,
@@ -1156,9 +1156,9 @@
     "url": "https://modrinth.com/mod/async-locator",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "ChunkManager 1.5.1",
+    "alt_slug": "chunkmanager",
+    "alt_parity": "partial"
   },
   {
     "num": 44,
@@ -1183,9 +1183,9 @@
     "url": "https://modrinth.com/mod/get-it-together-drops",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "StarStacker 1.0",
+    "alt_slug": "starstacker",
+    "alt_parity": "partial"
   },
   {
     "num": 45,
@@ -1210,9 +1210,9 @@
     "url": "https://modrinth.com/mod/ksyxis",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
+    "alternative": "built-in",
     "alt_slug": "",
-    "alt_parity": ""
+    "alt_parity": "built-in"
   },
   {
     "num": 46,
@@ -1237,9 +1237,9 @@
     "url": "https://modrinth.com/mod/noisium",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
+    "alternative": "built-in",
     "alt_slug": "",
-    "alt_parity": ""
+    "alt_parity": "built-in"
   },
   {
     "num": 47,
@@ -1264,9 +1264,9 @@
     "url": "https://modrinth.com/mod/radium",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "TickFlow 1.2",
+    "alt_slug": "tickflow",
+    "alt_parity": "partial"
   },
   {
     "num": 48,
@@ -1291,9 +1291,9 @@
     "url": "https://modrinth.com/mod/servercore",
     "folia_verdict": "BLOCKED",
     "folia_version": "",
-    "alternative": "",
-    "alt_slug": "",
-    "alt_parity": ""
+    "alternative": "OptimizationForLB 3.0.2",
+    "alt_slug": "optimizationforlb",
+    "alt_parity": "partial"
   },
   {
     "num": 49,

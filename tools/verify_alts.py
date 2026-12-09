@@ -5,6 +5,7 @@ import json, sys, time, urllib.parse, urllib.request
 API = "https://api.modrinth.com/v2"
 UA = {"User-Agent": "une-folia-audit/1.0 (github.com/bonnieruneltd-lang/Folia-Mods)"}
 CURATED = {
+    "Banners (Talhanations)": "flagsh",
     "ChainVein": "veinminer",
     "Waystones": "huskhomes",
     "TPA Teleport": "huskhomes",
@@ -20,14 +21,28 @@ CURATED = {
     "Beautified Chat (alt)": "carbon",
     "Clumps": "zitemstacker",
     "Walking Horses": "roadspeedmounts",
-    "Memory Leak Fix": "memory-leak",
     "AI Improvements": "smart-optimizer",
-    "Starlight (Forge)": "starlight-plugin",
-    "Epic Knights (engine)": "craftengine",
+    "Epic Knights": "rp-engine",
+    "Siege Weapons": "executableitems",
+    "Canary": "perfobooster",
+    "FerriteCore": "masteroptimizer",
+    "Krypton Reno": "modernnetworking",
+    "Mobtimizations": "smart-optimizer",
+    "ModernFix": "lagfixer",
     "Packet Fixer (lib)": "packetevents",
+    "Saturn": "nolag-ultimate",
+    "Async Locator": "chunkmanager",
+    "Get It Together, Drops!": "starstacker",
+    "Radium": "tickflow",
+    "ServerCore": "optimizationforlb",
     "Simple Voice Chat": "simple-voice-chat",
     "Fast Leaf Decay": "fast-leaf-decay",
     "Chunky": "chunky",
+    "Steadfast Rechargeable Tools": "steadfast-rechargeable-tools",
+    "JobsPlus": "jobs-plus",
+    "SmartSpawner": "smartspawner",
+    "MCrosAutoMiner": "mcrosautominer",
+    "Networks": "networks",
 }
 
 
